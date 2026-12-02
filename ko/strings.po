@@ -1,0 +1,3202 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: klei-accounts\n"
+"Report-Msgid-Bugs-To: support@kleientertainment.com\n"
+"POT-Creation-Date: 2018-05-24 11:14-0700\n"
+"PO-Revision-Date: 2026-12-01 00:00-0800\n"
+"Last-Translator: Klei Entertainment <support@kleientertainment.com>\n"
+"Language-Team: Korean (https://accounts.klei.com/community-translations)\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: klei-accounts\n"
+"X-Crowdin-Project-ID: 401122\n"
+"X-Crowdin-Language: ko\n"
+"X-Crowdin-File: strings.po\n"
+"X-Crowdin-File-ID: 0\n"
+
+#. i18n: keyword: Email
+msgid "Email"
+msgstr "이메일"
+
+#. i18n: keyword: Loading
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+#. i18n: keyword: Search
+msgid "Search"
+msgstr "검색"
+
+#. i18n: keyword: Select
+msgid "Select"
+msgstr "선택"
+
+#. i18n: keyword: SaveChanges
+msgid "Save Changes"
+msgstr "변경 사항 저장"
+
+#. i18n: keyword: SavingChanges
+msgid "Saving Changes…"
+msgstr "변경 사항 저장 중…"
+
+#. i18n: keyword: Expiration
+msgid "Expiration"
+msgstr "만료"
+
+#. i18n: keyword: Redirecting
+msgid "Redirecting…"
+msgstr "이동 중…"
+
+#. i18n: keyword: GoToPreviousPage
+msgid "Go Back"
+msgstr "뒤로 가기"
+
+#. i18n: keyword: Copyright
+msgid "&copy; All Rights Reserved Klei Entertainment"
+msgstr "&copy; Klei Entertainment. 모든 권리 보유"
+
+#. i18n: keyword: Rewards
+msgid "Rewards"
+msgstr "보상"
+
+#. i18n: keyword: Transactions
+msgid "Transactions"
+msgstr "거래 내역"
+
+#. i18n: keyword: Settings
+msgid "Settings"
+msgstr "설정"
+
+#. i18n: keyword: Games
+msgid "Games"
+msgstr "게임"
+
+#. i18n: keyword: About
+msgid "About"
+msgstr "소개"
+
+#. i18n: keyword: Careers
+msgid "Careers"
+msgstr "채용"
+
+#. i18n: keyword: Forums
+msgid "Forums"
+msgstr "포럼"
+
+#. i18n: keyword: Contact
+msgid "Contact"
+msgstr "문의"
+
+#. i18n: keyword: Store
+msgid "Store"
+msgstr "상점"
+
+#. i18n: keyword: Privacy
+msgid "Privacy"
+msgstr "개인정보 처리방침"
+
+#. i18n: keyword: YouTubePolicy
+msgid "YouTube &amp; Mod Policy"
+msgstr "YouTube 및 모드 정책"
+
+#. i18n: keyword: Betas
+msgid "Betas"
+msgstr "베타 테스트"
+
+#. i18n: keyword: Language
+msgid "Language"
+msgstr "언어"
+
+#. i18n: keyword: Support
+msgid "Support"
+msgstr "고객 지원"
+
+#. i18n: keyword: VisitYourProfile
+msgid "Visit your Profile"
+msgstr "내 프로필 보기"
+
+#. i18n: keyword: January
+msgid "January"
+msgstr "1월"
+
+#. i18n: keyword: February
+msgid "February"
+msgstr "2월"
+
+#. i18n: keyword: March
+msgid "March"
+msgstr "3월"
+
+#. i18n: keyword: April
+msgid "April"
+msgstr "4월"
+
+#. i18n: keyword: May
+msgid "May"
+msgstr "5월"
+
+#. i18n: keyword: June
+msgid "June"
+msgstr "6월"
+
+#. i18n: keyword: July
+msgid "July"
+msgstr "7월"
+
+#. i18n: keyword: August
+msgid "August"
+msgstr "8월"
+
+#. i18n: keyword: September
+msgid "September"
+msgstr "9월"
+
+#. i18n: keyword: October
+msgid "October"
+msgstr "10월"
+
+#. i18n: keyword: November
+msgid "November"
+msgstr "11월"
+
+#. i18n: keyword: December
+msgid "December"
+msgstr "12월"
+
+#. i18n: keyword: Activate
+msgid "Activate"
+msgstr "활성화"
+
+#. i18n: keyword: SignupBackButton
+msgid "Back"
+msgstr "뒤로"
+
+#. i18n: keyword: Activating
+msgid "Activating..."
+msgstr "활성화 중…"
+
+#. i18n: keyword: SignupTitle
+msgid "Klei Account Log In"
+msgstr "Klei 계정 로그인"
+
+#. i18n: keyword: SignupDescription
+msgid "If you already have an account you'd like to link, log in with it. If not, start your new account with the sign up button."
+msgstr "연동할 계정이 이미 있다면 해당 계정으로 로그인하세요. 없다면 가입 버튼을 눌러 새 계정을 만드세요."
+
+#. i18n: keyword: SignupLoginButton
+msgid "Link existing account"
+msgstr "기존 계정 연동"
+
+#. i18n: keyword: SignupButton
+msgid "Sign up for new account"
+msgstr "새 계정 만들기"
+
+#. i18n: keyword: ActivateAccountTitle
+msgid "Klei Account Sign Up"
+msgstr "Klei 계정 가입"
+
+#. i18n: keyword: ActivateAccountDescription
+msgid "Your Klei account was successfully created!<br>Please complete the form to activate it and see account info."
+msgstr "Klei 계정이 생성되었습니다!<br>양식을 작성하여 계정을 활성화하고 계정 정보를 확인하세요."
+
+#. i18n: keyword: ActivateAccountLinkInfo
+msgid "If you want to link another Klei account later, you can do so in your account Settings."
+msgstr "나중에 다른 Klei 계정을 연동하려면 계정 설정에서 진행할 수 있습니다."
+
+#. i18n: keyword: Birthdate
+msgid "Date of birth"
+msgstr "생년월일"
+
+#. i18n: keyword: NewsletterConsent
+msgid "I wish to sign-up for our newsletter"
+msgstr "뉴스레터를 구독하겠습니다"
+
+#. i18n: keyword: EULA
+msgid "I agree to the <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">EULA</a>"
+msgstr "<a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">최종 사용자 사용권 계약</a>에 동의합니다"
+
+#. i18n: keyword: MustAcceptEULA
+msgid "EULA Must Be Accepted to Register. Please read our EULA and check the confirmation box to proceed."
+msgstr "가입하려면 최종 사용자 사용권 계약에 동의해야 합니다. 계약 내용을 읽고 확인란을 선택하여 계속 진행하세요."
+
+#. i18n: keyword: PrivacyPolicy
+msgid "By submitting this form, you are agreeing to our <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>."
+msgstr "이 양식을 제출하면 <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">개인정보 처리방침</a>에 동의하게 됩니다."
+
+#. i18n: keyword: SteamAccount
+msgid "Steam Account"
+msgstr "Steam 계정"
+
+#. i18n: keyword: VerifyEmail
+msgid "Verify Email"
+msgstr "이메일 인증"
+
+#. i18n: keyword: VerificationEmailSuccessTitle
+msgid "Verification Email Sent"
+msgstr "인증 이메일을 보냈습니다"
+
+#. i18n: keyword: VerificationEmailSuccessDescription
+msgid "We’ve sent a verification email to your email address. To complete your registration, please click the link contained in the email. Emails are usually sent instantly. If you have not received the email after an hour, first check your spam folder."
+msgstr "이메일 주소로 인증 메일을 보냈습니다. 가입을 완료하려면 이메일에 포함된 링크를 클릭하세요. 이메일은 대개 즉시 발송됩니다. 한 시간이 지나도 받지 못했다면 먼저 스팸 메일함을 확인하세요."
+
+#. i18n: keyword: VerificationEmailFailureTitle
+msgid "Invalid Verification"
+msgstr "유효하지 않은 인증"
+
+#. i18n: keyword: VerificationEmailFailureDescription
+msgid "Oops, it looks like the link you used to get here was invalid."
+msgstr "이 페이지로 이동할 때 사용한 링크가 유효하지 않은 것 같습니다."
+
+#. i18n: keyword: E_EMAIL_IS_NOT_VERIFIED
+msgid "Please verify your email address to continue."
+msgstr "계속하려면 이메일 주소를 인증하세요."
+
+#. i18n: keyword: E_EMAIL_VERIFIED
+msgid "Your email has already been verified."
+msgstr "이미 인증된 이메일 주소입니다."
+
+#. i18n: keyword: EmailStatusNotVerified
+msgid "Not Verified"
+msgstr "미인증"
+
+#. i18n: keyword: EmailStatusVerified
+msgid "Verified"
+msgstr "인증됨"
+
+#. i18n: keyword: RegistrationComplete
+msgid "Successful Verification"
+msgstr "인증 완료"
+
+#. i18n: keyword: RegistrationCompleteDescription
+msgid "Thanks for verifying your email.</p><p>You’re good to go! You can now return to your game and play online. If you have suggestions, feedback or need support during the beta, head over to the Klei community forum."
+msgstr "이메일을 인증해 주셔서 감사합니다.</p><p>이제 준비가 끝났습니다! 게임으로 돌아가 온라인으로 플레이할 수 있습니다. 베타 테스트 중 제안이나 의견이 있거나 도움이 필요하다면 Klei 커뮤니티 포럼을 방문하세요."
+
+#. i18n: keyword: VisitCommunityForum
+msgid "Visit Klei Community Forum"
+msgstr "Klei 커뮤니티 포럼 방문"
+
+#. i18n: keyword: Login
+msgid "Login"
+msgstr "로그인"
+
+#. i18n: keyword: Logout
+msgid "Logout"
+msgstr "로그아웃"
+
+#. i18n: keyword: LoginTitle
+msgid "Klei Account Log In"
+msgstr "Klei 계정 로그인"
+
+#. i18n: keyword: LoginDescription
+msgid "Log into your Klei account to see all your Klei games, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
+msgstr "Klei 계정에 로그인하여 보유한 Klei 게임을 확인하고, 베타 테스트에 신청하고, 독점 콘텐츠를 이용하세요.</p><p>로그인할 플랫폼을 선택하세요:"
+
+#. i18n: keyword: LinkLoginDescription
+msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
+msgstr "기존 Klei 계정을 연동하여 두 계정 간에 치장품을 공유하세요. 잘못 연동한 경우 나중에 해제할 수 있습니다.</p><p>로그인할 플랫폼을 선택하세요:"
+
+#. i18n: keyword: LoginDSTMobile
+msgid "Don't Starve Together mobile accounts:"
+msgstr "Don't Starve Together 모바일 계정:"
+
+#. i18n: keyword: LoginDSTMobileiOS
+msgid "Launch in iOS<br>to open account"
+msgstr "iOS에서 실행하여<br>계정 열기"
+
+#. i18n: keyword: LoginDSTMobileNoniOS
+msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
+msgstr "iOS Don't Starve Together 계정에 로그인하려면 게임을 실행하고 계정 버튼을 누르세요."
+
+#. i18n: keyword: Subscribe
+msgid "Subscribe"
+msgstr "구독"
+
+#. i18n: keyword: Subscribing
+msgid "Subscribing..."
+msgstr "구독 중…"
+
+#. i18n: keyword: SubscribeContent
+msgid "Get the latest major news and updates for {{.GameName}}. We do not send a lot of email, but when we do we try to make it count! Easily unsubscribe at any time from the bottom of any email we do send. For the latest news you can also follow us on Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> and visit our official <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
+msgstr "{{.GameName}}의 최신 주요 소식과 업데이트를 받아 보세요. 이메일을 자주 보내지는 않지만, 보낼 때는 알찬 내용을 담으려고 노력합니다! 언제든지 이메일 하단에서 간편하게 구독을 취소할 수 있습니다. 최신 소식은 Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a>를 팔로우하거나 공식 <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a> 페이지에서도 확인할 수 있습니다!"
+
+#. i18n: keyword: SubscribeComplete
+msgid "Subscription is complete"
+msgstr "구독 완료"
+
+#. i18n: keyword: SubscribeCompleteDescription
+msgid "Your email subscription has been processed. If this is the first time you subscribe to one of our newsletters, you will receive a confirmation email."
+msgstr "이메일 구독이 처리되었습니다. 뉴스레터를 처음 구독하는 경우 확인 이메일을 받게 됩니다."
+
+#. i18n: keyword: UserInfo
+msgid "User Info"
+msgstr "사용자 정보"
+
+#. i18n: keyword: UsefulLinks
+msgid "Useful Links"
+msgstr "유용한 링크"
+
+#. i18n: keyword: KleiUserID
+msgid "Klei User ID"
+msgstr "Klei 사용자 ID"
+
+#. i18n: keyword: FirstSeen
+msgid "First Seen"
+msgstr "최초 접속일"
+
+#. i18n: keyword: Change
+msgid "Change"
+msgstr "변경"
+
+#. i18n: keyword: KleiCommunity
+msgid "Klei Community"
+msgstr "Klei 커뮤니티"
+
+#. i18n: keyword: OpenForums
+msgid "Open Forums"
+msgstr "포럼 열기"
+
+#. i18n: keyword: Newsletter
+msgid "Newsletter"
+msgstr "뉴스레터"
+
+#. i18n: keyword: EditSubscriptions
+msgid "Edit Subscriptions"
+msgstr "구독 관리"
+
+#. i18n: keyword: LearnMore
+msgid "Learn More"
+msgstr "자세히 알아보기"
+
+#. i18n: keyword: UnsubscribeFromEmails
+msgid "Unsubscribe from emails"
+msgstr "이메일 구독 취소"
+
+#. i18n: keyword: SignupForABeta
+msgid "Sign up for a Beta"
+msgstr "베타 테스트 신청"
+
+#. i18n: keyword: DownloadPersonalData
+msgid "Download Personal Data"
+msgstr "개인정보 다운로드"
+
+#. i18n: keyword: GamePlayerID
+msgid "Player ID"
+msgstr "플레이어 ID"
+
+#. i18n: keyword: UserNotFound
+msgid "user not found"
+msgstr "사용자를 찾을 수 없습니다"
+
+#. i18n: keyword: ConnectedAccounts
+msgid "Connected Accounts"
+msgstr "연결된 계정"
+
+#. i18n: keyword: ConnectAccountButton
+msgid "Connect Account"
+msgstr "계정 연결"
+
+#. i18n: keyword: AddedOn
+msgid "Added On"
+msgstr "추가 날짜"
+
+#. i18n: keyword: ChangeEmail
+msgid "Change Email"
+msgstr "이메일 변경"
+
+#. i18n: keyword: ChangeEmailDescription
+msgid "This is the email associated with this account. It is what we use for important system alerts and account support."
+msgstr "이 계정에 등록된 이메일 주소입니다. 중요한 시스템 알림과 계정 지원에 사용됩니다."
+
+#. i18n: keyword: ChangeEmailInProgress
+msgid "We have sent a verification code to your new email address to authorize the change."
+msgstr "변경을 승인하기 위한 인증 코드를 새 이메일 주소로 보냈습니다."
+
+#. i18n: keyword: Profile
+msgid "Profile"
+msgstr "프로필"
+
+#. i18n: keyword: Birthday
+msgid "Birthday"
+msgstr "생년월일"
+
+#. i18n: keyword: Month
+msgid "Month"
+msgstr "월"
+
+#. i18n: keyword: Year
+msgid "Year"
+msgstr "년"
+
+#. i18n: keyword: ChangeBirthday
+msgid "Change Birthday"
+msgstr "생년월일 변경"
+
+#. i18n: keyword: ChangeBirthdayDescription
+msgid "To comply with ESRB and PEGI communication standards, we are required to know your age to ensure we are sending only age appropriate content."
+msgstr "ESRB 및 PEGI의 정보 전달 기준을 준수하기 위해 나이를 확인해야 합니다. 이를 통해 연령에 적합한 콘텐츠만 보내 드립니다."
+
+#. i18n: keyword: ChangeBirthdayDone
+msgid "Birthday successfully changed!"
+msgstr "생년월일이 변경되었습니다!"
+
+#. i18n: keyword: Inventory
+msgid "Inventory"
+msgstr "보관함"
+
+#. i18n: keyword: HideSteamInventory
+msgid "Hide Steam Inventory"
+msgstr "Steam 보관함 숨기기"
+
+#. i18n: keyword: HideSteamInventoryDescription
+msgid "Checking the boxes below will hide the items associated to your Klei games from Steam. You still own your items and will be able to see them in the games. If you want to make the inventory visible again, simply uncheck the boxes and save your changes."
+msgstr "아래 확인란을 선택하면 Steam에서 Klei 게임 관련 아이템이 숨겨집니다. 아이템 소유권은 유지되며 게임에서도 확인할 수 있습니다. 보관함을 다시 공개하려면 확인란 선택을 해제하고 변경 사항을 저장하세요."
+
+#. i18n: keyword: InventoryHasBeenHidden
+msgid "Inventory has been hidden"
+msgstr "보관함이 숨겨졌습니다"
+
+#. i18n: keyword: MarketingOptions
+msgid "Marketing Options"
+msgstr "마케팅 수신 설정"
+
+#. i18n: keyword: MarketingRequiresBirthday
+msgid "To edit marketing options, please set your birthday (in Profile)"
+msgstr "마케팅 수신 설정을 변경하려면 프로필에서 생년월일을 설정하세요"
+
+#. i18n: keyword: MarketingOptionsDescription
+msgid "Use these options to configure your newsletter subscription. Remember, you can unsubscribe at any time."
+msgstr "뉴스레터 구독을 설정하세요. 언제든지 구독을 취소할 수 있습니다."
+
+#. i18n: keyword: MarketingOptionsUnsubscribe
+msgid "I do not want to receive marketing emails"
+msgstr "마케팅 이메일을 받지 않겠습니다"
+
+#. i18n: keyword: MarketingOptionsSubscribe
+msgid "I want to receive marketing emails (game news, special events, beta invites, sales, etc.)"
+msgstr "마케팅 이메일을 받겠습니다(게임 소식, 특별 이벤트, 베타 초대, 할인 등)"
+
+#. i18n: keyword: MarketingOptionsDetails
+msgid "For more detailed information about each game, please select the boxes below:"
+msgstr "각 게임에 대한 자세한 정보를 받으려면 아래 확인란을 선택하세요:"
+
+#. i18n: keyword: MarketingOptionsPending
+msgid "We have sent you an email to confirm your subscription to our mailing list."
+msgstr "메일링 리스트 구독을 확인하는 이메일을 보냈습니다."
+
+#. i18n: keyword: MarketingOptionsArchived
+msgid "Your newsletter subscription has been archived due to recent changes in your account. We archive newsletter subscriptions when you request deletion of your Klei account or when you make repetitive changes in your marketing options. You can try to subscribe one more time. If this does not work, please contact support."
+msgstr "최근 계정 변경으로 인해 뉴스레터 구독이 보관 처리되었습니다. Klei 계정 삭제를 요청하거나 마케팅 수신 설정을 반복해서 변경하면 뉴스레터 구독이 보관 처리됩니다. 다시 구독해 보세요. 문제가 해결되지 않으면 고객 지원에 문의하세요."
+
+#. i18n: keyword: E_MARKETING_API_SERVICE_IS_OFFLINE
+msgid "The third-party service we use to manage your newsletter subscription is having problems processing our requests. Please try again later."
+msgstr "뉴스레터 구독 관리에 사용하는 외부 서비스가 요청을 처리하는 데 문제가 있습니다. 나중에 다시 시도하세요."
+
+#. i18n: keyword: LinkDiscordTitle
+msgid "Link Discord Account"
+msgstr "Discord 계정 연동"
+
+#. i18n: keyword: LinkDiscordDescription
+msgid "This will link your Discord Account to your Klei Account."
+msgstr "Discord 계정을 Klei 계정에 연동합니다."
+
+#. i18n: keyword: UnlinkDiscordTitle
+msgid "Unlink Discord Account"
+msgstr "Discord 계정 연동 해제"
+
+#. i18n: keyword: ConnectAccountsTitle
+msgid "Connect Accounts"
+msgstr "계정 연결"
+
+#. i18n: keyword: ConnectAccountsDescription
+msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
+msgstr "Klei 계정을 Twitch, Bilibili, Douyu, Discord 등의 다른 서비스에 연결하세요."
+
+#. i18n: keyword: MergeAccountTitle
+msgid "Merge An Account"
+msgstr "계정 통합"
+
+#. i18n: keyword: MergeAccountInstructionsDescription
+msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are merging your own accounts and not someone else's, as the account merge process cannot be reversed."
+msgstr "공용 컴퓨터나 다른 사람과 함께 사용하는 컴퓨터라면 브라우저의 '시크릿 창' 기능 또는 유사한 기능을 사용하는 것이 좋습니다. 계정 통합은 되돌릴 수 없으므로 다른 사람의 계정이 아닌 본인 소유의 계정을 통합하는지 확인하세요."
+
+#. i18n: keyword: MergeAccountInstructionsContinue
+msgid "Continue"
+msgstr "계속"
+
+#. i18n: keyword: CurrentAccount
+msgid "Current Account"
+msgstr "현재 계정"
+
+#. i18n: keyword: ProviderConnectedTitle
+msgid "Connected"
+msgstr "연결됨"
+
+#. i18n: keyword: ProviderLinkedTitle
+msgid "Linked"
+msgstr "연동됨"
+
+#. i18n: keyword: ProviderLinkedID
+msgid "ID:"
+msgstr "ID:"
+
+#. i18n: keyword: ProviderNotLinked
+msgid "Not linked"
+msgstr "연동되지 않음"
+
+#. i18n: keyword: LinkUnlinkAccountDescription
+msgid "Link your Klei Accounts from different platforms together or unlink an account."
+msgstr "서로 다른 플랫폼의 Klei 계정을 연동하거나 계정 연동을 해제하세요."
+
+#. i18n: keyword: LinkAccountDescription
+msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
+msgstr "이 과정은 서로 다른 플랫폼의 Klei 계정을 <b>연동</b>하여 <b>계정이 연동된 동안</b> 다른 플랫폼의 아이템을 사용할 수 있게 합니다."
+
+#. i18n: keyword: LinkAccountDescription2
+msgid "You can only link a single account per platform  (one Steam account, one Epic account, etc) and <b>you should only do this with accounts that you own</b>. These entitlements will not be transferred to linked accounts but rather you will be given a <b>read-only</b> copy which cannot be turned into spool or otherwise modified. You will be able to reverse this procedure if you make a mistake but to avoid abuse you must wait 30 days before trying again."
+msgstr "플랫폼당 계정 하나만 연동할 수 있으며(Steam 계정 하나, Epic 계정 하나 등), <b>반드시 본인 소유의 계정만 연동해야 합니다</b>. 아이템 사용 권한이 연동된 계정으로 이전되는 것은 아닙니다. 대신 실패로 바꾸거나 수정할 수 없는 <b>읽기 전용</b> 사본이 제공됩니다. 잘못 연동한 경우 되돌릴 수 있지만, 악용 방지를 위해 30일을 기다려야 다시 시도할 수 있습니다."
+
+#. i18n: keyword: LinkAccountCurrencyWarning
+msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
+msgstr "모든 재화(천 두루마리, Klei 포인트, 실패)는 <b>연동된 계정 간에 공유되거나 이전되지 않으며</b>, 원래 계정에 그대로 남습니다."
+
+#. i18n: keyword: LinkAccountButton
+msgid "Link Account"
+msgstr "계정 연동"
+
+#. i18n: keyword: LinkAccountLinking
+msgid "Linking..."
+msgstr "연동 중…"
+
+#. i18n: keyword: MergeAccountDescription
+msgid "This process will allow one Klei account to be associated to multiple platforms. This is intended for when you have accounts on multiple platforms and want them all to be linked to a single Klei account."
+msgstr "이 과정은 하나의 Klei 계정에 여러 플랫폼을 연동합니다. 여러 플랫폼에 계정이 있고 이를 하나의 Klei 계정으로 연동하려는 경우에 사용하세요."
+
+#. i18n: keyword: MergeAccountSelectDescription
+msgid "Please select the account you wish to keep. <b>You will lose your in-game progress on the other account.</b>"
+msgstr "유지할 계정을 선택하세요. <b>다른 계정의 게임 진행 상황은 사라집니다.</b>"
+
+#. i18n: keyword: MergeAutoMergeInto
+msgid "User <b>${userProfileA.data.KU}</b> will be merged into <b>${userProfileB.data.KU}</b>"
+msgstr "사용자 <b>${userProfileA.data.KU}</b> 계정이 <b>${userProfileB.data.KU}</b> 계정으로 통합됩니다"
+
+#. i18n: keyword: MergeAutoNoEmail
+msgid "Email not linked"
+msgstr "등록된 이메일 없음"
+
+#. i18n: keyword: MergeAccountConsent
+msgid "Please click each checkbox to confirm that you have read and understand the following."
+msgstr "다음 내용을 읽고 이해했음을 확인하려면 각 확인란을 선택하세요."
+
+#. i18n: keyword: MergeAccountOptions
+msgid "Consent questions"
+msgstr "동의 항목"
+
+#. i18n: keyword: LinkConsent
+msgid "Consent"
+msgstr "동의"
+
+#. i18n: keyword: ConfirmOperation
+msgid "Confirm"
+msgstr "확인"
+
+#. i18n: keyword: MergeAccountConfirmation
+msgid "Please type in “merge accounts” but in UPPERCASE letters, to confirm:"
+msgstr "확인하려면 'MERGE ACCOUNTS'를 모두 대문자로 입력하세요:"
+
+#. i18n: keyword: MergeAccountButton
+msgid "I understand the consequences, merge these accounts"
+msgstr "결과를 이해했으며, 이 계정들을 통합하겠습니다"
+
+#. i18n: keyword: MergeAccountSuccessTitle
+msgid "Successful Account Merge"
+msgstr "계정 통합 완료"
+
+#. i18n: keyword: MergeAccountSuccessDescription
+msgid "The account merge operation was a success.</p><p>We have cleared your session to allow you to login with the new account.</p><p>If you have merged Epic and Steam and you have Griftlands on either platform, it will be granted on the other platform as well.</p><p>Remember you need to <strong>start the game at least once</strong> for us to be able to detect it."
+msgstr "계정이 통합되었습니다.</p><p>새 계정으로 로그인할 수 있도록 현재 세션을 종료했습니다.</p><p>Epic과 Steam 계정을 통합했고 두 플랫폼 중 한 곳에서 Griftlands를 보유하고 있다면 다른 플랫폼에도 게임이 지급됩니다.</p><p>게임 보유 여부를 확인할 수 있도록 <strong>게임을 한 번 이상 실행</strong>해야 합니다."
+
+#. i18n: keyword: MergeAccountSuccessShortDescription
+msgid "The account merge operation was a success!"
+msgstr "계정이 통합되었습니다!"
+
+#. i18n: keyword: MergeAccountKeepThis
+msgid "Keep this account"
+msgstr "이 계정 유지"
+
+#. i18n: keyword: MergeAccountMergeThis
+msgid "Merge this account"
+msgstr "이 계정 통합"
+
+#. i18n: keyword: MergeAccountCheckProfile
+msgid "Please double check this is the correct gaming account to merge."
+msgstr "통합하려는 게임 계정이 맞는지 다시 확인하세요."
+
+#. i18n: keyword: MergeAccountCheckProfileSelected
+msgid "Make sure this is the account you want to keep."
+msgstr "유지하려는 계정이 맞는지 확인하세요."
+
+#. i18n: keyword: MergeAccountCheckProfileUnselected
+msgid "You'll lose all your in-game progress in this account."
+msgstr "이 계정의 모든 게임 진행 상황이 사라집니다."
+
+#. i18n: keyword: MergeAccountMerging
+msgid "Merging…"
+msgstr "통합 중…"
+
+#. i18n: keyword: MergeAccountDoNotLeave
+msgid "Please do not leave this page"
+msgstr "이 페이지를 떠나지 마세요"
+
+#. i18n: keyword: MergeAccountConsentQuestion1
+msgid "DO NOT use this if you do not own both accounts. Both accounts will be considered a single person and will not be able to play multiplayer games at the same time."
+msgstr "두 계정 모두 본인 소유가 아니라면 이 기능을 사용하지 마세요. 두 계정은 한 사람이 소유한 것으로 간주되며 동시에 멀티플레이어 게임을 플레이할 수 없습니다."
+
+#. i18n: keyword: MergeAccountConsentQuestion2
+msgid "This process is permanent and cannot be reverted or changed."
+msgstr "이 과정은 영구적이며 되돌리거나 변경할 수 없습니다."
+
+#. i18n: keyword: MergeAccountConsentQuestion3
+msgid "Once a platform is linked to a Klei Account it cannot be unlinked."
+msgstr "플랫폼을 Klei 계정에 연동하면 해제할 수 없습니다."
+
+#. i18n: keyword: MergeInProgressTitle
+msgid "Merge In Progress"
+msgstr "통합 진행 중"
+
+#. i18n: keyword: MergeInProgressDescription
+msgid "You have been logged out because an interruption occurred while account merging was in progress. Please log in again to try to continue merging."
+msgstr "계정 통합 도중 작업이 중단되어 로그아웃되었습니다. 다시 로그인하여 통합을 계속 진행하세요."
+
+#. i18n: keyword: ContinueMergeTitle
+msgid "Continue Merge"
+msgstr "통합 계속하기"
+
+#. i18n: keyword: ContinueMergeDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>, you will not be able to log in until the merge has been completed.<br>Please click the button below to continue merging."
+msgstr "<b>{{ .Data.SourceKU }}</b> 계정을 <b>{{ .Data.DestinationKU }}</b> 계정으로 통합 중입니다. 통합이 완료될 때까지 로그인할 수 없습니다.<br>통합을 계속하려면 아래 버튼을 클릭하세요."
+
+#. i18n: keyword: ContinueMergeShortDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>.<br>Please click the button below to continue merging."
+msgstr "<b>{{ .Data.SourceKU }}</b> 계정을 <b>{{ .Data.DestinationKU }}</b> 계정으로 통합 중입니다.<br>통합을 계속하려면 아래 버튼을 클릭하세요."
+
+#. i18n: keyword: ContinueMergeButton
+msgid "Continue Merging"
+msgstr "통합 계속하기"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_NOT_SUPPORTED
+msgid "Unfortunately, the gaming platform you are trying to merge does not have the capabilities to execute this operation yet."
+msgstr "통합하려는 게임 플랫폼은 아직 이 작업을 지원하지 않습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_INVALID_CONSENT
+msgid "Invalid user consent, you need to read the account merge instructions very carefully."
+msgstr "사용자 동의가 유효하지 않습니다. 계정 통합 안내를 주의 깊게 읽어야 합니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_MISSING_DATA
+msgid "It is impossible to merge your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the two accounts you are going to merge are correct."
+msgstr "일부 데이터가 누락되어 지금은 계정을 통합할 수 없습니다. 로그아웃한 후 처음부터 다시 진행하세요. 웹 브라우저가 쿠키를 허용하고 통합하려는 두 계정이 올바른지 확인하세요."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_BANNED
+msgid "We cannot merge your accounts because one of them is banned."
+msgstr "두 계정 중 하나가 이용 정지 상태이므로 통합할 수 없습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PASSWORD_RESET
+msgid "It appears your password was reset some time ago but you never finished the verification process."
+msgstr "이전에 비밀번호를 재설정했지만 인증 절차를 완료하지 않은 것 같습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_MARKED_FOR_DELETION
+msgid "We cannot merge your accounts because one of them is marked for deletion."
+msgstr "두 계정 중 하나가 삭제 예정이므로 통합할 수 없습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_NOTHING_TO_MERGE
+msgid "There is nothing to merge for this account."
+msgstr "이 계정에는 통합할 항목이 없습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.EpicID
+msgid "You already merged your Epic Games account."
+msgstr "이미 Epic Games 계정을 통합했습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.SteamID
+msgid "You already merged your Steam account."
+msgstr "이미 Steam 계정을 통합했습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
+msgid "You already merged your Xbox Network account."
+msgstr "이미 Xbox Network 계정을 통합했습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
+msgid "You already merged your Nintendo account."
+msgstr "이미 Nintendo 계정을 통합했습니다."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
+msgid "You already merged your WeGame account."
+msgstr "이미 WeGame 계정을 통합했습니다."
+
+#. i18n: keyword: LinkUnlinkAccountTitle
+msgid "Link or Unlink An Account"
+msgstr "계정 연동 또는 해제"
+
+#. i18n: keyword: LinkAccountTitle
+msgid "Link An Account"
+msgstr "계정 연동"
+
+#. i18n: keyword: LinkAccountInstructionsDescription
+msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are linking your own accounts and not someone else's."
+msgstr "공용 컴퓨터나 다른 사람과 함께 사용하는 컴퓨터라면 브라우저의 '시크릿 창' 기능 또는 유사한 기능을 사용하는 것이 좋습니다. 다른 사람의 계정이 아닌 본인 소유의 계정을 연동하는지 확인하세요."
+
+#. i18n: keyword: LinkAccountInstructionsContinue
+msgid "Continue"
+msgstr "계속"
+
+#. i18n: keyword: LinkAccountSuccessTitle
+msgid "Successful Account Link"
+msgstr "계정 연동 완료"
+
+#. i18n: keyword: LinkAccountSuccessDescription
+msgid "The account link operation was a success!"
+msgstr "계정이 연동되었습니다!"
+
+#. i18n: keyword: LinkAccountSuccessShortDescription
+msgid "The account link operation was a success!"
+msgstr "계정이 연동되었습니다!"
+
+#. i18n: keyword: LinkAccountFailedTitle
+msgid "Account Linking Failed"
+msgstr "계정 연동 실패"
+
+#. i18n: keyword: LinkAccountFailedErrorDescription
+msgid "An error has occured while linking the following accounts:"
+msgstr "다음 계정을 연동하는 중 오류가 발생했습니다:"
+
+#. i18n: keyword: LinkAccountFailedDescription
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
+msgstr "계정에서 로그아웃되었습니다. 다시 로그인하여 시도하거나 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>고객 지원에 문의</a>하여 도움을 받으세요."
+
+#. i18n: keyword: UnlinkAccountsTitle
+msgid "Unlink Accounts"
+msgstr "계정 연동 해제"
+
+#. i18n: keyword: UnlinkAccountsDesc
+msgid "Are you sure you want to unlink <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> from:"
+msgstr "<b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> 계정과 다음 계정의 연동을 해제하시겠습니까?"
+
+#. i18n: keyword: UnlinkAccountsWarning
+msgid "If you continue, you will not be able to link a {{ .Data.AuthProvidersToUnlink }} account to this account again for 30 days."
+msgstr "계속하면 30일 동안 이 계정에 {{ .Data.AuthProvidersToUnlink }} 계정을 다시 연동할 수 없습니다."
+
+#. i18n: keyword: UnlinkAccountsContinue
+msgid "Continue To Unlink"
+msgstr "연동 해제 계속하기"
+
+#. i18n: keyword: UnlinkAccountSuccessTitle
+msgid "Successful Account Unlink"
+msgstr "계정 연동 해제 완료"
+
+#. i18n: keyword: UnlinkAccountSuccessDesc
+msgid "You have successfully unlinked your accounts!"
+msgstr "계정 연동이 해제되었습니다!"
+
+#. i18n: keyword: UnlinkAccountFailedTitle
+msgid "Account Unlinking Failed"
+msgstr "계정 연동 해제 실패"
+
+#. i18n: keyword: UnlinkAccountFailedErrorDescription
+msgid "An error has occured while unlinking your accounts."
+msgstr "계정 연동을 해제하는 중 오류가 발생했습니다."
+
+#. i18n: keyword: UnlinkAccountFailedDescription
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
+msgstr "계정에서 로그아웃되었습니다. 다시 로그인하여 시도하거나 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>고객 지원에 문의</a>하여 도움을 받으세요."
+
+#. i18n: keyword: LinkAccountWarningsTitle
+msgid "Warning"
+msgstr "경고"
+
+#. i18n: keyword: LinkAccountWarningsSubtitle
+msgid "You need to fix these issues"
+msgstr "다음 문제를 해결해야 합니다"
+
+#. i18n: keyword: LinkAccountFixWarnings
+msgid "Fix Warnings"
+msgstr "경고 사항 해결"
+
+#. i18n: keyword: LinkAccountWarningsList
+msgid "The following error(s) occured while trying to link accounts:"
+msgstr "계정 연동을 시도하는 중 다음 오류가 발생했습니다:"
+
+#. i18n: keyword: LinkAccountDate
+msgid "Account creation date"
+msgstr "계정 생성일"
+
+#. i18n: keyword: LinkAccountEmail
+msgid "Klei Account email"
+msgstr "Klei 계정 이메일"
+
+#. i18n: keyword: LinkAccountReadyButton
+msgid "Link accounts"
+msgstr "계정 연동"
+
+#. i18n: keyword: LinkAccountConfirmation
+msgid "Please type in \"link accounts\" but in UPPERCASE letters, to confirm:"
+msgstr "확인하려면 'LINK ACCOUNTS'를 모두 대문자로 입력하세요:"
+
+#. i18n: keyword: LinkUnlinkInProgressTitle
+msgid "Account Link or Unlink In Progress"
+msgstr "계정 연동 또는 해제 진행 중"
+
+#. i18n: keyword: LinkUnlinkInProgressDescription
+msgid "You have been logged out because an interruption occurred while account linking or unlinking was in progress. Please log in again to try to continue the process."
+msgstr "계정 연동 또는 해제 도중 작업이 중단되어 로그아웃되었습니다. 다시 로그인하여 작업을 계속 진행하세요."
+
+#. i18n: keyword: LinkAccountCooldownDesc
+msgid "You have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "최근에 {{ .Data.PlatformName }} 계정의 연동을 해제했습니다. <b>{{ .Data.CooldownDays }}일</b> 후에 다시 연동할 수 있습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
+msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
+msgstr "연동하려는 게임 플랫폼은 아직 이 작업을 지원하지 않습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_MISSING_DATA
+msgid "It is impossible to link your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the accounts you are going to link are correct."
+msgstr "일부 데이터가 누락되어 지금은 계정을 연동할 수 없습니다. 로그아웃한 후 처음부터 다시 진행하세요. 웹 브라우저가 쿠키를 허용하고 연동하려는 계정이 올바른지 확인하세요."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_EMAIL_NOT_VALIDATED
+msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
+msgstr "두 Klei 계정의 이메일 주소를 모두 인증한 후 처음부터 다시 진행하세요."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.EpicID
+msgid "You already linked your Epic Games account."
+msgstr "이미 Epic Games 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.SteamID
+msgid "You already linked your Steam account."
+msgstr "이미 Steam 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
+msgid "You already linked your Xbox Network account."
+msgstr "이미 Xbox Network 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
+msgid "You already linked your Nintendo account."
+msgstr "이미 Nintendo 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
+msgid "You already linked your WeGame account."
+msgstr "이미 WeGame 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailID
+msgid "You already linked your WeGame account."
+msgstr "이미 WeGame 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.PSNID
+msgid "You already linked your account for PlayStation®."
+msgstr "이미 PlayStation® 계정을 연동했습니다."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_DIFFERENT_EMAIL
+msgid "Please update your *Klei* accounts to use the same email address and start the process again."
+msgstr "두 *Klei* 계정이 같은 이메일 주소를 사용하도록 변경한 후 처음부터 다시 진행하세요."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_IN_PROGRESS
+msgid "Your account is currently in the process of a linking or unlinking operation. Please log out and log back in to complete the process."
+msgstr "계정 연동 또는 해제 작업이 진행 중입니다. 로그아웃한 후 다시 로그인하여 작업을 완료하세요."
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_COOLDOWN
+msgid "You have recently unlinked this gaming platform. Please wait before linking again."
+msgstr "최근에 이 게임 플랫폼의 연동을 해제했습니다. 잠시 기다린 후 다시 연동하세요."
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_KU_NOT_LINKED
+msgid "The account you are trying to unlink is not linked to your current account."
+msgstr "연동을 해제하려는 계정이 현재 계정과 연동되어 있지 않습니다."
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_UNLINK_IN_PROGRESS
+msgid "Your account is currently in the process of an unlinking operation. Please log out and log back in to complete the process."
+msgstr "계정 연동 해제 작업이 진행 중입니다. 로그아웃한 후 다시 로그인하여 작업을 완료하세요."
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_LINK_IN_PROGRESS
+msgid "Your account is currently in the process of a linking operation. Please log out and log back in to complete the process."
+msgstr "계정 연동 작업이 진행 중입니다. 로그아웃한 후 다시 로그인하여 작업을 완료하세요."
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_UNLINK_IN_PROGRESS
+msgid "The account you are trying to unlink is currently in the process of an unlinking operation. Please log in to that account to complete the process."
+msgstr "연동을 해제하려는 계정에서 연동 해제 작업이 진행 중입니다. 해당 계정에 로그인하여 작업을 완료하세요."
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_LINK_IN_PROGRESS
+msgid "The account you are trying to unlink is currently in the process of a linking operation. Please log in to that account to complete the process."
+msgstr "연동을 해제하려는 계정에서 연동 작업이 진행 중입니다. 해당 계정에 로그인하여 작업을 완료하세요."
+
+#. i18n: keyword: OwnershipDescription
+msgid "Use this page to get access to the games you already own in a different gaming platform."
+msgstr "다른 게임 플랫폼에서 이미 보유한 게임을 이용하려면 이 페이지를 사용하세요."
+
+#. i18n: keyword: OwnershipTableDescription
+msgid "The table below shows you the ownership status of your games in different gaming platforms."
+msgstr "아래 표에서 플랫폼별 게임 보유 현황을 확인할 수 있습니다."
+
+#. i18n: keyword: OwnershipGrantingText
+msgid "Game granting is in progress. This operation may take several minutes, in the meantime you can visit the game ownership page for updates. We appreciate your patience and hope you enjoy playing the game with your friends."
+msgstr "게임 지급이 진행 중입니다. 몇 분 정도 걸릴 수 있으며, 게임 보유 현황 페이지에서 진행 상황을 확인할 수 있습니다. 기다려 주셔서 감사합니다. 친구들과 즐겁게 플레이하시기 바랍니다."
+
+#. i18n: keyword: OwnershipPageButton
+msgid "Visit Game Ownership Page"
+msgstr "게임 보유 현황 보기"
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_BOUGHT
+msgid "Purchased"
+msgstr "구매함"
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_GRANTED
+msgid "Granted by Klei"
+msgstr "Klei에서 지급함"
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANTING
+msgid "Granting..."
+msgstr "지급 중…"
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANT_AVAILABLE
+msgid "Available for free"
+msgstr "무료로 받을 수 있음"
+
+#. i18n: keyword: OWNERSHIP_STATUS_TEMPORARY
+msgid "Temporarily allowed"
+msgstr "일시적으로 이용 가능"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNOWNED
+msgid "Not owned"
+msgstr "미보유"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_TEMPORARY
+msgid "Temporary error, please retry later"
+msgstr "일시적인 오류입니다. 나중에 다시 시도하세요"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_PERMANENT
+msgid "Unknown Status"
+msgstr "알 수 없는 상태"
+
+#. i18n: keyword: DeleteAccount
+msgid "Delete Account"
+msgstr "계정 삭제"
+
+#. i18n: keyword: UnlinkThis
+msgid "Unlink"
+msgstr "연동 해제"
+
+#. i18n: keyword: DisconnectThis
+msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
+msgstr "{{ .Data.ConnectedAccount.PlatformName }} 연결 해제"
+
+#. i18n: keyword: UnlinkThisQuestion
+msgid "Are you sure you want to unlink your"
+msgstr "다음 계정의 연동을 해제하시겠습니까?"
+
+#. i18n: keyword: DisconnectThisQuestion
+msgid "Are you sure you want to disconnect your {{ .Data.ConnectedAccount.PlatformName }}?"
+msgstr "{{ .Data.ConnectedAccount.PlatformName }} 연결을 해제하시겠습니까?"
+
+#. i18n: keyword: DisconnectAccount
+msgid "Disconnect Account"
+msgstr "계정 연결 해제"
+
+#. i18n: keyword: DeleteAccountDescription
+msgid "Once you delete your account, there is no going back. Please be certain."
+msgstr "계정을 삭제하면 되돌릴 수 없습니다. 신중하게 결정하세요."
+
+#. i18n: keyword: DeleteAccountAreYouSure
+msgid "Are you absolutely sure?"
+msgstr "정말로 진행하시겠습니까?"
+
+#. i18n: keyword: MustReadAllWarnings
+msgid "Unexpected bad things will happen if you don’t read this!"
+msgstr "이 내용을 읽지 않으면 예상치 못한 문제가 생길 수 있습니다!"
+
+#. i18n: keyword: DeleteAccountExplanation
+msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account (${platformID}) will be banned for 30 days, and all records will be destroyed forever including progress, items and entitlements.</strong>"
+msgstr "요청에 따라 <b>Klei 계정</b>과 계정에 관련된 모든 개인 식별 정보(금융 거래 및 부정 이용 관련 정보 제외)가 시스템에서 영구 삭제되도록 처리됩니다.</p><p><b>주의: 이 작업은 되돌릴 수 없으며, 모든 데이터는 복구할 수 없도록 완전히 삭제됩니다.</b></p><p><strong>따라서 Klei 계정이 필요한 게임(Don’t Starve Together, Hot Lava)을 더 이상 플레이할 수 없습니다. {{.PlatformName}} 계정(${platformID})은 30일 동안 이용이 정지되며, 진행 상황, 아이템, 이용 권한 등 모든 기록이 영구적으로 삭제됩니다.</strong>"
+
+#. i18n: keyword: DeleteAccountOptions
+msgid "Check the boxes to confirm you understand what is going to happen:"
+msgstr "다음 결과를 이해했음을 확인하려면 확인란을 선택하세요:"
+
+#. i18n: keyword: DeleteAccountOptionsProgress
+msgid "Delete my progress in Klei games"
+msgstr "Klei 게임의 진행 상황 삭제"
+
+#. i18n: keyword: DeleteAccountOptionsInventory
+msgid "Delete all the items in my game inventory"
+msgstr "게임 보관함의 모든 아이템 삭제"
+
+#. i18n: keyword: DeleteAccountOptionsPurchases
+msgid "Delete items from my Steam inventory, including purchased items"
+msgstr "구매한 아이템을 포함하여 Steam 보관함의 아이템 삭제"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayDST
+msgid "I do not want to play Don’t Starve Together anymore"
+msgstr "Don’t Starve Together를 더 이상 플레이하지 않겠습니다"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayHL
+msgid "I do not want to play Hot Lava anymore"
+msgstr "Hot Lava를 더 이상 플레이하지 않겠습니다"
+
+#. i18n: keyword: DeleteAccountOptionsBanAccount
+msgid "Ban my {{.PlatformName}} account from playing Klei games for a MINIMUM of 30 days"
+msgstr "최소 30일 동안 {{.PlatformName}} 계정으로 Klei 게임을 플레이하지 못하도록 이용 정지"
+
+#. i18n: keyword: DeleteAccountOptionsUnlink
+msgid "Unlink this account from my {{.LinkedAccounts}} account(s)."
+msgstr "이 계정과 내 {{.LinkedAccounts}} 계정의 연동을 해제합니다."
+
+#. i18n: keyword: DeleteAccountConfirm
+msgid "Confirm Deletion"
+msgstr "삭제 확인"
+
+#. i18n: keyword: DeleteAccountConfirmation
+msgid "Please type in “delete my account” but in UPPERCASE letters, to confirm:"
+msgstr "확인하려면 'DELETE MY ACCOUNT'를 모두 대문자로 입력하세요:"
+
+#. i18n: keyword: DeleteAccountReason
+msgid "Please explain the reason for the account deletion:"
+msgstr "계정을 삭제하는 이유를 알려 주세요:"
+
+#. i18n: keyword: DeleteAccountButton
+msgid "I understand the consequences, delete this account"
+msgstr "결과를 이해했으며, 이 계정을 삭제하겠습니다"
+
+#. i18n: keyword: VerifyAccountDeletionTitle
+msgid "Verify Account Deletion"
+msgstr "계정 삭제 인증"
+
+#. i18n: keyword: VerifyAccountDeletionDescription
+msgid "We emailed you a verification code to confirm the deletion of your account, please copy the code, and paste it into the form below.</p><p>If you didn’t receive the verification code, click “Cancel”, make sure your email is correct, and start the process again.</p><p>If you didn’t request the deletion of your account, then someone else with access to your {{.PlatformName}} account did it on your behalf. Click “Cancel” to stop the process entirely, and then change the password of your {{.PlatformName}} account to prevent this from happening again."
+msgstr "계정 삭제를 확인하기 위한 인증 코드를 이메일로 보냈습니다. 코드를 복사하여 아래 양식에 붙여 넣으세요.</p><p>인증 코드를 받지 못했다면 '취소'를 클릭하고 이메일 주소가 올바른지 확인한 후 처음부터 다시 진행하세요.</p><p>계정 삭제를 요청한 적이 없다면 {{.PlatformName}} 계정에 접근할 수 있는 다른 사람이 대신 요청한 것입니다. '취소'를 클릭하여 절차를 완전히 중단한 후, {{.PlatformName}} 계정의 비밀번호를 변경하여 재발을 방지하세요."
+
+#. i18n: keyword: VerifyAccountDeletionCode
+msgid "Verification Code"
+msgstr "인증 코드"
+
+#. i18n: keyword: VerifyAccountDeletionProceed
+msgid "Proceed"
+msgstr "진행"
+
+#. i18n: keyword: CancelOperation
+msgid "Cancel"
+msgstr "취소"
+
+#. i18n: keyword: ExportData
+msgid "Export Data"
+msgstr "데이터 내보내기"
+
+#. i18n: keyword: ExportDataShortDescription
+msgid "We can arrange for a report of your account details as controlled by Klei."
+msgstr "Klei가 관리하는 계정 상세 정보 보고서를 제공해 드릴 수 있습니다."
+
+#. i18n: keyword: CreatorProgram
+msgid "Klei Creator Program"
+msgstr "Klei 크리에이터 프로그램"
+
+#. i18n: keyword: CreatorProgramInfoHeader
+msgid "Creator Program Info and Consent"
+msgstr "크리에이터 프로그램 안내 및 동의"
+
+#. i18n: keyword: CreatorProgramInfoDescription
+msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
+msgstr "Klei 크리에이터 프로그램에 관심을 가져 주셔서 감사합니다.<p>Klei 크리에이터 프로그램은 저희 게임을 중심으로 콘텐츠를 제작하는 크리에이터가 팬들과 소통할 수 있도록 지원하여, 크리에이터 여러분의 성원에 보답하는 프로그램입니다.</p><p>규모에 관계없이 모든 크리에이터를 대상으로 하지만, 프로그램 취지를 유지하기 위해 참여 전에 커뮤니티에서 어느 정도 활동 기반을 갖추어 주시기를 바랍니다.</p><p>크리에이터 프로그램과 제공 혜택에 대한 자세한 내용은 <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>이 안내 글</a>을 확인하세요.</p>"
+
+#. i18n: keyword: CreatorProgramInfoConsent
+msgid "If you would like to apply, please confirm the following."
+msgstr "신청하려면 다음 사항을 확인하세요."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem1
+msgid "You understand that benefits provided by the Creator Program are not guaranteed and may be discontinued at any time."
+msgstr "크리에이터 프로그램에서 제공하는 혜택은 보장되지 않으며 언제든 중단될 수 있음을 이해합니다."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem2
+msgid "You understand that participation in the Creator Program is not an endorsement nor does it constitute a business relationship with Klei Entertainment."
+msgstr "크리에이터 프로그램 참여는 Klei Entertainment의 보증을 의미하지 않으며 사업 관계를 형성하지 않음을 이해합니다."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem3
+msgid "You understand that you are to remain a community member in good standing and while not bound by Klei’s Community Guidelines, you will act in good faith with other community members and Creators."
+msgstr "커뮤니티 구성원으로서 모범적으로 활동해야 하며, Klei 커뮤니티 지침의 구속을 받지 않더라도 다른 구성원 및 크리에이터를 선의로 대해야 함을 이해합니다."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem4
+msgid "Klei expects nothing in return as a member of the program. However, we do expect members to act in good faith and may remove benefits from the program if we believe the program is being misused or your behavior is harmful to the community."
+msgstr "Klei는 프로그램 참여에 대한 대가를 요구하지 않습니다. 다만 성실하게 참여할 것을 기대하며, 프로그램을 악용하거나 커뮤니티에 해를 끼친다고 판단하면 혜택을 철회할 수 있습니다."
+
+#. i18n: keyword: CreatorProgramSignupInfo
+msgid "When you sign up, we will review your application. If approved, you will be added to our program and provided a link to the Creator Discord server where you can find additional information about the program."
+msgstr "가입하면 신청 내용을 검토합니다. 승인되면 프로그램에 참여하게 되며, 프로그램에 대한 추가 정보를 확인할 수 있는 크리에이터 Discord 서버 링크를 보내 드립니다."
+
+#. i18n: keyword: CreatorProgramSignupAgree
+msgid "I understand and agree. I would like to sign-up."
+msgstr "내용을 이해하고 동의하며, 가입을 신청합니다."
+
+#. i18n: keyword: CreatorProgramApplyButton
+msgid "Apply"
+msgstr "신청"
+
+#. i18n: keyword: CreatorYouTubeContentCheck
+msgid "I mainly provide YouTube content"
+msgstr "주로 YouTube 콘텐츠를 제작합니다"
+
+#. i18n: keyword: CreatorYouTubeInfo
+msgid "<p>Please provide the Channel ID of your YouTube channel below.<br>The instructions to find your YouTube Channel ID are <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">here.</a></p><p><b>The email address listed in your YouTube \"About\" page must be the same as the verified email address for your Klei Account.</b></p>"
+msgstr "<p>아래에 YouTube 채널 ID를 입력하세요.<br>YouTube 채널 ID를 찾는 방법은 <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">여기</a>에서 확인할 수 있습니다.</p><p><b>YouTube '정보' 페이지에 기재된 이메일 주소는 Klei 계정에서 인증한 이메일 주소와 같아야 합니다.</b></p>"
+
+#. i18n: keyword: CreatorBilibiliVerificationStepsDesc
+msgid "Please follow the steps below to verify your Bilibili account:"
+msgstr "다음 단계에 따라 Bilibili 계정을 인증하세요:"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep1
+msgid "Provide a link to your Bilibili profile"
+msgstr "Bilibili 프로필 링크를 입력하세요"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep2
+msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "Bilibili 프로필 설명에 다음 코드를 입력하세요: <b>${verificationCode}</b> (신청이 승인되면 코드를 삭제해도 됩니다)"
+
+#. i18n: keyword: CreatorDouyuVerificationStepsDesc
+msgid "Please follow the steps below to verify your Douyu account:"
+msgstr "다음 단계에 따라 Douyu 계정을 인증하세요:"
+
+#. i18n: keyword: CreatorDouyuVerificationStep1
+msgid "Provide a link to your Douyu profile"
+msgstr "Douyu 프로필 링크를 입력하세요"
+
+#. i18n: keyword: CreatorDouyuVerificationStep2
+msgid "Put the following code in the description of your Douyu profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "Douyu 프로필 설명에 다음 코드를 입력하세요: <b>${verificationCode}</b> (신청이 승인되면 코드를 삭제해도 됩니다)"
+
+#. i18n: keyword: ChannelID
+msgid "Channel ID"
+msgstr "채널 ID"
+
+#. i18n: keyword: Limit
+msgid "Limit"
+msgstr "한도"
+
+#. i18n: keyword: Available
+msgid "Available"
+msgstr "사용 가능"
+
+#. i18n: keyword: MoreInfo
+msgid "More Info"
+msgstr "자세한 정보"
+
+#. i18n: keyword: E_EXPORT_DATA_RECENTLY_USED
+msgid "It appears that you already downloaded your data less than 24 hours ago.<br><br>Please wait until tomorrow to download another copy of your data.<br><br>We appreciate your patience."
+msgstr "24시간 이내에 이미 데이터를 다운로드한 것 같습니다.<br><br>다른 사본을 다운로드하려면 내일까지 기다려 주세요.<br><br>기다려 주셔서 감사합니다."
+
+#. i18n: keyword: DownloadData
+msgid "Download Data"
+msgstr "데이터 다운로드"
+
+#. i18n: keyword: DownloadingData
+msgid "Downloading Data..."
+msgstr "데이터 다운로드 중…"
+
+#. i18n: keyword: CreatorHubTitle
+msgid "Creator Hub"
+msgstr "크리에이터 허브"
+
+#. i18n: keyword: CreatorRewardRedeem
+msgid "Redeem"
+msgstr "교환"
+
+#. i18n: keyword: CreatorCreateRewardLinks
+msgid "Create links"
+msgstr "링크 만들기"
+
+#. i18n: keyword: CreatorCreateRewardLinksSingular
+msgid "Create link"
+msgstr "링크 만들기"
+
+#. i18n: keyword: CreatorCreatorName
+msgid "Your Creator Name"
+msgstr "크리에이터 이름"
+
+#. i18n: keyword: CreatorGiveawayName
+msgid "Giveaway Name"
+msgstr "증정 이벤트 이름"
+
+#. i18n: keyword: CreatorRewardLinkSingle
+msgid "Single link"
+msgstr "단일 링크"
+
+#. i18n: keyword: CreatorRewardLinkMultiple
+msgid "Multiple links"
+msgstr "여러 링크"
+
+#. i18n: keyword: CreatorRewardLinkSingleExplanation
+msgid "Create a single link that can be redeemed by multiple people."
+msgstr "여러 사람이 사용할 수 있는 링크 하나를 만듭니다."
+
+#. i18n: keyword: CreatorRewardLinkMultipleExplanation
+msgid "Create multiple links that can each be redeemed by one person."
+msgstr "각각 한 사람만 사용할 수 있는 링크 여러 개를 만듭니다."
+
+#. i18n: keyword: CreatorRewardLinkSinglePreview
+msgid "The link will look like this:"
+msgstr "링크는 다음과 같이 표시됩니다:"
+
+#. i18n: keyword: CreatorRewardLinkMultiplePreview
+msgid "The links will look like this:"
+msgstr "링크는 다음과 같이 표시됩니다:"
+
+#. i18n: keyword: CreatorNbLinks
+msgid "Number of links"
+msgstr "링크 수"
+
+#. i18n: keyword: CreatorNbRedeems
+msgid "Max number of redemptions"
+msgstr "최대 사용 횟수"
+
+#. i18n: keyword: CreatorExpiresAfterDays
+msgid "Note: Links expire after ${ambassadorInfo.rewardLinkMaxExpiryDays} days if unclaimed (${expiryDate()})."
+msgstr "참고: 사용하지 않은 링크는 ${ambassadorInfo.rewardLinkMaxExpiryDays}일 후(${expiryDate()}) 만료됩니다."
+
+#. i18n: keyword: CreatorPointsGlossary
+msgid "Creator Points are used to redeem skins and codes"
+msgstr "크리에이터 포인트로 스킨과 코드를 교환할 수 있습니다"
+
+#. i18n: keyword: CreatorPoints
+msgid "Creator Points"
+msgstr "크리에이터 포인트"
+
+#. i18n: keyword: CreatorPointsEarn
+msgid "Earn: ${ambassadorInfo.earnAmount} creator points / ${ambassadorInfo.earnInterval}"
+msgstr "획득: ${ambassadorInfo.earnInterval}마다 크리에이터 포인트 ${ambassadorInfo.earnAmount}"
+
+#. i18n: keyword: CreatorTiersGlossary
+msgid "Higher Creator Tiers get you more points"
+msgstr "크리에이터 등급이 높을수록 더 많은 포인트를 받습니다"
+
+#. i18n: keyword: CreatorTier
+msgid "Creator Tier"
+msgstr "크리에이터 등급"
+
+#. i18n: keyword: CreatorRewardCost
+msgid "Cost"
+msgstr "비용"
+
+#. i18n: keyword: CreatorProgramShortDescription
+msgid "As a content creator, you can apply for the Klei Creator program here."
+msgstr "콘텐츠 크리에이터라면 여기에서 Klei 크리에이터 프로그램에 신청할 수 있습니다."
+
+#. i18n: keyword: CreatorProgramDescription
+msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
+msgstr "아래에서 외부 계정을 하나 이상 연동하세요. 채널이 자격 요건을 충족하면 Klei 크리에이터 프로그램에 신청할 수 있습니다. 신청서를 제출한 후 검토가 완료될 때까지 기다려 주세요."
+
+#. i18n: keyword: CreatorProgramPleaseConnectAccount
+msgid "Please connect at least one external account."
+msgstr "외부 계정을 하나 이상 연결하세요."
+
+#. i18n: keyword: CreatorProgramRequirementsNotMet
+msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
+msgstr "현재 신청 자격 요건을 충족하지 않습니다. 계정을 더 연동하거나 나중에 다시 시도하세요."
+
+#. i18n: keyword: CreatorProgramRequirementsMet
+msgid "You qualify for the Creator Program!"
+msgstr "크리에이터 프로그램의 자격 요건을 충족합니다!"
+
+#. i18n: keyword: CreatorProgramTellUsAboutYourself
+msgid "Please tell us a bit about yourself:"
+msgstr "간단한 자기소개를 작성해 주세요:"
+
+#. i18n: keyword: CreatorProgramApplySuccess
+msgid "Your application was submitted! It will be reviewed soon."
+msgstr "신청서가 제출되었습니다! 곧 검토하겠습니다."
+
+#. i18n: keyword: CreatorProgramApproved
+msgid "Your application has been approved and you're now a Klei Creator!"
+msgstr "신청이 승인되었습니다. 이제 Klei 크리에이터입니다!"
+
+#. i18n: keyword: CreatorProgramRejected
+msgid "Your last application has been denied. You can try again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "지난 신청이 거절되었습니다. <b>{{ .Data.CooldownDays }}일</b> 후에 다시 신청할 수 있습니다."
+
+#. i18n: keyword: CreatorProgramPending
+msgid "You have already submitted an application, it is currently being reviewed."
+msgstr "이미 제출한 신청서를 검토 중입니다."
+
+#. i18n: keyword: CreatorRewardLinksCreated
+msgid "Your newly created links are available below!<br>They have also been sent by email to <b>{{ .Data.Email }}</b>."
+msgstr "새로 만든 링크를 아래에서 확인할 수 있습니다!<br><b>{{ .Data.Email }}</b> 주소로도 보내 드렸습니다."
+
+#. i18n: keyword: CopyToClipboard
+msgid "Copy to clipboard"
+msgstr "클립보드에 복사"
+
+#. i18n: keyword: CopiedToClipboard
+msgid "Copied!"
+msgstr "복사되었습니다!"
+
+#. i18n: keyword: AccountConnectedTitle
+msgid "Account Connected"
+msgstr "계정 연결됨"
+
+#. i18n: keyword: AccountLinkedTitle
+msgid "Account Linked"
+msgstr "계정 연동됨"
+
+#. i18n: keyword: MyGames
+msgid "My Games"
+msgstr "내 게임"
+
+#. i18n: keyword: OtherGames
+msgid "Other Games"
+msgstr "다른 게임"
+
+#. i18n: keyword: AvailableOn
+msgid "Available on all these platforms:"
+msgstr "다음 플랫폼에서 이용할 수 있습니다:"
+
+#. i18n: keyword: GoToWebsite
+msgid "Go to Website"
+msgstr "웹사이트로 이동"
+
+#. i18n: keyword: GetDRMFreeGames
+msgid "Get DRM-free Games"
+msgstr "DRM 없는 게임 받기"
+
+#. i18n: keyword: DRMFreeGameKey
+msgid "DRM Game Key"
+msgstr "DRM 게임 키"
+
+#. i18n: keyword: DRMFreeDownload
+msgid "DRM-Free Download"
+msgstr "DRM 없는 버전 다운로드"
+
+#. i18n: keyword: DRMFreeDownloadDescription
+msgid "You can get a DRM-free download of this game. More information <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>here</a>."
+msgstr "이 게임의 DRM 없는 버전을 다운로드할 수 있습니다. 자세한 내용은 <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>여기</a>에서 확인하세요."
+
+#. i18n: keyword: E_DRM_KEYS_NO_GAMES
+msgid "Error: You do not seem to own any elegible games."
+msgstr "오류: 대상 게임을 보유하고 있지 않은 것 같습니다."
+
+#. i18n: keyword: DontStarveTogetherServers
+msgid "Game Servers"
+msgstr "게임 서버"
+
+#. i18n: keyword: ItemsInventory
+msgid "Items Inventory"
+msgstr "아이템 보관함"
+
+#. i18n: keyword: ItemSingle
+msgid "item"
+msgstr "아이템"
+
+#. i18n: keyword: ItemsMultiple
+msgid "items"
+msgstr "아이템"
+
+#. i18n: keyword: ItemsInventorySearchTips
+msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
+msgstr "<b>검색 도움말:</b> 단어를 하나 이상 입력하여 게임 보관함의 아이템을 검색하세요. <b>Wilson Red Hat</b>라는 아이템을 찾으려면 <b>Wilson</b>, <b>Hat</b> 또는 <b>Wilson Hat</b>를 입력하면 됩니다. 검색어의 순서도 중요합니다. 'Hat Wilson'은 단어 순서가 다르므로 검색되지 않습니다. <b>Enter 키를 눌러</b> 검색하세요. 필터를 초기화하려면 검색어를 지우고 Enter 키를 다시 누르세요."
+
+#. i18n: keyword: LinkedPlatformAccount
+msgid "Linked ${quantityData.platformStr} account"
+msgstr "연동된 ${quantityData.platformStr} 계정"
+
+#. i18n: keyword: RemoveDuplicateItems
+msgid "Remove Duplicates"
+msgstr "중복 아이템 제거"
+
+#. i18n: keyword: RemoveDuplicateItemsConfirmation
+msgid "Are you sure you want to remove all duplicates of this item and only keep one?"
+msgstr "이 아이템을 하나만 남기고 중복된 아이템을 모두 제거하시겠습니까?"
+
+#. i18n: keyword: RemoveDuplicateItemsQuantityToRemove
+msgid "Quantity to remove: "
+msgstr "제거할 수량: "
+
+#. i18n: keyword: RemoveDuplicateItemsToReceive
+msgid "You'll receive: "
+msgstr "받을 항목: "
+
+#. i18n: keyword: RemoveDuplicateItemsReceiveNothing
+msgid "Nothing"
+msgstr "없음"
+
+#. i18n: keyword: RemoveDuplicateItemsSuccess
+msgid "Duplicates Removed!"
+msgstr "중복 아이템이 제거되었습니다!"
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_INVENTORY
+msgid "The game you selected does not have items."
+msgstr "선택한 게임에는 아이템이 없습니다."
+
+#. i18n: keyword: PlayerInfo
+msgid "Player Info"
+msgstr "플레이어 정보"
+
+#. i18n: keyword: EnteredARGs
+msgid "Entered ARGs"
+msgstr "참여한 ARG"
+
+#. i18n: keyword: ParticipatedEvents
+msgid "Participated Events"
+msgstr "참여한 이벤트"
+
+#. i18n: keyword: Download
+msgid "Download"
+msgstr "다운로드"
+
+#. i18n: keyword: GetKey
+msgid "Get Key"
+msgstr "키 받기"
+
+#. i18n: keyword: Servers
+msgid "Servers"
+msgstr "서버"
+
+#. i18n: keyword: ServerNameDescription
+msgid "Adding a server here gives you an access token that allows you to run your own dedicated game instance."
+msgstr "여기에 서버를 추가하면 전용 게임 서버를 운영할 수 있는 접근 토큰이 발급됩니다."
+
+#. i18n: keyword: NoServersDescription
+msgid "There are no servers associated to this game for your account."
+msgstr "이 게임에 대해 계정에 등록된 서버가 없습니다."
+
+#. i18n: keyword: AddNewServer
+msgid "Add New Server"
+msgstr "새 서버 추가"
+
+#. i18n: keyword: AddingServer
+msgid "Adding Server…"
+msgstr "서버 추가 중…"
+
+#. i18n: keyword: GameServerWasGenerated
+msgid "The server was successfully created."
+msgstr "서버가 생성되었습니다."
+
+#. i18n: keyword: DeleteGameServer
+msgid "Delete Game Server"
+msgstr "게임 서버 삭제"
+
+#. i18n: keyword: DeleteGameServerConfirmation
+msgid "Are you sure you want to delete this server:"
+msgstr "다음 서버를 삭제하시겠습니까?"
+
+#. i18n: keyword: RemoveServer
+msgid "Delete"
+msgstr "삭제"
+
+#. i18n: keyword: ConfigureServerTitle
+msgid "Configure Server"
+msgstr "서버 설정"
+
+#. i18n: keyword: ConfigureServerDescription
+msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
+msgstr "아래 양식에서 게임 서버를 설정할 수 있습니다. 운영 체제에 따라 스크립트를 실행해야 할 수도 있습니다. 사용 중인 운영 체제의 안내를 따르세요: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
+
+#. i18n: keyword: ConfigureServerToken
+msgid "Server Token"
+msgstr "서버 토큰"
+
+#. i18n: keyword: ConfigureServerGameMode
+msgid "Game Mode"
+msgstr "게임 모드"
+
+#. i18n: keyword: ConfigureServerSurvival
+msgid "Survival"
+msgstr "생존"
+
+#. i18n: keyword: ConfigureServerWilderness
+msgid "Wilderness"
+msgstr "야생"
+
+#. i18n: keyword: ConfigureServerEndless
+msgid "Endless"
+msgstr "무한"
+
+#. i18n: keyword: ConfigureServerMaximumPlayers
+msgid "Maximum Players"
+msgstr "최대 플레이어 수"
+
+#. i18n: keyword: ConfigureServerPlaystyle
+msgid "Server Playstyle"
+msgstr "서버 플레이 방식"
+
+#. i18n: keyword: ConfigureServerPlaystyleRelaxed
+msgid "Relaxed"
+msgstr "편안한"
+
+#. i18n: keyword: ConfigureServerPlaystyleEndless
+msgid "Endless"
+msgstr "무한"
+
+#. i18n: keyword: ConfigureServerPlaystyleSurvival
+msgid "Survival"
+msgstr "생존"
+
+#. i18n: keyword: ConfigureServerPlaystyleWilderness
+msgid "Wilderness"
+msgstr "야생"
+
+#. i18n: keyword: ConfigureServerPlaystyleLightsOut
+msgid "Lights Out"
+msgstr "암흑"
+
+#. i18n: keyword: ConfigureServerClusterName
+msgid "Cluster Name"
+msgstr "클러스터 이름"
+
+#. i18n: keyword: ConfigureServerClusterDescription
+msgid "Cluster Description"
+msgstr "클러스터 설명"
+
+#. i18n: keyword: ConfigureServerClusterPassword
+msgid "Cluster Password"
+msgstr "클러스터 비밀번호"
+
+#. i18n: keyword: ItemsInventoryTitle
+msgid "Your Items Inventory"
+msgstr "내 아이템 보관함"
+
+#. i18n: keyword: ItemsDialogRarity
+msgid "Rarity:"
+msgstr "희귀도:"
+
+#. i18n: keyword: ItemsDialogRedeemed
+msgid "Redeemed:"
+msgstr "교환 여부:"
+
+#. i18n: keyword: ItemsFilterRarity
+msgid "Rarity"
+msgstr "희귀도"
+
+#. i18n: keyword: RollbackDialogConfirmation
+msgid "Are you sure you want to rollback this transaction?"
+msgstr "이 거래를 되돌리시겠습니까?"
+
+#. i18n: keyword: RollbackDialogNotEnoughCurrency
+msgid "You don't have enough currency for this rollback! You need another"
+msgstr "거래를 되돌리는 데 필요한 재화가 부족합니다! 추가로 필요한 수량:"
+
+#. i18n: keyword: TransactionWillGain
+msgid "You will gain"
+msgstr "받을 항목"
+
+#. i18n: keyword: TransactionWillLose
+msgid "You will lose"
+msgstr "차감될 항목"
+
+#. i18n: keyword: DownloadSettings
+msgid "Download Settings"
+msgstr "설정 다운로드"
+
+#. i18n: keyword: UpcomingBetasTitle
+msgid "Testing of Upcoming Projects"
+msgstr "출시 예정 프로젝트 테스트"
+
+#. i18n: keyword: UpcomingBetasDescription
+msgid "You can register for testing alpha and beta projects in which you are interested. You will receive an email if you are accepted into one."
+msgstr "관심 있는 프로젝트의 알파 및 베타 테스트에 신청할 수 있습니다. 참가자로 선정되면 이메일로 알려 드립니다."
+
+#. i18n: keyword: BetaStatus
+msgid "Status:"
+msgstr "상태:"
+
+#. i18n: keyword: BetaStartDate
+msgid "Start:"
+msgstr "시작:"
+
+#. i18n: keyword: BetaRegister
+msgid "Register"
+msgstr "신청"
+
+#. i18n: keyword: BetaRegistered
+msgid "Registered. We will notify you if you have been selected to participate in this test."
+msgstr "신청되었습니다. 테스트 참가자로 선정되면 알려 드립니다."
+
+#. i18n: keyword: BetaAccepted
+msgid "Accepted"
+msgstr "승인됨"
+
+#. i18n: keyword: BetaRegistrationEnded
+msgid "Registration has ended"
+msgstr "신청이 마감되었습니다"
+
+#. i18n: keyword: CommunityTranslations
+msgid "Translations"
+msgstr "번역"
+
+#. i18n: keyword: CommunityTranslationDisclaimer
+msgid "<a href='/community-translations'>This is an unofficial translation.</a>"
+msgstr "<a href='/community-translations'>비공식 번역입니다.</a>"
+
+#. i18n: keyword: CommunityTranslationsDescription
+msgid "If you would like to add a new language or make corrections to the existing text <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>please visit the following link</a> and read the instructions of how to contribute to the translations of the website."
+msgstr "새 언어를 추가하거나 기존 번역을 수정하려면 <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>이 링크를 방문</a>하여 웹사이트 번역에 기여하는 방법을 확인하세요."
+
+#. i18n: keyword: RewardTitle
+msgid "Drops & Rewards (Beta)"
+msgstr "드롭 및 보상(베타)"
+
+#. i18n: keyword: RewardDescription
+msgid "Keep up to date and earn in-game rewards. We'll be adding new rewards from time to time, so check back often to see what's new! Use points to redeem items listed in the page below. Spools are useful inside the games."
+msgstr "최신 소식을 확인하고 게임 내 보상을 받으세요. 새로운 보상을 수시로 추가하니 자주 방문해 보세요! 포인트로 아래 페이지에 나열된 아이템을 교환할 수 있습니다. 실패는 게임 안에서 사용할 수 있습니다."
+
+#. i18n: keyword: RewardLabel
+msgid "Reward"
+msgstr "보상"
+
+#. i18n: keyword: GiftCodeRedeemTitle
+msgid "Redeem a Gift Code"
+msgstr "선물 코드 사용"
+
+#. i18n: keyword: GiftCodeRedeemDesc
+msgid "If you have an item key or gift code, you can redeem it below."
+msgstr "아이템 키나 선물 코드가 있다면 아래에서 사용하세요."
+
+#. i18n: keyword: GiftCodeRedeemButton
+msgid "Redeem Code"
+msgstr "코드 사용"
+
+#. i18n: keyword: RewardClaimButton
+msgid "Claim Reward"
+msgstr "보상 받기"
+
+#. i18n: keyword: RewardWasLinked
+msgid "Successfully Linked!"
+msgstr "연동되었습니다!"
+
+#. i18n: keyword: RewardWasClaimed
+msgid "Successfully Claimed!"
+msgstr "보상을 받았습니다!"
+
+#. i18n: keyword: RewardWasRedeemed
+msgid "Successfully Redeemed!"
+msgstr "교환되었습니다!"
+
+#. i18n: keyword: PlayerOwnsAnotherItemRarity
+msgid "You already own a different rarity version of this item, are you sure you would like to redeem points for it? Please, visit the <a href='/account/game/inventory?game=DST'>game inventory</a> page for more information."
+msgstr "이미 이 아이템의 다른 희귀도 버전을 보유하고 있습니다. 포인트로 교환하시겠습니까? 자세한 내용은 <a href='/account/game/inventory?game=DST'>게임 보관함</a> 페이지를 확인하세요."
+
+#. i18n: keyword: RewardAlternative
+msgid "Alternative"
+msgstr "대체 보상"
+
+#. i18n: keyword: RewardPoints
+msgid "Klei Points"
+msgstr "Klei 포인트"
+
+#. i18n: keyword: RewardSpools
+msgid "Spools"
+msgstr "실패"
+
+#. i18n: keyword: RewardBolts
+msgid "Bolts of Cloth"
+msgstr "천 두루마리"
+
+#. i18n: keyword: RewardFilament
+msgid "Filament"
+msgstr "필라멘트"
+
+#. i18n: keyword: RewardPointsGlossary
+msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
+msgstr "<b>Klei 포인트</b><br>Klei 보상 페이지에서 게임 내 보상으로 교환할 수 있습니다."
+
+#. i18n: keyword: RewardSpoolsGlossary
+msgid "<b>Spools</b><br>Spools are used to weave items in the Curio Cabinet in-game."
+msgstr "<b>실패</b><br>게임 내 치장품 보관함에서 아이템을 제작하는 데 사용합니다."
+
+#. i18n: keyword: RewardBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(Account for PlayStation® and XBox only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>천 두루마리</b><br>(PlayStation® 및 XBox 계정 전용) 게임 내 상점에서 스킨과 묶음 상품을 구매하는 데 사용하는 재화입니다."
+
+#. i18n: keyword: RewardNintendoBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(Nintendo Switch Only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>천 두루마리</b><br>(Nintendo Switch 전용) 게임 내 상점에서 스킨과 묶음 상품을 구매하는 데 사용하는 재화입니다."
+
+#. i18n: keyword: RewardFilamentGlossary
+msgid "<b>Filament</b> is used to print items in the Supply Closet in-game."
+msgstr "<b>필라멘트</b>는 게임 내 보급품 보관함에서 아이템을 출력하는 데 사용합니다."
+
+#. i18n: keyword: RewardPointsAbbreviation
+msgid "pts"
+msgstr "포인트"
+
+#. i18n: keyword: RewardBoltsAbbreviation
+msgid "bolts"
+msgstr "두루마리"
+
+#. i18n: keyword: RewardSpoolsAbbreviation
+msgid "spools"
+msgstr "실패"
+
+#. i18n: keyword: RewardFilamentAbbreviation
+msgid "filament"
+msgstr "필라멘트"
+
+#. i18n: keyword: RewardPointsMinutes
+msgid "min"
+msgstr "분"
+
+#. i18n: keyword: RewardBalance
+msgid "Current Balance"
+msgstr "현재 잔액"
+
+#. i18n: keyword: RewardNameTwitch
+msgid "Watch “Don’t Starve Together” on Twitch"
+msgstr "Twitch에서 Don’t Starve Together 시청"
+
+#. i18n: keyword: RewardNameDouyu
+msgid "Watch “Don’t Starve Together” on DouYu"
+msgstr "DouYu에서 Don’t Starve Together 시청"
+
+#. i18n: keyword: RewardNameBilibili
+msgid "Watch “Don’t Starve Together” on Bilibili"
+msgstr "Bilibili에서 Don’t Starve Together 시청"
+
+#. i18n: keyword: RewardNameYoutube
+msgid "Follow us on YouTube"
+msgstr "YouTube에서 팔로우"
+
+#. i18n: keyword: RewardNameTwitter
+msgid "Follow us on Twitter"
+msgstr "Twitter에서 팔로우"
+
+#. i18n: keyword: RewardNameFacebook
+msgid "Follow us on Facebook"
+msgstr "Facebook에서 팔로우"
+
+#. i18n: keyword: RewardNameWechat
+msgid "Follow us on WeChat"
+msgstr "WeChat에서 팔로우"
+
+#. i18n: keyword: RewardNameInstagram
+msgid "Follow us on Instagram"
+msgstr "Instagram에서 팔로우"
+
+#. i18n: keyword: RewardNameNewsletter
+msgid "Subscribe to our newsletter"
+msgstr "뉴스레터 구독"
+
+#. i18n: keyword: RewardNameMerge
+msgid "Merge Klei Accounts"
+msgstr "Klei 계정 통합"
+
+#. i18n: keyword: RewardNameRedeemableCode
+msgid "Redeemable Code"
+msgstr "교환 코드"
+
+#. i18n: keyword: RewardMessageFacebook
+msgid "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>Follow us on Facebook</a> to claim this reward."
+msgstr "이 보상을 받으려면 <a href='https://www.facebook.com/kleientertainment/' target='_blank'>Facebook에서 팔로우</a>하세요."
+
+#. i18n: keyword: RewardMessageInstagram
+msgid "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>Follow us on Instagram</a> to claim this reward."
+msgstr "이 보상을 받으려면 <a href='https://www.instagram.com/kleientertainment/' target='_blank'>Instagram에서 팔로우</a>하세요."
+
+#. i18n: keyword: RewardMessageNewsletter
+msgid "<a href='/account/settings#marketing-options' target='_blank'>Subscribe to our newsletter</a> to claim this reward."
+msgstr "이 보상을 받으려면 <a href='/account/settings#marketing-options' target='_blank'>뉴스레터를 구독</a>하세요."
+
+#. i18n: keyword: RewardMessagMissingEmail
+msgid "<a href='/account/settings' target='_blank'>Set your email address</a> to claim this reward."
+msgstr "이 보상을 받으려면 <a href='/account/settings' target='_blank'>이메일 주소를 설정</a>하세요."
+
+#. i18n: keyword: RewardMessageMerge
+msgid "<a href='/account/merge' target='_blank'>Merge an account</a> to claim this reward."
+msgstr "이 보상을 받으려면 <a href='/account/merge' target='_blank'>계정을 통합</a>하세요."
+
+#. i18n: keyword: RewardItemCost
+msgid "Cost"
+msgstr "비용"
+
+#. i18n: keyword: RewardItemReedem
+msgid "Redeem"
+msgstr "교환"
+
+#. i18n: keyword: RewardItemReskins
+msgid "Reskins: ${reward.reskins}"
+msgstr "외형 변형: ${reward.reskins}"
+
+#. i18n: keyword: RewardSouvenirReskins
+msgid "Reskins: ${souvenir.reskins}"
+msgstr "외형 변형: ${souvenir.reskins}"
+
+#. i18n: keyword: RewardLinkResultName
+msgid "Reward name:"
+msgstr "보상 이름:"
+
+#. i18n: keyword: RewardLinkClaimedOn
+msgid "Claimed on:"
+msgstr "수령일:"
+
+#. i18n: keyword: RewardLinkResultTitle
+msgid "Reward Link"
+msgstr "보상 링크"
+
+#. i18n: keyword: RewardLinkClaimSuccess
+msgid "Reward Link Claimed!"
+msgstr "보상 링크를 사용했습니다!"
+
+#. i18n: keyword: RewardLinkAlreadyClaimed
+msgid "Reward Link Already Claimed!"
+msgstr "이미 사용한 보상 링크입니다!"
+
+#. i18n: keyword: RewardLinkResultDescriptionPoints
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>축하합니다!</p><p><b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b> 보상을 받을 수 있는 유효한 링크를 찾았습니다.</p><p>잔액이 즉시 갱신됩니다. 이 작업이 계정 잔액에 미친 영향은 '사용자 거래 내역' 페이지에서 확인하세요.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionSpools
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>축하합니다!</p><p><b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b> 보상을 받을 수 있는 유효한 링크를 찾았습니다.</p><p>다음에 플레이할 때 게임에서 보상을 확인할 수 있습니다. 이 작업이 계정 잔액에 미친 영향은 '사용자 거래 내역' 페이지에서 확인하세요.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionItem
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild for <b>{{.Data.ItemName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account inventory.</p>"
+msgstr "<p>축하합니다!</p><p><b>{{.Data.ItemName}}</b> 보상을 받을 수 있는 유효한 링크를 찾았습니다.</p><p>다음에 플레이할 때 게임에서 보상을 확인할 수 있습니다. 이 작업이 계정 보관함에 미친 영향은 '사용자 거래 내역' 페이지에서 확인하세요.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionDefault
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.</p><p>Please refer to the \"User Transactions\" page to understand how this operation affected your account.</p>"
+msgstr "<p>축하합니다!</p><p>유효한 보상 링크를 찾았습니다.</p><p>이 작업이 계정에 미친 영향은 '사용자 거래 내역' 페이지에서 확인하세요.</p>"
+
+#. i18n: keyword: CreatorRewardLinkDescription
+msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>."
+msgstr "<p>축하합니다!</p><p><b>{{.Data.RewardLink.AmbassadorName}}</b> 님이 <b>{{.Data.RewardLink.GiveawayName}}</b> 증정 이벤트를 위해 만든 크리에이터 링크를 찾았습니다."
+
+#. i18n: keyword: CreatorRewardLinkExpiryDays
+msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
+msgstr "이 링크는 <b>${expiryDays}일</b> 후(${expiryDate}) 만료됩니다."
+
+#. i18n: keyword: CreatorRewardLinkExpiryHours
+msgid "This link will expire in <b>${expiryHours} hours</b>."
+msgstr "이 링크는 <b>${expiryHours}시간</b> 후 만료됩니다."
+
+#. i18n: keyword: CreatorRewardLinkRedeemExplanation
+msgid "You are currently logged in as <b>${profile.name}</b>."
+msgstr "현재 <b>${profile.name}</b> 계정으로 로그인되어 있습니다."
+
+#. i18n: keyword: CreatorRewardLinkRedeemExplanation2
+msgid "If you would like to redeem this reward to a different account, please log in to that account first."
+msgstr "다른 계정으로 이 보상을 받으려면 먼저 해당 계정에 로그인하세요."
+
+#. i18n: keyword: CreatorRewardLinkClaim
+msgid "Claim as <b>${profile.name}</b>"
+msgstr "<b>${profile.name}</b> 계정으로 받기"
+
+#. i18n: keyword: Claiming
+msgid "Claiming..."
+msgstr "받는 중…"
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccess
+msgid "You've successfully redeemed this creator link!"
+msgstr "크리에이터 링크의 보상을 받았습니다!"
+
+#. i18n: keyword: CreatorRewardLinkRedeemBalanceWillUpdate
+msgid "Your balance will immediately update."
+msgstr "잔액이 즉시 갱신됩니다."
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessFindItIngame
+msgid "You will find this reward in-game next time you play."
+msgstr "다음에 플레이할 때 게임에서 이 보상을 확인할 수 있습니다."
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessTransactionExplanation
+msgid "Please refer to the \"User Transactions\" page to understand how this operation affected your account."
+msgstr "이 작업이 계정에 미친 영향은 '사용자 거래 내역' 페이지에서 확인하세요."
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
+msgid "An email has been sent to <b>${profile.email}</b> with your code."
+msgstr "코드가 포함된 이메일을 <b>${profile.email}</b> 주소로 보냈습니다."
+
+#. i18n: keyword: E_INVALID_REFERRER
+msgid "Oops, it looks like this link has been accessed from the wrong location."
+msgstr "잘못된 경로를 통해 이 링크에 접속한 것 같습니다."
+
+#. i18n: keyword: E_TRANSACTION_REPLAY
+msgid "Whoa! It looks like you already clicked this link before. You can only redeem this reward once."
+msgstr "이 링크를 이미 클릭한 것 같습니다! 이 보상은 한 번만 받을 수 있습니다."
+
+#. i18n: keyword: GiftRedemptionTitle
+msgid "Gift Redemption"
+msgstr "선물 받기"
+
+#. i18n: keyword: GiftRedemptionDescription
+msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
+msgstr "안녕하세요! 아이템 키나 선물 코드가 있으신가요? 지금 사용하시겠습니까? 아래 양식에 코드를 입력하면 눈 깜짝할 사이에 아이템을 드립니다. <em>&mdash;눈을 아주 빨리 깜빡일 수 있다면 몇 밀리초만 눈을 감아 주세요&mdash;</em>"
+
+#. i18n: keyword: GiftRedemptionGoToValidation
+msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
+msgstr "코드를 사용하지 않고 유효한지만 확인하려면 <a href='/account/validate-gift'>선물 코드 확인 페이지</a>로 이동하세요."
+
+#. i18n: keyword: GiftCodeLabel
+msgid "Enter Your Code"
+msgstr "코드 입력"
+
+#. i18n: keyword: GiftRedemptionSubmitButton
+msgid "Redeem Code"
+msgstr "코드 사용"
+
+#. i18n: keyword: GiftRedemptionSuccess
+msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
+msgstr "축하합니다! 선물 코드 <b>{{ .Data.Code }}</b> 사용이 완료되었습니다.</p><p>시공간 포털의 이상 현상으로 인해 배송 시간이 달라질 수 있습니다. Klei는 기다림으로 인한 마음의 상처에 책임지지 않습니다. 선물로 인해 자랑하고 싶은 마음, 뜻밖의 기쁨, 더 즐거운 게임 경험이 생길 수 있습니다."
+
+#. i18n: keyword: GiftRedemptionAgainButton
+msgid "Click here to redeem another gift"
+msgstr "다른 선물을 받으려면 여기를 클릭하세요"
+
+#. i18n: keyword: ValidateGiftTitle
+msgid "Gift Code Validation"
+msgstr "선물 코드 확인"
+
+#. i18n: keyword: ValidateGiftDescription
+msgid "Use this page to check if your gift code is valid and has not been redeemed yet. This will NOT redeem the gift code. "
+msgstr "선물 코드가 유효하며 아직 사용되지 않았는지 확인할 수 있습니다. 이 과정에서는 선물 코드가 사용되지 않습니다. "
+
+#. i18n: keyword: ValidateGiftSubmitButton
+msgid "Validate Code"
+msgstr "코드 확인"
+
+#. i18n: keyword: ValidateGiftAgainButton
+msgid "Click here to validate another code"
+msgstr "다른 코드를 확인하려면 여기를 클릭하세요"
+
+#. i18n: keyword: ValidateGiftInvalid
+msgid "<b>\"{{ .Data.Code }}\"</b> is not a valid code."
+msgstr "<b>\"{{ .Data.Code }}\"</b> 코드는 유효하지 않습니다."
+
+#. i18n: keyword: ValidateGiftRedeemed
+msgid "<b>\"{{ .Data.Code }}\"</b> has already been redeemed."
+msgstr "<b>\"{{ .Data.Code }}\"</b> 코드는 이미 사용되었습니다."
+
+#. i18n: keyword: ValidateGiftValid
+msgid "<b>\"{{ .Data.Code }}\"</b> is a valid code and has not been redeemed yet."
+msgstr "<b>\"{{ .Data.Code }}\"</b> 코드는 유효하며 아직 사용되지 않았습니다."
+
+#. i18n: keyword: ViewTransactionsPage
+msgid "You can view all of your recent transactions <a href=\"/account/transactions\">here</a>."
+msgstr "최근 거래 내역은 <a href=\"/account/transactions\">여기</a>에서 모두 확인할 수 있습니다."
+
+#. i18n: keyword: LP_STEAM_Username
+msgid "Steam username"
+msgstr "Steam 사용자 이름"
+
+#. i18n: keyword: LP_EPIC_Username
+msgid "Epic Games username"
+msgstr "Epic Games 사용자 이름"
+
+#. i18n: keyword: LP_XBL_Username
+msgid "Xbox Network username"
+msgstr "Xbox Network 사용자 이름"
+
+#. i18n: keyword: LP_RAIL_Username
+msgid "WeGame username"
+msgstr "WeGame 사용자 이름"
+
+#. i18n: keyword: LP_NINTENDO_Username
+msgid "Nintendo username"
+msgstr "Nintendo 사용자 이름"
+
+#. i18n: keyword: LP_NETFLIX_Username
+msgid "Netflix username"
+msgstr "Netflix 사용자 이름"
+
+#. i18n: keyword: MergeFailedTitle
+msgid "Account Merging Failed"
+msgstr "계정 통합 실패"
+
+#. i18n: keyword: MergeFailedErrorDescription
+msgid "An error has occured while merging the following KUs:"
+msgstr "다음 KU를 통합하는 중 오류가 발생했습니다:"
+
+#. i18n: keyword: MergeFailedSourceKU
+msgid "<b>Source KU:</b> {{ .Data.SourceKU }}"
+msgstr "<b>원본 KU:</b> {{ .Data.SourceKU }}"
+
+#. i18n: keyword: MergeFailedDestinationKU
+msgid "<b>Destination KU:</b> {{ .Data.DestinationKU }}"
+msgstr "<b>대상 KU:</b> {{ .Data.DestinationKU }}"
+
+#. i18n: keyword: MergeFailedDescription
+msgid "You have been logged out of your account. Please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
+msgstr "계정에서 로그아웃되었습니다. <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>고객 지원에 문의</a>하여 도움을 받으세요. "
+
+#. i18n: keyword: E_INVALID_CODE
+msgid "Item key or gift code is invalid."
+msgstr "아이템 키 또는 선물 코드가 유효하지 않습니다."
+
+#. i18n: keyword: E_ALREADY_USED
+msgid "Item key or gift code has already been used."
+msgstr "이미 사용된 아이템 키 또는 선물 코드입니다."
+
+#. i18n: keyword: E_INVALID_PLATFORM
+msgid "The token used to redeem the gift code does not support the gaming platform you selected."
+msgstr "선물 코드 사용에 쓰인 토큰은 선택한 게임 플랫폼을 지원하지 않습니다."
+
+#. i18n: keyword: E_INVALID_TOKENTYPE
+msgid "The token used to redeem the gift code has a different purpose."
+msgstr "선물 코드 사용에 쓰인 토큰은 다른 용도로 발급된 것입니다."
+
+#. i18n: keyword: Facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. i18n: keyword: Instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. i18n: keyword: Twitch
+msgid "Twitch"
+msgstr "Twitch"
+
+#. i18n: keyword: Douyu
+msgid "Douyu"
+msgstr "Douyu"
+
+#. i18n: keyword: Bilibili
+msgid "Bilibili"
+msgstr "Bilibili"
+
+#. i18n: keyword: SupportTitle
+msgid "Submit a Support Request"
+msgstr "지원 요청 제출"
+
+#. i18n: keyword: SupportDescription
+msgid "Please enter the details of your request. A member of our support staff will respond as soon as possible."
+msgstr "요청 내용을 자세히 입력하세요. 지원 담당자가 최대한 빨리 답변해 드리겠습니다."
+
+#. i18n: keyword: SupportSuccess
+msgid "Your support request was successfully recorded. A member of our support staff will respond as soon as possible. Thank you for your patience."
+msgstr "지원 요청이 접수되었습니다. 지원 담당자가 최대한 빨리 답변해 드리겠습니다. 기다려 주셔서 감사합니다."
+
+#. i18n: keyword: SupportName
+msgid "Name"
+msgstr "이름"
+
+#. i18n: keyword: SupportGame
+msgid "Game"
+msgstr "게임"
+
+#. i18n: keyword: SupportCategory
+msgid "Category"
+msgstr "분류"
+
+#. i18n: keyword: SupportAttachments
+msgid "Attachments"
+msgstr "첨부 파일"
+
+#. i18n: keyword: SupportDetails
+msgid "Details"
+msgstr "상세 내용"
+
+#. i18n: keyword: SupportSubmit
+msgid "Submit"
+msgstr "제출"
+
+#. i18n: keyword: E_ZENDESK_AUTH_PROBLEMS
+msgid "Could not authenticate you. Check your email address or register."
+msgstr "사용자를 인증할 수 없습니다. 이메일 주소를 확인하거나 가입하세요."
+
+#. i18n: keyword: E_ZENDESK_EMAIL_IS_MISSING
+msgid "Please <a href='/account/settings'>associate a valid email address to your account</a>. Otherwise, we will not be able to reply to your support request."
+msgstr "<a href='/account/settings'>계정에 유효한 이메일 주소를 등록</a>하세요. 이메일 주소가 없으면 지원 요청에 답변해 드릴 수 없습니다."
+
+#. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
+msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
+msgstr "고객 지원 시스템은 이메일 주소를 인증한 플레이어만 이용할 수 있습니다. '사용자 정보'로 이동하여 '환경 설정' 패널 아래의 '인증' 버튼을 누르세요."
+
+#. i18n: keyword: E_ZENDESK_COOLDOWN_TIME
+msgid "You already submitted a support request a few minutes ago. Please wait a few minutes to give us time to reply to you and other users."
+msgstr "몇 분 전에 이미 지원 요청을 제출했습니다. 고객님과 다른 사용자의 요청에 답변할 수 있도록 잠시 기다려 주세요."
+
+#. i18n: keyword: E_ZENDESK_USER_HAS_ALREADY_BEEN_TAKEN
+msgid "It looks like your email address has already been used to create a support identifier with a different Klei account. We can not create duplicate support accounts, so you will need to log in using your secondary Klei account to send a support ticket."
+msgstr "이 이메일 주소는 이미 다른 Klei 계정의 고객 지원 식별 정보를 만드는 데 사용된 것 같습니다. 중복된 지원 계정은 만들 수 없으므로 다른 Klei 계정으로 로그인하여 지원 요청을 제출해야 합니다."
+
+#. i18n: keyword: E_ZENDESK_INVALID_IAT_PARAMETER
+msgid "There was a problem establish a secure connection between Klei Entertainment and Zendesk. These errors are usually temporary, please wait five minutes and try again. If the issue persists, please send us an email instead."
+msgstr "Klei Entertainment와 Zendesk 사이에 보안 연결을 설정하는 중 문제가 발생했습니다. 대개 일시적인 오류이므로 5분 후에 다시 시도하세요. 문제가 계속되면 이메일로 문의해 주세요."
+
+#. i18n: keyword: EmailAuthRequired
+msgid "Email Authentication Required. Please check your email and click the authentication link."
+msgstr "이메일 인증이 필요합니다. 이메일을 확인하고 인증 링크를 클릭하세요."
+
+#. i18n: keyword: EnterDOB
+msgid "Please Enter Your Date of Birth"
+msgstr "생년월일을 입력하세요"
+
+#. i18n: keyword: VerifyAge
+msgid "Please verify your age to complete registration."
+msgstr "가입을 완료하려면 나이를 확인하세요."
+
+#. i18n: keyword: ErrorDOBFormat
+msgid "Error - Date of Birth: Date of Birth Fields need to be entered in the correct format (DD/MM/YYYY)"
+msgstr "생년월일 오류: 생년월일을 올바른 형식(DD/MM/YYYY)으로 입력해야 합니다"
+
+#. i18n: keyword: ErrorTooYoung
+msgid "Whoa There, Whipper-Snapper. You need to be 13 years of age or older to register for an account."
+msgstr "잠깐만요, 꼬마 친구! 계정을 만들려면 만 13세 이상이어야 합니다."
+
+#. i18n: keyword: EmailInvalid
+msgid "Invalid Email. Please check that the email address you entered is in the correct format. (Example name@email.com)"
+msgstr "유효하지 않은 이메일입니다. 입력한 이메일 주소의 형식이 올바른지 확인하세요. (예: name@email.com)"
+
+#. i18n: keyword: Error
+msgid "Error"
+msgstr "오류"
+
+#. i18n: keyword: NewAccount
+msgid "Create A New Account"
+msgstr "새 계정 만들기"
+
+#. i18n: keyword: EmailInfoText
+msgid "Your email address will be used to manage your account. We will send a confirmation email here as well."
+msgstr "이메일 주소는 계정 관리에 사용됩니다. 확인 이메일도 이 주소로 보내 드립니다."
+
+#. i18n: keyword: DOBInfoText
+msgid "Date of birth is required for age verification, security, and account recovery support."
+msgstr "생년월일은 나이 확인, 보안 및 계정 복구 지원에 필요합니다."
+
+#. i18n: keyword: EmailNewsletterText
+msgid "Get emails for major announcements, events and promotions. You may change this setting later."
+msgstr "주요 공지, 이벤트 및 프로모션 이메일을 받아 보세요. 나중에 설정을 변경할 수 있습니다."
+
+#. i18n: keyword: EULACheck
+msgid "Please review the EULA terms and agree by selecting the checkbox. You must agree with the EULA to continue."
+msgstr "최종 사용자 사용권 계약을 읽고 확인란을 선택하여 동의하세요. 계속하려면 계약에 동의해야 합니다."
+
+#. i18n: keyword: ResendAccountInfo
+msgid "Re-send Account Activation email"
+msgstr "계정 활성화 이메일 다시 보내기"
+
+#. i18n: keyword: AwaitingVerification
+msgid "Your account has been created previously, but is still awaiting email verification.  Check your email account for a message sent from noreply@kleientertainment.com and click the verification link contained therein to complete your account registration.  Be sure to check your Spam or Junk folders if you can’t find the email."
+msgstr "이전에 생성한 계정이지만 아직 이메일 인증이 완료되지 않았습니다. noreply@kleientertainment.com에서 보낸 이메일의 인증 링크를 클릭하여 가입을 완료하세요. 이메일이 보이지 않으면 스팸 메일함도 확인하세요."
+
+#. i18n: keyword: ResendVerification
+msgid "If you still can’t find the email, you can complete the form below to have the verification email re-sent.  You may use a different email address. Please double-check it for accuracy!"
+msgstr "이메일을 찾을 수 없다면 아래 양식을 작성하여 인증 이메일을 다시 받을 수 있습니다. 다른 이메일 주소를 사용해도 됩니다. 주소가 정확한지 꼭 확인하세요!"
+
+#. i18n: keyword: LoadingSteamProfile
+msgid "Loading Steam Profile…"
+msgstr "Steam 프로필 불러오는 중…"
+
+#. i18n: keyword: AOLNote
+msgid "NOTE: At this time AOL email addresses are experiencing issues receiving validation emails. If you are using an @aol email address, you may not receive your confirmation email until this issue is resolved. We recommend using an email address from another provider."
+msgstr "참고: 현재 AOL 이메일 주소로 인증 메일이 수신되지 않는 문제가 있습니다. @aol 주소를 사용한다면 문제가 해결될 때까지 확인 이메일을 받지 못할 수 있습니다. 다른 서비스의 이메일 주소를 사용하는 것을 권장합니다."
+
+#. i18n: keyword: DOBUsage
+msgid "Date of birth (to verify your age)"
+msgstr "생년월일(나이 확인용)"
+
+#. i18n: keyword: EULAAgreement
+msgid "I agree to the <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
+msgstr "<a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>최종 사용자 사용권 계약</a>에 동의합니다"
+
+#. i18n: keyword: PrivatePolicyAgreement
+msgid "By signing up, you are agreeing to our <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Privacy Policy</a>"
+msgstr "가입하면 <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>개인정보 처리방침</a>에 동의하게 됩니다"
+
+#. i18n: keyword: SignUpFollow
+msgid "Thanks for signing up! Feel free to follow us on <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> and <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>."
+msgstr "가입해 주셔서 감사합니다! <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a>, <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>에서도 팔로우해 주세요."
+
+#. i18n: keyword: KleiEntertainment
+msgid "Klei Entertainment"
+msgstr "Klei Entertainment"
+
+#. i18n: keyword: ErrorURLMalformed
+msgid "The URL you used to arrive here is malformed and missing required parameters."
+msgstr "이 페이지로 이동할 때 사용한 URL의 형식이 잘못되었으며 필수 매개변수가 누락되었습니다."
+
+#. i18n: keyword: UnableConnectSteam
+msgid "Failed to connect to Steam"
+msgstr "Steam 연결 실패"
+
+#. i18n: keyword: RevertAccountLimboTitle
+msgid "Account marked for deletion"
+msgstr "삭제 예정인 계정"
+
+#. i18n: keyword: RevertAccountLimboDescription
+msgid "Your account with User ID <b>{{ .Data.KU }}</b> has been marked for deletion and will be permanently unrecoverable within 30 days.<br>If you would like to recover your account, please press the \"Recover Account\" button."
+msgstr "사용자 ID가 <b>{{ .Data.KU }}</b>인 계정은 삭제 예정이며, 30일 이내에 영구적으로 복구할 수 없게 됩니다.<br>계정을 복구하려면 '계정 복구' 버튼을 누르세요."
+
+#. i18n: keyword: RevertAccountLimboConfirm
+msgid "Recover Account"
+msgstr "계정 복구"
+
+#. i18n: keyword: E_JSON_BAD_EOF
+msgid "The server was unable to read the data you submitted. Please try again later."
+msgstr "서버가 제출된 데이터를 읽을 수 없습니다. 나중에 다시 시도하세요."
+
+#. i18n: keyword: E_AUTH_FAILURE
+msgid "The authentication information provided did not match an existing account."
+msgstr "입력한 인증 정보와 일치하는 계정이 없습니다."
+
+#. i18n: keyword: E_EMAIL_IN_USE
+msgid "The email address is already being used."
+msgstr "이미 사용 중인 이메일 주소입니다."
+
+#. i18n: keyword: E_FAILED_SENDING_EMAIL
+msgid "There was a problem on the mail server. Please try again later."
+msgstr "메일 서버에 문제가 발생했습니다. 나중에 다시 시도하세요."
+
+#. i18n: keyword: E_FIELD_IN_USE
+msgid "That value is already in use by another account. Please use another value."
+msgstr "다른 계정에서 이미 사용 중인 값입니다. 다른 값을 입력하세요."
+
+#. i18n: keyword: E_GAME_NOT_FOUND
+msgid "The game does not exist."
+msgstr "존재하지 않는 게임입니다."
+
+#. i18n: keyword: E_REWARD_REPLAYED
+msgid "This reward has already been claimed, your balances have been updated!"
+msgstr "이미 받은 보상입니다. 잔액이 갱신되었습니다!"
+
+#. i18n: keyword: E_REWARD_LINK_INVALID
+msgid "This link doesn't exist. Please check that you have copied it correctly."
+msgstr "존재하지 않는 링크입니다. 올바르게 복사했는지 확인하세요."
+
+#. i18n: keyword: E_REWARD_LINK_EXPIRED
+msgid "Sorry, this link has expired."
+msgstr "만료된 링크입니다."
+
+#. i18n: keyword: E_REWARD_LINK_CLAIMED
+msgid "Sorry, this link was already claimed."
+msgstr "이미 사용된 링크입니다."
+
+#. i18n: keyword: E_REWARD_LINK_CLAIMED_BY_YOU
+msgid "Whoa! It looks like you already clicked this link before. You can only redeem it once."
+msgstr "이미 클릭한 링크인 것 같습니다! 한 번만 사용할 수 있습니다."
+
+#. i18n: keyword: E_REWARD_LINK_REDEEM_FAIL
+msgid "You've claimed this link but we ran into an error while trying to give you the reward. Please try this link again in a few seconds."
+msgstr "링크를 사용했지만 보상을 지급하는 중 오류가 발생했습니다. 몇 초 후에 이 링크를 다시 열어 보세요."
+
+#. i18n: keyword: E_INTERNAL_SERVER_ERROR
+msgid "Internal server error, try again in a few seconds."
+msgstr "서버 내부 오류입니다. 몇 초 후에 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_HTTP_REFERER
+msgid "We are unable to verify the origin of the request, please close this page and start again."
+msgstr "요청이 어디서 전송되었는지 확인할 수 없습니다. 이 페이지를 닫고 처음부터 다시 진행하세요."
+
+#. i18n: keyword: E_INVALID_DISPLAYNAME
+msgid "The user name chosen contained invalid characters."
+msgstr "선택한 사용자 이름에 유효하지 않은 문자가 포함되어 있습니다."
+
+#. i18n: keyword: E_INVALID_EMAIL
+msgid "The email address is not valid. Please check that you entered it correctly."
+msgstr "유효하지 않은 이메일 주소입니다. 올바르게 입력했는지 확인하세요."
+
+#. i18n: keyword: E_INVALID_EMAIL_BY_MAILGUN
+msgid "Your email address is valid. However, the third-party service that we use to send messages has blacklisted you, which means we will not be able to send verification codes, newsletters, promotions, announcements, and any other type of electronic message. Your Klei account will remain unverified, and you will lose access to some features, but you can still play our games. To fix this problem, you need to input a different email address."
+msgstr "이메일 주소는 유효하지만, 이메일 발송에 사용하는 외부 서비스의 차단 목록에 등록되어 있습니다. 따라서 인증 코드, 뉴스레터, 프로모션, 공지 및 기타 이메일을 보내 드릴 수 없습니다. Klei 계정은 미인증 상태로 유지되며 일부 기능을 사용할 수 없지만, 게임은 계속 플레이할 수 있습니다. 이 문제를 해결하려면 다른 이메일 주소를 입력하세요."
+
+#. i18n: keyword: E_INVALID_PASSWORD
+msgid "The password provided is invalid."
+msgstr "입력한 비밀번호가 유효하지 않습니다."
+
+#. i18n: keyword: E_INVALID_SESSION
+msgid "Session has expired, you have to log in once again."
+msgstr "세션이 만료되었습니다. 다시 로그인해야 합니다."
+
+#. i18n: keyword: E_INVALID_SESSION_SAFARI
+msgid "Session has expired, you have to log in once again. <b>Are you using Safari?</b> If yes, please use an alternative web browser for now. <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit’s new Tracking Prevention Policy</a>, which is built in the newest versions of Safari, have inadvertently disabled the communication between the website and the back-end servers."
+msgstr "세션이 만료되었습니다. 다시 로그인해야 합니다. <b>Safari를 사용 중인가요?</b> 그렇다면 당분간 다른 웹 브라우저를 사용해 주세요. 최신 Safari에 적용된 <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit의 새로운 추적 방지 정책</a>으로 인해 웹사이트와 백엔드 서버 사이의 통신이 의도치 않게 차단되었습니다."
+
+#. i18n: keyword: E_STEAM_SERVICE_UNAVAILABLE
+msgid "The Steam service is unavailable."
+msgstr "Steam 서비스를 이용할 수 없습니다."
+
+#. i18n: keyword: E_INVALID_STEAM_REQUEST
+msgid "Fail to authenticate your Steam account without an Internet connection."
+msgstr "인터넷에 연결되어 있지 않아 Steam 계정을 인증할 수 없습니다."
+
+#. i18n: keyword: E_INVALID_STEAM_TICKET
+msgid "Fail to authenticate your Steam account. Please try again later."
+msgstr "Steam 계정 인증에 실패했습니다. 나중에 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_STEAMID
+msgid "The SteamID is not valid."
+msgstr "유효하지 않은 SteamID입니다."
+
+#. i18n: keyword: E_INVALID_DATE
+msgid "The date is invalid."
+msgstr "유효하지 않은 날짜입니다."
+
+#. i18n: keyword: E_INVALID_OAUTH_CODE
+msgid "The authorization code is invalid, try again."
+msgstr "유효하지 않은 인증 코드입니다. 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_OAUTH_STATE
+msgid "The authorization state is invalid, try again."
+msgstr "유효하지 않은 인증 상태입니다. 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_OAUTH_TOKEN
+msgid "The OAuth access token is missing, try again."
+msgstr "OAuth 접근 토큰이 누락되었습니다. 다시 시도하세요."
+
+#. i18n: keyword: E_KU_NOT_FOUND
+msgid "It was not possible to get a copy of the information associated to your user account."
+msgstr "사용자 계정에 연결된 정보를 가져올 수 없습니다."
+
+#. i18n: keyword: E_INVALID_TOKEN
+msgid "The server token is not valid anymore."
+msgstr "서버 토큰이 더 이상 유효하지 않습니다."
+
+#. i18n: keyword: E_EXPIRED_TOKEN
+msgid "The server token is not valid anymore because it has expired."
+msgstr "서버 토큰이 만료되어 더 이상 유효하지 않습니다."
+
+#. i18n: keyword: E_BANNED
+msgid "Your account has been banned."
+msgstr "계정 이용이 정지되었습니다."
+
+#. i18n: keyword: E_LOGIN_ERROR
+msgid "We cannot validate your credentials right now. Try again after a few minutes."
+msgstr "지금은 로그인 정보를 확인할 수 없습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_LOGIN_ERROR_BANNED
+msgid "You are not allowed to log in with this account because it has been banned."
+msgstr "이용이 정지된 계정이므로 로그인할 수 없습니다."
+
+#. i18n: keyword: E_LOGIN_ERROR_DELETED
+msgid "Your account has been marked for deletion and will be permanently unrecoverable within 30 days. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "계정이 삭제 예정이며, 30일 이내에 영구적으로 복구할 수 없게 됩니다. 도움이 더 필요하면 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>고객 지원에 문의</a>하세요."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUTH
+msgid "The authentication failed. The details have been sent to the administrators to investigate. Try again after a few minutes."
+msgstr "인증에 실패했습니다. 조사를 위해 관리자에게 상세 내용을 보냈습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_MISSING
+msgid "The platform you are coming from didn’t provide us with the code to validate your account."
+msgstr "접속한 플랫폼에서 계정 인증에 필요한 코드를 제공하지 않았습니다."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUDIENCE
+msgid "The authentication code was generated for a different platform."
+msgstr "다른 플랫폼용으로 발급된 인증 코드입니다."
+
+#. i18n: keyword: E_LOGIN_ERROR_FROM_XBOX
+msgid "Unable to log in with that account at this time. Please sign-in at Xbox.com to resolve the issue with your Xbox Network account."
+msgstr "지금은 해당 계정으로 로그인할 수 없습니다. Xbox.com에 로그인하여 Xbox Network 계정의 문제를 해결하세요."
+
+#. i18n: keyword: E_SESSION_ALREADY_EXISTS
+msgid "It appears you already have a valid session. If you want to login using a different gaming platform, please log out first."
+msgstr "이미 유효한 세션이 있는 것 같습니다. 다른 게임 플랫폼으로 로그인하려면 먼저 로그아웃하세요."
+
+#. i18n: keyword: E_MISSING_DATA
+msgid "There’s not enough data to execute this action."
+msgstr "이 작업을 실행하는 데 필요한 데이터가 부족합니다."
+
+#. i18n: keyword: E_MISSING_FIELD
+msgid "You must provide a Steam ID, user name, or email address."
+msgstr "Steam ID, 사용자 이름 또는 이메일 주소를 입력해야 합니다."
+
+#. i18n: keyword: E_MUST_VALIDATE_EMAIL
+msgid "The account has already been created, but is awaiting validation.  Check your email."
+msgstr "이미 생성된 계정이지만 인증을 기다리고 있습니다. 이메일을 확인하세요."
+
+#. i18n: keyword: E_EMAIL_ALREADY_SET
+msgid "The account already has an email set."
+msgstr "이미 이메일 주소가 설정된 계정입니다."
+
+#. i18n: keyword: E_NO_AUTH
+msgid "No authentication mechanism provided"
+msgstr "인증 방식이 제공되지 않았습니다"
+
+#. i18n: keyword: E_NO_EULA
+msgid "You must agree to the End User License Agreement in order to proceed."
+msgstr "계속하려면 최종 사용자 사용권 계약에 동의해야 합니다."
+
+#. i18n: keyword: E_NO_GAME_OWNERSHIP
+msgid "You do not appear to own the game."
+msgstr "해당 게임을 보유하고 있지 않은 것 같습니다."
+
+#. i18n: keyword: E_NO_PASSWORD_RESET_CODE
+msgid "No password change request was make for your account."
+msgstr "이 계정에 대한 비밀번호 변경 요청이 없습니다."
+
+#. i18n: keyword: E_NOT_FOUND
+msgid "DisplayName / Email not found"
+msgstr "표시 이름 또는 이메일을 찾을 수 없습니다"
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_EXPIRED
+msgid "This password change request has expired. Please make a new request if you still require a new password."
+msgstr "비밀번호 변경 요청이 만료되었습니다. 새 비밀번호가 필요하다면 다시 요청하세요."
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_MISMATCH
+msgid "Password code mismatch."
+msgstr "비밀번호 재설정 코드가 일치하지 않습니다."
+
+#. i18n: keyword: E_POST_DATA_STATUS
+msgid "Internal Server Error: The details has been sent to the Klei development team."
+msgstr "서버 내부 오류: Klei 개발팀에 상세 내용을 보냈습니다."
+
+#. i18n: keyword: E_NO_SUPPORT_ENTRY
+msgid "There is no information about this event in our system logs."
+msgstr "시스템 로그에 이 이벤트에 대한 정보가 없습니다."
+
+#. i18n: keyword: E_STEAM_USER_OFFLINE
+msgid "Steam user is offline."
+msgstr "Steam 사용자가 오프라인 상태입니다."
+
+#. i18n: keyword: E_STEAMID_IN_USE
+msgid "This Steam account is already in use."
+msgstr "이미 사용 중인 Steam 계정입니다."
+
+#. i18n: keyword: E_UNKNOWN_GAME
+msgid "The game is unknown."
+msgstr "알 수 없는 게임입니다."
+
+#. i18n: keyword: E_UNKNOWN_STEAMID
+msgid "The Steam ID was not recognized."
+msgstr "Steam ID를 인식할 수 없습니다."
+
+#. i18n: keyword: E_USERNAME_TAKEN
+msgid "That user name is already in use by another account. Please choose another name."
+msgstr "다른 계정에서 이미 사용 중인 사용자 이름입니다. 다른 이름을 선택하세요."
+
+#. i18n: keyword: E_WHIPPERSNAPPER
+msgid "You must be at least 13 years old to register an account."
+msgstr "계정을 만들려면 만 13세 이상이어야 합니다."
+
+#. i18n: keyword: E_INVALID_BIRTHDAY
+msgid "Invalid date of birth, date must be in this format: YYYY-MM-DD"
+msgstr "유효하지 않은 생년월일입니다. YYYY-MM-DD 형식으로 입력해야 합니다"
+
+#. i18n: keyword: E_TWITCH_NO_REFRESH_TOKEN
+msgid "Twitch refresh token is missing, please unlink and re-link your Twitch account and try again."
+msgstr "Twitch 갱신 토큰이 누락되었습니다. Twitch 계정 연동을 해제한 후 다시 연동하여 시도하세요."
+
+#. i18n: keyword: E_TWITCH_BAD_REQUEST
+msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
+msgstr "Twitch에서 Klei 계정 연결 요청을 거부했습니다. 대개 Twitch 인증 서버의 일시적인 문제입니다. 몇 분 후에 <a href='/account/twitch/link'>다시 시도</a>하세요."
+
+#. i18n: keyword: E_TWITCH_DATA_CONFLICT
+msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
+msgstr "게임 ID가 이미 다른 Twitch 계정과 연결된 것 같습니다. 브라우저에서 시크릿 모드나 비공개 모드 등으로 새 세션을 열고 다른 Twitch 계정에 로그인하세요. '설정'에서 '연결'로 이동하여 'Klei Entertainment' 앱 연결을 해제한 다음, 이 페이지로 돌아와 Twitch 계정 연결을 다시 시도하세요."
+
+#. i18n: keyword: E_TWITCH_DELETED_SECRET
+msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
+msgstr "Twitch에서 저희 앱의 인증 정보를 확인하는 데 문제가 있습니다. 대개 Twitch 내부 서비스의 서버 오류로 발생합니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_TWITCH_BLACKLISTED
+msgid "The option to link a Twitch account with your Klei account has been removed. If you think this is a mistake, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>please contact us</a>."
+msgstr "Klei 계정에 Twitch 계정을 연동하는 기능이 제거되었습니다. 오류라고 생각되면 <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>문의해 주세요</a>."
+
+#. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Twitch account."
+msgstr "Klei 계정에 이미 Twitch 계정이 연결되어 있습니다."
+
+#. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Klei 계정과 Twitch의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>Twitch 프로필을 방문</a>하여 'Klei Entertainment' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_TWITCH_INTERNAL_SERVER_ERROR
+msgid "Twitch servers are having problems processing this operation. Please wait a few minutes and try again."
+msgstr "Twitch 서버가 이 작업을 처리하는 데 문제가 있습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
+msgid "Your Twitch account is already linked with a Klei User ID."
+msgstr "Twitch 계정이 이미 Klei 사용자 ID와 연동되어 있습니다."
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
+msgid "This game doesn’t support additional servers yet."
+msgstr "이 게임은 아직 추가 서버를 지원하지 않습니다."
+
+#. i18n: keyword: E_ALREADY_JOINED_BETA
+msgid "Your account is already registered for this beta."
+msgstr "이미 이 베타 테스트에 신청한 계정입니다."
+
+#. i18n: keyword: E_NOT_ACTIVE_BETA
+msgid "The beta is not active anymore."
+msgstr "더 이상 진행 중인 베타 테스트가 아닙니다."
+
+#. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
+msgid "You must own the base game to participate in this test."
+msgstr "이 테스트에 참여하려면 기본 게임을 보유해야 합니다."
+
+#. i18n: keyword: E_CANNOT_PARSE_FORM
+msgid "Your computer sent incorrect data to the server."
+msgstr "컴퓨터에서 서버로 잘못된 데이터를 보냈습니다."
+
+#. i18n: keyword: E_CONTEXT_CANCELED
+msgid "The operation was interrupted. Please try again."
+msgstr "작업이 중단되었습니다. 다시 시도하세요."
+
+#. i18n: keyword: E_STEAM_FORBIDDEN
+msgid "Your account has been temporarily blocked by Steam."
+msgstr "Steam에서 계정을 일시적으로 차단했습니다."
+
+#. i18n: keyword: E_STEAM_INTERNAL_SERVER_ERROR
+msgid "Steam servers are currently offline."
+msgstr "현재 Steam 서버가 오프라인 상태입니다."
+
+#. i18n: keyword: E_STEAM_INVALID_RETURN_TO
+msgid "Steam redirected you to the incorrect URL, we cannot validate your credentials here. Please clear your web browser cache and cookies, and try to login one more time. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "Steam이 잘못된 URL로 이동시켜 여기서는 로그인 정보를 확인할 수 없습니다. 브라우저 캐시와 쿠키를 삭제하고 다시 로그인하세요. 도움이 더 필요하면 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>고객 지원에 문의</a>하세요."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_FORBIDDEN
+msgid "Steam prevented us from showing your profile information."
+msgstr "Steam에서 프로필 정보 표시를 차단했습니다."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_TOO_MANY_REQUESTS
+msgid "We are unable to show your profile information because your computer is sending too many requests to Steam."
+msgstr "컴퓨터가 Steam에 너무 많은 요청을 보내고 있어 프로필 정보를 표시할 수 없습니다."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_INTERNAL_SERVER_ERROR
+msgid "Steam servers are unavailable at the moment."
+msgstr "현재 Steam 서버를 이용할 수 없습니다."
+
+#. i18n: keyword: E_STEAM_E502_L3
+msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
+msgstr "현재 Steam 서버를 이용할 수 없습니다. 대개 대규모 할인 행사 시작 후 한두 시간 동안 발생하는 문제입니다. 도움이 더 필요하면 Steam 고객 지원팀에 문의하세요."
+
+#. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
+msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
+msgstr "Steam 게임 내 브라우저로 이 페이지를 보고 있는 것 같습니다. 이 환경에서는 웹사이트의 일부 기능이 제대로 작동하지 않을 수 있습니다. 문제가 발생하면 Steam 외부의 일반 웹 브라우저를 사용해 보세요."
+
+#. i18n: keyword: E_OPENID_INVALID_MODE
+msgid "The previous website sent us invalid data. The OpenID “mode” parameter is invalid. Please start the login flow again."
+msgstr "이전 웹사이트에서 잘못된 데이터를 보냈습니다. OpenID의 'mode' 매개변수가 유효하지 않습니다. 처음부터 다시 로그인하세요."
+
+#. i18n: keyword: E_OPENID_INVALID_RETURN_TO
+msgid "The previous website sent us invalid data. The OpenID “return_to” parameter is invalid. Please start the login flow again."
+msgstr "이전 웹사이트에서 잘못된 데이터를 보냈습니다. OpenID의 'return_to' 매개변수가 유효하지 않습니다. 처음부터 다시 로그인하세요."
+
+#. i18n: keyword: E_OPENID_INVALID_NAMESPACE
+msgid "The previous website sent us invalid data. The OpenID “namespace” parameter is invalid. Please start the login flow again."
+msgstr "이전 웹사이트에서 잘못된 데이터를 보냈습니다. OpenID의 'namespace' 매개변수가 유효하지 않습니다. 처음부터 다시 로그인하세요."
+
+#. i18n: keyword: E_OPENID_INVALID_SIGNATURE
+msgid "The previous website sent us invalid data. The signature of the verification request is invalid. Please start the login flow again."
+msgstr "이전 웹사이트에서 잘못된 데이터를 보냈습니다. 인증 요청의 서명이 유효하지 않습니다. 처음부터 다시 로그인하세요."
+
+#. i18n: keyword: E_OPENID_ACCESS_DENIED
+msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
+msgstr "Steam에서 로그인 시도를 거부했습니다. Steam 서버가 오프라인 상태이면 Klei Entertainment와 Steam 사이의 통신에 문제가 발생할 수 있습니다. 몇 분 후에 다시 시도하세요. 문제가 계속되면 <a href='https://support.klei.com/'>고객 지원팀</a>에 문의하세요."
+
+#. i18n: keyword: E_STEAM_ID_IS_MISSING
+msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Steam 식별자가 누락되었습니다. 게임 클라이언트가 계정 인증에 필요한 정보를 모두 제공하지 않았습니다. 게임을 종료한 후 다시 실행하세요."
+
+#. i18n: keyword: E_STEAM_BROKEN_TICKET
+msgid "Steam ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Steam 티켓이 유효하지 않습니다. 게임 클라이언트가 계정 인증에 필요한 정보를 모두 제공하지 않았습니다. 게임을 종료한 후 다시 실행하세요."
+
+#. i18n: keyword: E_RAIL_ID_IS_MISSING
+msgid "Tencent Games identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Tencent Games 식별자가 누락되었습니다. 게임 클라이언트가 계정 인증에 필요한 정보를 모두 제공하지 않았습니다. 게임을 종료한 후 다시 실행하세요."
+
+#. i18n: keyword: E_RAIL_BROKEN_TICKET
+msgid "Tencent Games ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Tencent Games 티켓이 유효하지 않습니다. 게임 클라이언트가 계정 인증에 필요한 정보를 모두 제공하지 않았습니다. 게임을 종료한 후 다시 실행하세요."
+
+#. i18n: keyword: E_RAIL_EXPIRED_TOKEN
+msgid "The access token has expired. Tencent is asking you to start the process again."
+msgstr "접근 토큰이 만료되었습니다. Tencent에서 절차를 처음부터 다시 진행하도록 요청했습니다."
+
+#. i18n: keyword: E_RAIL_GATEWAY_TIMEOUT
+msgid "Tencent’s user authentication service is not available right now. Please <a href='/login'>try again</a> in a few minutes."
+msgstr "현재 Tencent 사용자 인증 서비스를 이용할 수 없습니다. 몇 분 후에 <a href='/login'>다시 시도</a>하세요."
+
+#. i18n: keyword: E_DOUYU_ALREADY_BINDED_TO_KU
+msgid "Your Douyu account is already linked with a Klei User ID."
+msgstr "Douyu 계정이 이미 Klei 사용자 ID와 연동되어 있습니다."
+
+#. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Douyu account."
+msgstr "Klei 계정에 이미 Douyu 계정이 연결되어 있습니다."
+
+#. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Klei 계정과 Douyu의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>Douyu 프로필을 방문</a>하여 'Klei Entertainment' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_DOUYU_GATEWAY_TIMEOUT
+msgid "Douyu servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "현재 Douyu 서버(Tengine 기반)를 이용할 수 없습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Discord account."
+msgstr "Klei 계정에 이미 Discord 계정이 연결되어 있습니다."
+
+#. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
+msgid "Your Bilibili account is already linked with a Klei User ID."
+msgstr "Bilibili 계정이 이미 Klei 사용자 ID와 연동되어 있습니다."
+
+#. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Bilibili account."
+msgstr "Klei 계정에 이미 Bilibili 계정이 연결되어 있습니다."
+
+#. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Klei 계정과 Bilibili의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>Bilibili 프로필을 방문</a>하여 'Klei Entertainment' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
+msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "현재 Bilibili 서버(Tengine 기반)를 이용할 수 없습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_CSRF_TOKEN
+msgid "The form has expired, please go back, reload the page, and try again."
+msgstr "양식이 만료되었습니다. 이전 페이지로 돌아가 새로고침한 후 다시 시도하세요."
+
+#. i18n: keyword: E_INVALID_USER_CONSENT
+msgid "Invalid user consent, you need to read the account deletion instructions very carefully."
+msgstr "사용자 동의가 유효하지 않습니다. 계정 삭제 안내를 주의 깊게 읽어야 합니다."
+
+#. i18n: keyword: E_INVALID_VERIFICATION_CODE
+msgid "Invalid verification code."
+msgstr "유효하지 않은 인증 코드입니다."
+
+#. i18n: keyword: E_INVALID_AUTH_PROVIDER
+msgid "The authorization provider was not detected. Please check if your web browser accepts cookies from this website, then go to the “Login” page and try one more time."
+msgstr "인증 제공자를 찾을 수 없습니다. 웹 브라우저가 이 사이트의 쿠키를 허용하는지 확인한 후 '로그인' 페이지에서 다시 시도하세요."
+
+#. i18n: keyword: E_CLIENT_TOKEN_HAS_EXPIRED
+msgid "Client login token has expired."
+msgstr "클라이언트 로그인 토큰이 만료되었습니다."
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_GAME
+msgid "Client login token was generated for a different game."
+msgstr "다른 게임용으로 발급된 클라이언트 로그인 토큰입니다."
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_PURPOSE
+msgid "Web page only supports client login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
+msgstr "이 웹페이지는 클라이언트 로그인 토큰만 지원합니다. 제공한 토큰은 유효한 것으로 보이지만 전혀 다른 용도로 발급되었습니다."
+
+#. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
+msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
+msgstr "이 웹페이지는 웹 로그인 토큰만 지원합니다. 제공한 토큰은 유효한 것으로 보이지만 전혀 다른 용도로 발급되었습니다."
+
+#. i18n: keyword: E_OAUTH_ACCESS_DENIED
+msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
+msgstr "Klei에 계정 연동 권한이 부여되지 않았습니다. 계속하려면 권한 요청이 표시될 때 Klei의 계정 접근을 허용해야 합니다."
+
+#. i18n: keyword: E_TWITTER_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitter. If you believe the connection still exists, please <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>visit your Twitter profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Klei 계정과 Twitter의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>Twitter 프로필을 방문</a>하여 'Klei Accounts' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_GOOGLE_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Google. If you believe the connection still exists, please <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>visit your Google profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Klei 계정과 Google의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>Google 프로필을 방문</a>하여 'Klei Accounts' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
+msgid "This Google account has no YouTube channel associated with it."
+msgstr "이 Google 계정에는 연결된 YouTube 채널이 없습니다."
+
+#. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
+msgid "This Google account does not have a Play Games profile associated with it."
+msgstr "이 Google 계정에는 연결된 Play 게임즈 프로필이 없습니다."
+
+#. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Klei 계정과 Facebook의 연결이 이미 해제되었습니다. 아직 연결되어 있다고 생각되면 <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>Facebook 프로필을 방문</a>하여 'Klei Accounts' 앱 연결을 직접 해제하세요."
+
+#. i18n: keyword: E_FACEBOOK_IS_UNAVAILABLE
+msgid "Facebook is unavailable right now. To process your request we need to pass some information to Facebook, but it seems their service is offline right now. Please wait a few minutes before trying again."
+msgstr "현재 Facebook을 이용할 수 없습니다. 요청을 처리하려면 Facebook에 정보를 전송해야 하지만 서비스가 오프라인 상태인 것 같습니다. 몇 분 후에 다시 시도하세요."
+
+#. i18n: keyword: E_FACEBOOK_OAUTH_EXCEPTION
+msgid "An unexpected error has occurred on Facebook. Please retry your request later."
+msgstr "Facebook에서 예기치 않은 오류가 발생했습니다. 나중에 다시 요청하세요."
+
+#. i18n: keyword: E_FACEBOOK_CHECKPOINT_BLOCK
+msgid "Facebook stopped the process because there is an error validating access token: The user is enrolled in a blocking, logged-in checkpoint."
+msgstr "접근 토큰 확인 중 오류가 발생하여 Facebook에서 절차를 중단했습니다. 로그인한 사용자가 추가 보안 확인을 완료해야 하므로 차단된 상태입니다."
+
+#. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
+msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
+msgstr "Epic Games와 통신하는 데 사용하는 토큰이 만료되었습니다. 시스템이 새 토큰을 받을 수 있도록 다시 로그인해야 합니다."
+
+#. i18n: keyword: E_NOT_ENOUGH_CURRENCY
+msgid "You do not have enough points to claim this item."
+msgstr "이 아이템을 받기에 포인트가 부족합니다."
+
+#. i18n: keyword: E_ALREADY_CLAIMED
+msgid "You already have claimed this reward."
+msgstr "이미 받은 보상입니다."
+
+#. i18n: keyword: E_LINK_ALREADY_EXISTS
+msgid "This link already exists, please try a different giveaway name."
+msgstr "이미 존재하는 링크입니다. 다른 증정 이벤트 이름을 사용하세요."
+
+#. i18n: keyword: E_UNKNOWN_LINK
+msgid "The link you have used is not valid. Please check the source of this link and try again."
+msgstr "사용한 링크가 유효하지 않습니다. 링크의 출처를 확인한 후 다시 시도하세요."
+
+#. i18n: keyword: E_EXPIRED_LINK
+msgid "We're sorry but this reward is no longer active. Please follow us on social media and subscribe to our mailing list to get new rewards as we publish them."
+msgstr "더 이상 받을 수 없는 보상입니다. 소셜 미디어를 팔로우하고 메일링 리스트를 구독하여 새로운 보상 소식을 받아 보세요."
+
+#. i18n: keyword: E_DOUBLE_ROLLBACK
+msgid "This transaction has already been rolled back."
+msgstr "이미 되돌린 거래입니다."
+
+#. i18n: keyword: E_UNSUPPORTED_FOR_ROLLBACK
+msgid "This transaction cannot be rolled back."
+msgstr "되돌릴 수 없는 거래입니다."
+
+#. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
+msgid "You currently do not meet the requirements for application to the Creator Program."
+msgstr "현재 크리에이터 프로그램 신청 자격 요건을 충족하지 않습니다."
+
+#. i18n: keyword: E_CREATOR_INVALID_SELF_DESCRIPTION
+msgid "The self description field was either empty or exceeded the max character count."
+msgstr "자기소개가 비어 있거나 최대 글자 수를 초과했습니다."
+
+#. i18n: keyword: E_INVALID_YOUTUBE_CHANNELID
+msgid "Invalid YouTube channel ID"
+msgstr "유효하지 않은 YouTube 채널 ID"
+
+#. i18n: keyword: E_INVALID_QUANTITY
+msgid "The quantity entered is invalid"
+msgstr "입력한 수량이 유효하지 않습니다"
+
+#. i18n: keyword: E_INVALID_PARAMETER
+msgid "Invalid parameter"
+msgstr "유효하지 않은 매개변수"
+
+#. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
+msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
+msgstr "서버 토큰 수가 최대 한도에 도달했습니다. 추가하려면 기존 토큰을 일부 삭제하세요."
+
+#. i18n: keyword: GameDropsEarned
+msgid "${dropInfo.GameName} drops earned"
+msgstr "획득한 ${dropInfo.GameName} 드롭"
+
+#. i18n: keyword: KleiWeekDropsTitle
+msgid "Klei Week ${currentWeek} Drops"
+msgstr "Klei ${currentWeek}주 차 드롭"
+
+#. i18n: keyword: KleiWeekEndsIn
+msgid "Ends in ${weekCountdown}"
+msgstr "${weekCountdown} 후 종료"
+
+#. i18n: keyword: KleiWeekEnded
+msgid "Week ended"
+msgstr "이번 주 종료"
+
+#. i18n: keyword: DropsDescription
+msgid "Earn the currently available drops by playing the respective games throughout the drop period."
+msgstr "드롭 기간 동안 해당 게임을 플레이하여 현재 제공되는 드롭을 받으세요."
+
+#. i18n: keyword: UserTransactions
+msgid "User Transactions"
+msgstr "사용자 거래 내역"
+
+#. i18n: keyword: UserTransactionsDescription
+msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
+msgstr "지난 1년간 계정의 거래 내역이 최신순으로 표시됩니다.<br>거래 시간은 현지 시간이 아닌 UTC 기준입니다."
+
+#. i18n: keyword: PlatformName
+msgid "Platform Name"
+msgstr "플랫폼 이름"
+
+#. i18n: keyword: FilterBy
+msgid "Filter by"
+msgstr "필터"
+
+#. i18n: keyword: AllTransactions
+msgid "All Transactions"
+msgstr "모든 거래"
+
+#. i18n: keyword: ThereAreNoTransactions
+msgid "There are no transactions."
+msgstr "거래 내역이 없습니다."
+
+#. i18n: keyword: TransactionRollback
+msgid "Rollback"
+msgstr "되돌리기"
+
+#. i18n: keyword: TransactionTraded
+msgid "Traded:"
+msgstr "거래 항목:"
+
+#. i18n: keyword: GiftingEventWeek
+msgid "Week"
+msgstr "주"
+
+#. i18n: keyword: GiftingEventGift
+msgid "Gift"
+msgstr "선물"
+
+#. i18n: keyword: CurrentBalanceForSpools
+msgid "Current Spools Balance"
+msgstr "현재 실패 잔액"
+
+#. i18n: keyword: CurrentBalanceForPoints
+msgid "Current Points Balance"
+msgstr "현재 포인트 잔액"
+
+#. i18n: keyword: NewBalance
+msgid "New Balance:"
+msgstr "새 잔액:"
+
+#. i18n: keyword: TXN_NOT_SUPPORTED
+msgid "Transaction Not Supported"
+msgstr "지원하지 않는 거래"
+
+#. i18n: keyword: TXN_CREATE_AN_ITEM
+msgid "Create An Item"
+msgstr "아이템 생성"
+
+#. i18n: keyword: TXN_INVENTORY_MERGE
+msgid "Account Merge"
+msgstr "계정 통합"
+
+#. i18n: keyword: TXN_LINK_FOR_SPOOLS
+msgid "Link For Spools"
+msgstr "링크로 실패 획득"
+
+#. i18n: keyword: TXN_LINK_FOR_POINTS
+msgid "Link For Points"
+msgstr "링크로 포인트 획득"
+
+#. i18n: keyword: TXN_LINK_FOR_ITEM
+msgid "Link For Item"
+msgstr "링크로 아이템 획득"
+
+#. i18n: keyword: TXN_CREATOR_LINK
+msgid "Creator Link"
+msgstr "크리에이터 링크"
+
+#. i18n: keyword: TXN_QUEST_FOR_SPOOLS
+msgid "Quest For Spools"
+msgstr "퀘스트로 실패 획득"
+
+#. i18n: keyword: TXN_QUEST_FOR_POINTS
+msgid "Quest For Points"
+msgstr "퀘스트로 포인트 획득"
+
+#. i18n: keyword: TXN_QUEST_FOR_BOLTS
+msgid "Quest For Bolts"
+msgstr "퀘스트로 천 두루마리 획득"
+
+#. i18n: keyword: TXN_SPOOLS_FOR_ITEM
+msgid "Spools For Item"
+msgstr "실패로 아이템 교환"
+
+#. i18n: keyword: TXN_FILAMENT_FOR_ITEM
+msgid "Filament For Item"
+msgstr "필라멘트로 아이템 교환"
+
+#. i18n: keyword: TXN_POINTS_FOR_ITEM
+msgid "Points For Item"
+msgstr "포인트로 아이템 교환"
+
+#. i18n: keyword: TXN_BOLTS_FOR_ITEM
+msgid "Bolts For Item"
+msgstr "천 두루마리로 아이템 교환"
+
+#. i18n: keyword: TXN_REFUND_PURCHASE
+msgid "Refund Purchase"
+msgstr "구매 환불"
+
+#. i18n: keyword: TXN_MARKET_LIST_ITEM
+msgid "Market List Item"
+msgstr "장터에 아이템 등록"
+
+#. i18n: keyword: TXN_MARKET_PURCHASE
+msgid "Market Purchase"
+msgstr "장터 구매"
+
+#. i18n: keyword: TXN_MARKET_ROLLBACK
+msgid "Market Rollback"
+msgstr "장터 거래 되돌리기"
+
+#. i18n: keyword: TXN_ITEM_TRADE_LOSE
+msgid "Item Trade Lose"
+msgstr "아이템 거래로 양도"
+
+#. i18n: keyword: TXN_ITEM_TRADE_GAIN
+msgid "Item Trade Gain"
+msgstr "아이템 거래로 획득"
+
+#. i18n: keyword: TXN_ITEM_FOR_SPOOLS
+msgid "Item For Spools"
+msgstr "아이템을 실패로 교환"
+
+#. i18n: keyword: TXN_ITEM_FOR_FILAMENT
+msgid "Item For Filament"
+msgstr "아이템을 필라멘트로 교환"
+
+#. i18n: keyword: TXN_ITEM_FOR_POINTS
+msgid "Item For Points"
+msgstr "아이템을 포인트로 교환"
+
+#. i18n: keyword: TXN_TWITCH_ITEM_DROP
+msgid "Twitch Item Drop"
+msgstr "Twitch 아이템 드롭"
+
+#. i18n: keyword: TXN_DOUYU_ITEM_DROP
+msgid "Douyu Item Drop"
+msgstr "Douyu 아이템 드롭"
+
+#. i18n: keyword: TXN_BILIBILI_ITEM_DROP
+msgid "Bilibili Item Drop"
+msgstr "Bilibili 아이템 드롭"
+
+#. i18n: keyword: TXN_DAILY_GIFT_ITEM
+msgid "Daily Gift Item"
+msgstr "일일 선물 아이템"
+
+#. i18n: keyword: TXN_WEEKLY_GIFT_ITEM
+msgid "Weekly Gift Item"
+msgstr "주간 선물 아이템"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM
+msgid "Shop Chest (Steam)"
+msgstr "상점 상자(Steam)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_TENCENT
+msgid "Shop Chest (Tencent Games)"
+msgstr "상점 상자(Tencent Games)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_CURRENCY
+msgid "Shop Chest (Currency)"
+msgstr "상점 상자(재화)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM_SKINDLC
+msgid "Shop Chest (Steam DLC)"
+msgstr "상점 상자(Steam DLC)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
+msgid "Shop Chest (WeGame DLC)"
+msgstr "상점 상자(WeGame DLC)"
+
+#. i18n: keyword: TXN_CURRENCY_EXCHANGE
+msgid "Currency Exchange"
+msgstr "재화 교환"
+
+#. i18n: keyword: TXN_CONSUME_REDEEMABLE_CODE
+msgid "Consume Redeemable Code"
+msgstr "교환 코드 사용"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_CURRENCY
+msgid "Klei Support Issued Currency"
+msgstr "Klei 고객 지원에서 지급한 재화"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_ITEM
+msgid "Klei Support Issued Item"
+msgstr "Klei 고객 지원에서 지급한 아이템"
+
+#. i18n: keyword: TXN_LORE_INTERACTION
+msgid "Lore Interaction"
+msgstr "세계관 콘텐츠 상호작용"
+
+#. i18n: keyword: TXN_TRADE_INN
+msgid "Trade Inn"
+msgstr "교환소"
+
+#. i18n: keyword: TXN_UNLOCK_ITEM
+msgid "Unlock Item"
+msgstr "아이템 잠금 해제"
+
+#. i18n: keyword: Marketable
+msgid "Marketable"
+msgstr "장터 판매 가능"
+
+#. i18n: keyword: Tradeable
+msgid "Tradeable"
+msgstr "거래 가능"
+
+#. i18n: keyword: MismatchedKuTitle
+msgid "Mismatched User IDs"
+msgstr "사용자 ID 불일치"
+
+#. i18n: keyword: LoginToAnotherAccount
+msgid "Login to another account"
+msgstr "다른 계정으로 로그인"
+
+#. i18n: keyword: MismatchedKuDescription
+msgid "You are currently logged in as <b>{{ .Data.CurrentKU }}</b> but you are trying to access a link for user ID <b>{{ .Data.ExpectedKU }}</b>. Would you like to continue on your current account or login to another account?"
+msgstr "현재 <b>{{ .Data.CurrentKU }}</b> 계정으로 로그인했지만 사용자 ID가 <b>{{ .Data.ExpectedKU }}</b>인 계정의 링크에 접속하려고 합니다. 현재 계정으로 계속하시겠습니까, 아니면 다른 계정으로 로그인하시겠습니까?"
+
+#. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
+msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
+msgstr "천 두루마리 잔액이 부족합니다. <a href='/account/transactions'>거래 내역 페이지</a>에서 이 작업에 필요한 천 두루마리를 충분히 보유하고 있는지 확인하세요."
+
+#. i18n: keyword: E_INSUFFICIENT_SPOOLS_BALANCE
+msgid "Insufficient Spools Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Spools to proceed with this operation."
+msgstr "실패 잔액이 부족합니다. <a href='/account/transactions'>거래 내역 페이지</a>에서 이 작업에 필요한 실패를 충분히 보유하고 있는지 확인하세요."
+
+#. i18n: keyword: E_INSUFFICIENT_POINTS_BALANCE
+msgid "Insufficient Points Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Points to proceed with this operation."
+msgstr "포인트 잔액이 부족합니다. <a href='/account/transactions'>거래 내역 페이지</a>에서 이 작업에 필요한 포인트를 충분히 보유하고 있는지 확인하세요."
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
+msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
+msgstr "허용되지 않는 파일입니다. JPEG, GIF 또는 PNG 파일을 선택하세요."
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_SIZE
+msgid "The file you selected is too big. Please reduce the size to proceed with the upload."
+msgstr "선택한 파일이 너무 큽니다. 파일 크기를 줄인 후 업로드하세요."
+
+#. i18n: keyword: E_FILE_SIZE_ZERO
+msgid "The file you selected has a size of zero bytes. Please try again with a different file."
+msgstr "선택한 파일의 크기가 0바이트입니다. 다른 파일로 다시 시도하세요."
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_RULES
+msgid "Unfortunately, you can not participate in the event if you do not agree with the event rules."
+msgstr "이벤트 규칙에 동의하지 않으면 참여할 수 없습니다."
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_SHARE
+msgid "Unfortunately, you can not participate in the event if you do not agree to share your image."
+msgstr "이미지 공유에 동의하지 않으면 이벤트에 참여할 수 없습니다."
+
+#. i18n: keyword: E_FANART_EVENT_USER_ALREADY_PARTICIPATED
+msgid "An administrator has already approved one of your submissions."
+msgstr "관리자가 이미 제출물 중 하나를 승인했습니다."
+
+#. i18n: keyword: E_FANART_EVENT_REACHED_USER_SUBMISSIONS_LIMIT
+msgid "Thanks for the submission. Unfortunately, you seem to have reached the limit for this event. Please wait until the other requests are approved or rejected before attempting to send another one."
+msgstr "제출해 주셔서 감사합니다. 이 이벤트의 제출 한도에 도달한 것 같습니다. 다른 제출물이 승인되거나 거절된 후에 다시 제출하세요."
+
+#. i18n: keyword: E_FANART_EVENT_OPTIONAL_MESSAGE_IS_TOO_LONG
+msgid "Thanks for the submission and the message. Unfortunately, we need to enforce a limit of eighty (80) characters. Please try one more time with a shorter message."
+msgstr "이미지와 메시지를 보내 주셔서 감사합니다. 메시지는 최대 80자까지 입력할 수 있습니다. 내용을 줄인 후 다시 시도하세요."
+
+#. i18n: keyword: E_FANART_EVENT_USER_BANNED
+msgid "Your previous submission has been banned and you are not allowed to make another submission."
+msgstr "이전 제출물이 차단되어 더 이상 제출할 수 없습니다."
+
+#. i18n: keyword: FanartEventHalloweenRules
+msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
+msgstr "<li>올해는 제출물에 대해 상품이 지급되지 않습니다.</li><li>제출하려면 <strong>만 18세 이상</strong>이거나 보호자의 허락을 받아야 합니다.</li><li>이미지는 <strong>본인의 작품이어야 하며</strong> 이번 제출을 위해 촬영한 것이어야 합니다.</li><li><strong>사진에는 'Klei {{ .Data.EventTitle }}'라고 <em>손으로 쓴</em> 표지판이 반드시 포함되어야 합니다.</strong></li><li>성의 없이 사탕만 받을 수는 없죠! 흥미롭거나 재미있는 의상 또는 이미지를 만들기 위해 '노력'해 주세요.</li><li>의상을 올리고 싶지 않아도 괜찮습니다. <strong>다른 참가 규칙을 준수하는</strong> {{ .Data.EventTitle }} 관련 콘텐츠를 올려 주세요. 게임 내 의상, 팬아트, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">잭오랜턴</a> 또는 으스스한 장면도 좋습니다.</li><li><strong>모든 이미지는 보호자의 지도하에 어린이도 볼 수 있는 수준이어야 합니다.</strong> 부적절한 이미지는 삭제되며 해당 제출자는 참여가 차단됩니다.</li><li>Klei 또는 Klei 게임과 관련된 의상을 권장하지만 필수는 아닙니다!</li><li>다른 커뮤니티 제출 행사와 마찬가지로 이벤트 규칙은 변경될 수 있습니다.</li><li>참가작은 다음 날 <a href=\"https://trickortreat.klei.com/View\">여기</a>에서 공유됩니다.</li>"
+
+#. i18n: keyword: FanartEventConfirmResubmission
+msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
+msgstr "이미 이미지를 제출했습니다. 이전 제출물을 덮어쓰시겠습니까?"
+
+#. i18n: keyword: FanartEventStatusSubmissionID
+msgid "Submission ID:"
+msgstr "제출 ID:"
+
+#. i18n: keyword: FanartEventSubmissionSuccess
+msgid "Your picture has been recorded!"
+msgstr "이미지가 등록되었습니다!"
+
+#. i18n: keyword: FanartEventStatusSubmissionStatus
+msgid "Submission status:"
+msgstr "제출 상태:"
+
+#. i18n: keyword: FanartEventStatusNoSubmission
+msgid "You have not submitted an image yet"
+msgstr "아직 제출한 이미지가 없습니다"
+
+#. i18n: keyword: FanartEventStatusKleiMessage
+msgid "Message from Klei:"
+msgstr "Klei의 메시지:"
+
+#. i18n: keyword: FanartEventCheckStatus
+msgid "Already made a submission? Check the status of your submission <a href=\"https://accounts.klei.com/account/fanartevent/status\">here</a>"
+msgstr "이미 제출하셨나요? <a href=\"https://accounts.klei.com/account/fanartevent/status\">여기</a>에서 제출 상태를 확인하세요"
+
+#. i18n: keyword: FanartEventRulesLabel
+msgid "Event Rules:"
+msgstr "이벤트 규칙:"
+
+#. i18n: keyword: FanartEventAgreeToRules
+msgid "I agree to abide by the event rules."
+msgstr "이벤트 규칙을 준수하는 데 동의합니다."
+
+#. i18n: keyword: FanartEventShareLabel
+msgid "Share Image?"
+msgstr "이미지를 공유하시겠습니까?"
+
+#. i18n: keyword: FanartEventShareImage
+msgid "I agree to share my image and message publicly on the event page."
+msgstr "이벤트 페이지에 이미지와 메시지를 공개적으로 공유하는 데 동의합니다."
+
+#. i18n: keyword: FanartEventMessageLabel
+msgid "Message"
+msgstr "메시지"
+
+#. i18n: keyword: FanartEventStatusApproved
+msgid "Approved"
+msgstr "승인됨"
+
+#. i18n: keyword: FanartEventStatusRejected
+msgid "Rejected"
+msgstr "거절됨"
+
+#. i18n: keyword: FanartEventStatusUnderReview
+msgid "Under review"
+msgstr "검토 중"
+
+#. i18n: keyword: FanartEventStatusBanned
+msgid "Banned"
+msgstr "차단됨"
+
+#. i18n: keyword: ReviewEULATitle
+msgid "Review End-User License Agreement and Terms of Service"
+msgstr "최종 사용자 사용권 계약 및 서비스 약관 검토"
+
+#. i18n: keyword: ReviewEULADescription
+msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
+msgstr "<code>{{.Data.KU}}</code> 님, 안녕하세요.<br><br>최종 사용자 사용권 계약 또는 서비스 약관 위반으로 계정 이용이 정지되었습니다.<br><br>내용을 주의 깊게 읽고, 앞으로도 커뮤니티에 참여하고 게임을 플레이할지 신중하게 결정하세요."
+
+#. i18n: keyword: ReviewEULAWarning
+msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
+msgstr "서비스 약관을 다시 위반하면 온라인 서비스 접근의 일시적 또는 영구적 제한 등 계정에 추가 제한이 적용될 수 있습니다."
+
+#. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
+msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "최종 사용자 사용권 계약과 서비스 약관을 검토하지 않은 것 같습니다. 각 링크를 클릭하여 내용을 읽고, 충분히 이해한 후 동의한다면 확인란을 선택하세요."
+
+#. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
+msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "최종 사용자 사용권 계약과 서비스 약관을 모두 검토하지 않은 것 같습니다. 이전 페이지로 돌아가 내용을 읽고, 충분히 이해한 후 동의한다면 확인란을 선택하세요."
+
+#. i18n: keyword: E_USER_IS_NOT_BANNED
+msgid "Your account is not banned."
+msgstr "이용이 정지된 계정이 아닙니다."
+
+#. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
+msgid "The ban in your account is not reversible."
+msgstr "이 계정의 이용 정지는 해제할 수 없습니다."
+
+#. i18n: keyword: E_INVALID_GOTO_URL
+msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
+msgstr "잘못된 링크를 클릭한 것 같습니다! 다시 인증해야 할 수도 있습니다."
+
+#. i18n: keyword: E_CREATOR_ALREADY_REFERRED
+msgid "You have already submitted a recommendation for this creator."
+msgstr "이미 이 크리에이터를 추천했습니다."
+
+#. i18n: keyword: E_CREATOR_REFERRAL_LIMIT_REACHED
+msgid "You have reached your recommendation limit. Please try again later."
+msgstr "추천 한도에 도달했습니다. 나중에 다시 시도하세요."
+
+#. i18n: keyword: RecommendCreatorLimitTitle
+msgid "Creator Recommendation Limit Reached"
+msgstr "크리에이터 추천 한도 도달"
+
+#. i18n: keyword: RecommendCreatorLimitDescription
+msgid "You have reached your recommendation limit. You can submit a new recommendation in <b>{{ .Data.CooldownDays }} day(s)</b>."
+msgstr "추천 한도에 도달했습니다. <b>{{ .Data.CooldownDays }}일</b> 후에 새 추천을 제출할 수 있습니다."
+
+#. i18n: keyword: BackToCreatorPage
+msgid "Back To Creator Page"
+msgstr "크리에이터 페이지로 돌아가기"
+
+#. i18n: keyword: RecommendCreatorBtn
+msgid "Recommend"
+msgstr "추천"
+
+#. i18n: keyword: RecommendCreatorTitle
+msgid "Recommend A Creator"
+msgstr "크리에이터 추천"
+
+#. i18n: keyword: RecommendCreatorSuccessTitle
+msgid "Creator Recommendation Submitted"
+msgstr "크리에이터 추천 제출 완료"
+
+#. i18n: keyword: RecommendCreatorSuccessDescription
+msgid "You have successfully submitted your recommendation for <b>{{ .Data.ReferredCreator }}</b>!"
+msgstr "<b>{{ .Data.ReferredCreator }}</b> 님에 대한 추천이 제출되었습니다!"
+
+#. i18n: keyword: RecommendCreatorSubmitBtn
+msgid "Submit"
+msgstr "제출"
+
+#. i18n: keyword: RecommendCreatorDescription
+msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
+msgstr "이 프로그램에 잘 어울릴 것 같은 크리에이터를 추천하세요. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(자세히 보기)</a>"
+
+#. i18n: keyword: RecommendCreatorShortDesc
+msgid "Recommend a creator"
+msgstr "크리에이터 추천"
