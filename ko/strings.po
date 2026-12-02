@@ -1391,7 +1391,7 @@ msgstr "아이템"
 
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
-msgstr "<b>검색 도움말:</b> 단어를 하나 이상 입력하여 게임 보관함의 아이템을 검색하세요. <b>Wilson Red Hat</b>라는 아이템을 찾으려면 <b>Wilson</b>, <b>Hat</b> 또는 <b>Wilson Hat</b>를 입력하면 됩니다. 검색어의 순서도 중요합니다. 'Hat Wilson'은 단어 순서가 다르므로 검색되지 않습니다. <b>Enter 키를 눌러</b> 검색하세요. 필터를 초기화하려면 검색어를 지우고 Enter 키를 다시 누르세요."
+msgstr "<b>검색 도움말:</b> 단어를 하나 이상 입력하여 게임 보관함의 아이템을 검색하세요. <b>Wilson Red Hat</b>이라는 아이템을 찾으려면 <b>Wilson</b>, <b>Hat</b> 또는 <b>Wilson Hat</b>을 입력하면 됩니다. 검색어의 순서도 중요합니다. 'Hat Wilson'은 단어 순서가 다르므로 검색되지 않습니다. <b>Enter 키를 눌러</b> 검색하세요. 필터를 초기화하려면 검색어를 지우고 Enter 키를 다시 누르세요."
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
