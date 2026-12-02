@@ -75,31 +75,31 @@ msgstr "Gry"
 
 #. i18n: keyword: About
 msgid "About"
-msgstr ""
+msgstr "O nas"
 
 #. i18n: keyword: Careers
 msgid "Careers"
-msgstr ""
+msgstr "Kariera"
 
 #. i18n: keyword: Forums
 msgid "Forums"
-msgstr ""
+msgstr "Fora"
 
 #. i18n: keyword: Contact
 msgid "Contact"
-msgstr ""
+msgstr "Kontakt"
 
 #. i18n: keyword: Store
 msgid "Store"
-msgstr ""
+msgstr "Sklep"
 
 #. i18n: keyword: Privacy
 msgid "Privacy"
-msgstr ""
+msgstr "Prywatność"
 
 #. i18n: keyword: YouTubePolicy
 msgid "YouTube &amp; Mod Policy"
-msgstr ""
+msgstr "Zasady dotyczące YouTube i modów"
 
 #. i18n: keyword: Betas
 msgid "Betas"
@@ -171,7 +171,7 @@ msgstr "Aktywuj"
 
 #. i18n: keyword: SignupBackButton
 msgid "Back"
-msgstr ""
+msgstr "Wstecz"
 
 #. i18n: keyword: Activating
 msgid "Activating..."
@@ -179,19 +179,19 @@ msgstr "Aktywowanie..."
 
 #. i18n: keyword: SignupTitle
 msgid "Klei Account Log In"
-msgstr ""
+msgstr "Logowanie do konta Klei"
 
 #. i18n: keyword: SignupDescription
 msgid "If you already have an account you'd like to link, log in with it. If not, start your new account with the sign up button."
-msgstr ""
+msgstr "Jeśli masz już konto, które chcesz powiązać, zaloguj się na nie. Jeśli nie, utwórz nowe konto, klikając przycisk rejestracji."
 
 #. i18n: keyword: SignupLoginButton
 msgid "Link existing account"
-msgstr ""
+msgstr "Powiąż istniejące konto"
 
 #. i18n: keyword: SignupButton
 msgid "Sign up for new account"
-msgstr ""
+msgstr "Utwórz nowe konto"
 
 #. i18n: keyword: ActivateAccountTitle
 msgid "Activate Account"
@@ -203,7 +203,7 @@ msgstr "Twoje konto Klei zostało pomyślnie utworzone! Wypełnij formularz, aby
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
-msgstr ""
+msgstr "Jeśli zechcesz później powiązać inne konto Klei, możesz to zrobić w ustawieniach konta."
 
 #. i18n: keyword: Birthdate
 msgid "Date of birth"
@@ -295,19 +295,19 @@ msgstr "Zaloguj się na swoje konto Klei, aby zobaczyć wszystkie swoje gry Klei
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
-msgstr ""
+msgstr "Powiąż istniejące konto Klei, aby korzystać z osobliwości na obu kontach. W razie pomyłki możesz je później rozłączyć.</p><p>Wybierz platformę, aby się zalogować:"
 
 #. i18n: keyword: LoginDSTMobile
 msgid "Don't Starve Together mobile accounts:"
-msgstr ""
+msgstr "Konta mobilne Don't Starve Together:"
 
 #. i18n: keyword: LoginDSTMobileiOS
 msgid "Launch in iOS<br>to open account"
-msgstr ""
+msgstr "Uruchom grę na iOS,<br>aby otworzyć konto"
 
 #. i18n: keyword: LoginDSTMobileNoniOS
 msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
-msgstr ""
+msgstr "Aby zalogować się na konto Don't Starve Together na iOS, uruchom grę i dotknij przycisku konta."
 
 #. i18n: keyword: Subscribe
 msgid "Subscribe"
@@ -391,11 +391,11 @@ msgstr "użytkownik nie znaleziony"
 
 #. i18n: keyword: ConnectedAccounts
 msgid "Connected Accounts"
-msgstr ""
+msgstr "Połączone konta"
 
 #. i18n: keyword: ConnectAccountButton
 msgid "Connect Account"
-msgstr ""
+msgstr "Połącz konto"
 
 #. i18n: keyword: AddedOn
 msgid "Added On"
@@ -507,11 +507,11 @@ msgstr "Odłącz konto Discord"
 
 #. i18n: keyword: ConnectAccountsTitle
 msgid "Connect Accounts"
-msgstr ""
+msgstr "Połącz konta"
 
 #. i18n: keyword: ConnectAccountsDescription
 msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
-msgstr ""
+msgstr "Połącz swoje konto Klei z innymi usługami, takimi jak Twitch, Bilibili, Douyu i Discord."
 
 #. i18n: keyword: MergeAccountTitle
 msgid "Merge An Account"
@@ -527,7 +527,7 @@ msgstr "Kontynuuj"
 
 #. i18n: keyword: CurrentAccount
 msgid "Current Account"
-msgstr ""
+msgstr "Bieżące konto"
 
 #. i18n: keyword: ProviderConnectedTitle
 msgid "Connected"
@@ -535,31 +535,31 @@ msgstr "Połączono"
 
 #. i18n: keyword: ProviderLinkedTitle
 msgid "Linked"
-msgstr ""
+msgstr "Powiązane"
 
 #. i18n: keyword: ProviderLinkedID
 msgid "ID:"
-msgstr ""
+msgstr "ID:"
 
 #. i18n: keyword: ProviderNotLinked
 msgid "Not linked"
-msgstr ""
+msgstr "Niepowiązane"
 
 #. i18n: keyword: LinkUnlinkAccountDescription
 msgid "Link your Klei Accounts from different platforms together or unlink an account."
-msgstr ""
+msgstr "Powiąż swoje konta Klei z różnych platform lub rozłącz konto."
 
 #. i18n: keyword: LinkAccountDescription
 msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
-msgstr ""
+msgstr "Ten proces pozwoli <b>powiązać</b> Twoje konta Klei z różnych platform, dzięki czemu będziesz mieć dostęp do przedmiotów z innych platform <b>tak długo, jak konta pozostaną powiązane</b>."
 
 #. i18n: keyword: LinkAccountDescription2
 msgid "You can only link a single account per platform  (one Steam account, one Epic account, etc) and <b>you should only do this with accounts that you own</b>. These entitlements will not be transferred to linked accounts but rather you will be given a <b>read-only</b> copy which cannot be turned into spool or otherwise modified. You will be able to reverse this procedure if you make a mistake but to avoid abuse you must wait 30 days before trying again."
-msgstr ""
+msgstr "Możesz powiązać tylko jedno konto z każdej platformy (jedno konto Steam, jedno konto Epic itd.). <b>Powiązuj wyłącznie konta należące do Ciebie</b>. Uprawnienia do przedmiotów nie zostaną przeniesione na powiązane konta. Otrzymasz jedynie kopię <b>tylko do odczytu</b>, której nie można rozłożyć na szpule ani w żaden inny sposób zmodyfikować. W razie pomyłki możesz cofnąć tę operację, jednak aby zapobiec nadużyciom, musisz odczekać 30 dni przed ponowną próbą powiązania."
 
 #. i18n: keyword: LinkAccountCurrencyWarning
 msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
-msgstr ""
+msgstr "Wszystkie waluty (bele tkaniny, punkty Klei i szpule) <b>nie będą współdzielone ani przenoszone na powiązane konta</b> i pozostaną na kontach, z których pochodzą."
 
 #. i18n: keyword: LinkAccountButton
 msgid "Link Account"
@@ -567,7 +567,7 @@ msgstr "Połącz konto"
 
 #. i18n: keyword: LinkAccountLinking
 msgid "Linking..."
-msgstr ""
+msgstr "Powiązywanie…"
 
 #. i18n: keyword: MergeAccountDescription
 msgid "This process will allow one Klei account to be associated to multiple platforms. This is intended for when you have accounts on multiple platforms and want them all to be linked to a single Klei account."
@@ -595,7 +595,7 @@ msgstr "Pytania o zgodę"
 
 #. i18n: keyword: LinkConsent
 msgid "Consent"
-msgstr ""
+msgstr "Zgoda"
 
 #. i18n: keyword: ConfirmOperation
 msgid "Confirm"
@@ -735,195 +735,195 @@ msgstr "Twoje konto WeGame zostało już połączone."
 
 #. i18n: keyword: LinkUnlinkAccountTitle
 msgid "Link or Unlink An Account"
-msgstr ""
+msgstr "Powiąż lub rozłącz konto"
 
 #. i18n: keyword: LinkAccountTitle
 msgid "Link An Account"
-msgstr ""
+msgstr "Powiąż konto"
 
 #. i18n: keyword: LinkAccountInstructionsDescription
 msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are linking your own accounts and not someone else's."
-msgstr ""
+msgstr "Jeśli korzystasz z publicznego komputera lub urządzenia współdzielonego z innymi osobami, warto użyć trybu incognito (lub jego odpowiednika) w przeglądarce, aby upewnić się, że powiązujesz własne konta, a nie cudze."
 
 #. i18n: keyword: LinkAccountInstructionsContinue
 msgid "Continue"
-msgstr ""
+msgstr "Kontynuuj"
 
 #. i18n: keyword: LinkAccountSuccessTitle
 msgid "Successful Account Link"
-msgstr ""
+msgstr "Pomyślnie powiązano konta"
 
 #. i18n: keyword: LinkAccountSuccessDescription
 msgid "The account link operation was a success!"
-msgstr ""
+msgstr "Operacja powiązania kont zakończyła się pomyślnie!"
 
 #. i18n: keyword: LinkAccountSuccessShortDescription
 msgid "The account link operation was a success!"
-msgstr ""
+msgstr "Operacja powiązania kont zakończyła się pomyślnie!"
 
 #. i18n: keyword: LinkAccountFailedTitle
 msgid "Account Linking Failed"
-msgstr ""
+msgstr "Nie udało się powiązać kont"
 
 #. i18n: keyword: LinkAccountFailedErrorDescription
 msgid "An error has occured while linking the following accounts:"
-msgstr ""
+msgstr "Podczas powiązywania następujących kont wystąpił błąd:"
 
 #. i18n: keyword: LinkAccountFailedDescription
 msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr ""
+msgstr "Wylogowano Cię z konta. Zaloguj się, aby spróbować ponownie, lub <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>skontaktuj się z pomocą techniczną</a>, aby uzyskać dalszą pomoc."
 
 #. i18n: keyword: UnlinkAccountsTitle
 msgid "Unlink Accounts"
-msgstr ""
+msgstr "Rozłącz konta"
 
 #. i18n: keyword: UnlinkAccountsDesc
 msgid "Are you sure you want to unlink <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> from:"
-msgstr ""
+msgstr "Czy na pewno chcesz rozłączyć konto <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> z:"
 
 #. i18n: keyword: UnlinkAccountsWarning
 msgid "If you continue, you will not be able to link a {{ .Data.AuthProvidersToUnlink }} account to this account again for 30 days."
-msgstr ""
+msgstr "Jeśli będziesz kontynuować, przez 30 dni nie będzie można ponownie powiązać konta {{ .Data.AuthProvidersToUnlink }} z tym kontem."
 
 #. i18n: keyword: UnlinkAccountsContinue
 msgid "Continue To Unlink"
-msgstr ""
+msgstr "Kontynuuj rozłączanie"
 
 #. i18n: keyword: UnlinkAccountSuccessTitle
 msgid "Successful Account Unlink"
-msgstr ""
+msgstr "Pomyślnie rozłączono konta"
 
 #. i18n: keyword: UnlinkAccountSuccessDesc
 msgid "You have successfully unlinked your accounts!"
-msgstr ""
+msgstr "Twoje konta zostały pomyślnie rozłączone!"
 
 #. i18n: keyword: UnlinkAccountFailedTitle
 msgid "Account Unlinking Failed"
-msgstr ""
+msgstr "Nie udało się rozłączyć kont"
 
 #. i18n: keyword: UnlinkAccountFailedErrorDescription
 msgid "An error has occured while unlinking your accounts."
-msgstr ""
+msgstr "Podczas rozłączania kont wystąpił błąd."
 
 #. i18n: keyword: UnlinkAccountFailedDescription
 msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr ""
+msgstr "Wylogowano Cię z konta. Zaloguj się, aby spróbować ponownie, lub <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>skontaktuj się z pomocą techniczną</a>, aby uzyskać dalszą pomoc."
 
 #. i18n: keyword: LinkAccountWarningsTitle
 msgid "Warning"
-msgstr ""
+msgstr "Ostrzeżenie"
 
 #. i18n: keyword: LinkAccountWarningsSubtitle
 msgid "You need to fix these issues"
-msgstr ""
+msgstr "Musisz rozwiązać te problemy"
 
 #. i18n: keyword: LinkAccountFixWarnings
 msgid "Fix Warnings"
-msgstr ""
+msgstr "Rozwiąż problemy"
 
 #. i18n: keyword: LinkAccountWarningsList
 msgid "The following error(s) occured while trying to link accounts:"
-msgstr ""
+msgstr "Podczas próby powiązania kont wystąpiły następujące błędy:"
 
 #. i18n: keyword: LinkAccountDate
 msgid "Account creation date"
-msgstr ""
+msgstr "Data utworzenia konta"
 
 #. i18n: keyword: LinkAccountEmail
 msgid "Klei Account email"
-msgstr ""
+msgstr "Adres e-mail konta Klei"
 
 #. i18n: keyword: LinkAccountReadyButton
 msgid "Link accounts"
-msgstr ""
+msgstr "Powiąż konta"
 
 #. i18n: keyword: LinkAccountConfirmation
 msgid "Please type in \"link accounts\" but in UPPERCASE letters, to confirm:"
-msgstr ""
+msgstr "Aby potwierdzić, wpisz „link accounts” WIELKIMI LITERAMI:"
 
 #. i18n: keyword: LinkUnlinkInProgressTitle
 msgid "Account Link or Unlink In Progress"
-msgstr ""
+msgstr "Trwa powiązywanie lub rozłączanie kont"
 
 #. i18n: keyword: LinkUnlinkInProgressDescription
 msgid "You have been logged out because an interruption occurred while account linking or unlinking was in progress. Please log in again to try to continue the process."
-msgstr ""
+msgstr "Wylogowano Cię, ponieważ proces powiązywania lub rozłączania kont został przerwany. Zaloguj się ponownie, aby spróbować kontynuować."
 
 #. i18n: keyword: LinkAccountCooldownDesc
 msgid "Your have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
-msgstr ""
+msgstr "Niedawno rozłączono konto {{ .Data.PlatformName }}. Możesz ponownie spróbować je powiązać za <b>{{ .Data.CooldownDays }} dni</b>."
 
 #. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
 msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
-msgstr ""
+msgstr "Niestety platforma, której konto próbujesz powiązać, nie obsługuje jeszcze tej operacji."
 
 #. i18n: keyword: E_ACCOUNT_LINK_MISSING_DATA
 msgid "It is impossible to link your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the accounts you are going to link are correct."
-msgstr ""
+msgstr "Nie można teraz powiązać kont, ponieważ brakuje niektórych danych. Wyloguj się i rozpocznij proces od nowa. Upewnij się, że przeglądarka akceptuje pliki cookie i że wybrano właściwe konta."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_EMAIL_NOT_VALIDATED
 msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
-msgstr ""
+msgstr "Zweryfikuj adresy e-mail na obu kontach Klei i rozpocznij proces od nowa."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.EpicID
 msgid "You already linked your Epic Games account."
-msgstr ""
+msgstr "Twoje konto Epic Games zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.SteamID
 msgid "You already linked your Steam account."
-msgstr ""
+msgstr "Twoje konto Steam zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
 msgid "You already linked your Xbox Network account."
-msgstr ""
+msgstr "Twoje konto Xbox Network zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
 msgid "You already linked your Nintendo account."
-msgstr ""
+msgstr "Twoje konto Nintendo zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
 msgid "You already linked your WeGame account."
-msgstr ""
+msgstr "Twoje konto WeGame zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailID
 msgid "You already linked your WeGame account."
-msgstr ""
+msgstr "Twoje konto WeGame zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.PSNID
 msgid "You already linked your account for PlayStation®."
-msgstr ""
+msgstr "Twoje konto PlayStation® zostało już powiązane."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_DIFFERENT_EMAIL
 msgid "Please update your *Klei* accounts to use the same email address and start the process again."
-msgstr ""
+msgstr "Zmień adresy e-mail na swoich kontach *Klei* tak, aby były identyczne, i rozpocznij proces od nowa."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_IN_PROGRESS
 msgid "Your account is currently in the process of a linking or unlinking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "Trwa powiązywanie lub rozłączanie Twojego konta. Wyloguj się i zaloguj ponownie, aby zakończyć proces."
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_COOLDOWN
 msgid "You have recently unlinked this gaming platform. Please wait before linking again."
-msgstr ""
+msgstr "Niedawno rozłączono konto tej platformy. Odczekaj przed ponownym powiązaniem."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_KU_NOT_LINKED
 msgid "The account you are trying to unlink is not linked to your current account."
-msgstr ""
+msgstr "Konto, które próbujesz rozłączyć, nie jest powiązane z Twoim bieżącym kontem."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_UNLINK_IN_PROGRESS
 msgid "Your account is currently in the process of an unlinking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "Trwa rozłączanie Twojego konta. Wyloguj się i zaloguj ponownie, aby zakończyć proces."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_LINK_IN_PROGRESS
 msgid "Your account is currently in the process of a linking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "Trwa powiązywanie Twojego konta. Wyloguj się i zaloguj ponownie, aby zakończyć proces."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_UNLINK_IN_PROGRESS
 msgid "The account you are trying to unlink is currently in the process of an unlinking operation. Please log in to that account to complete the process."
-msgstr ""
+msgstr "Konto, które próbujesz rozłączyć, jest obecnie w trakcie rozłączania. Zaloguj się na nie, aby zakończyć proces."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_LINK_IN_PROGRESS
 msgid "The account you are trying to unlink is currently in the process of a linking operation. Please log in to that account to complete the process."
-msgstr ""
+msgstr "Konto, które próbujesz rozłączyć, jest obecnie w trakcie powiązywania. Zaloguj się na nie, aby zakończyć proces."
 
 #. i18n: keyword: OwnershipDescription
 msgid "Use this page to get access to the games you already own in a different gaming platform."
@@ -983,7 +983,7 @@ msgstr "Odłącz"
 
 #. i18n: keyword: DisconnectThis
 msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
-msgstr ""
+msgstr "Odłącz {{ .Data.ConnectedAccount.PlatformName }}"
 
 #. i18n: keyword: UnlinkThisQuestion
 msgid "Are you sure you want to unlink your"
@@ -991,11 +991,11 @@ msgstr "Czy na pewno chcesz odłączyć swoje"
 
 #. i18n: keyword: DisconnectThisQuestion
 msgid "Are you sure you want to disconnect your {{ .Data.ConnectedAccount.PlatformName }}?"
-msgstr ""
+msgstr "Czy na pewno chcesz odłączyć swoje konto {{ .Data.ConnectedAccount.PlatformName }}?"
 
 #. i18n: keyword: DisconnectAccount
 msgid "Disconnect Account"
-msgstr ""
+msgstr "Odłącz konto"
 
 #. i18n: keyword: DeleteAccountDescription
 msgid "Once you delete your account, there is no going back. Please be certain."
@@ -1043,7 +1043,7 @@ msgstr "Zablokuj mojemu kontu {{.PlatformName}} możliwość grania w gry Klei n
 
 #. i18n: keyword: DeleteAccountOptionsUnlink
 msgid "Unlink this account from my {{.LinkedAccounts}} account(s)."
-msgstr ""
+msgstr "Rozłącz to konto z moimi kontami {{.LinkedAccounts}}."
 
 #. i18n: keyword: DeleteAccountConfirm
 msgid "Confirm Deletion"
@@ -1199,59 +1199,59 @@ msgstr "Program twórcy"
 
 #. i18n: keyword: CreatorRewardRedeem
 msgid "Redeem"
-msgstr ""
+msgstr "Odbierz"
 
 #. i18n: keyword: CreatorCreateRewardLinks
 msgid "Create links"
-msgstr ""
+msgstr "Utwórz linki"
 
 #. i18n: keyword: CreatorCreateRewardLinksSingular
 msgid "Create link"
-msgstr ""
+msgstr "Utwórz link"
 
 #. i18n: keyword: CreatorCreatorName
 msgid "Your Creator Name"
-msgstr ""
+msgstr "Twoja nazwa twórcy"
 
 #. i18n: keyword: CreatorGiveawayName
 msgid "Giveaway Name"
-msgstr ""
+msgstr "Nazwa rozdania"
 
 #. i18n: keyword: CreatorRewardLinkSingle
 msgid "Single link"
-msgstr ""
+msgstr "Pojedynczy link"
 
 #. i18n: keyword: CreatorRewardLinkMultiple
 msgid "Multiple links"
-msgstr ""
+msgstr "Wiele linków"
 
 #. i18n: keyword: CreatorRewardLinkSingleExplanation
 msgid "Create a single link that can be redeemed by multiple people."
-msgstr ""
+msgstr "Utwórz jeden link, z którego może skorzystać wiele osób."
 
 #. i18n: keyword: CreatorRewardLinkMultipleExplanation
 msgid "Create multiple links that can each be redeemed by one person."
-msgstr ""
+msgstr "Utwórz wiele linków, z których każdy może zostać wykorzystany przez jedną osobę."
 
 #. i18n: keyword: CreatorRewardLinkSinglePreview
 msgid "The link will look like this:"
-msgstr ""
+msgstr "Link będzie wyglądać następująco:"
 
 #. i18n: keyword: CreatorRewardLinkMultiplePreview
 msgid "The links will look like this:"
-msgstr ""
+msgstr "Linki będą wyglądać następująco:"
 
 #. i18n: keyword: CreatorNbLinks
 msgid "Number of links"
-msgstr ""
+msgstr "Liczba linków"
 
 #. i18n: keyword: CreatorNbRedeems
 msgid "Max number of redemptions"
-msgstr ""
+msgstr "Maksymalna liczba odbiorów"
 
 #. i18n: keyword: CreatorExpiresAfterDays
 msgid "Note: Links expire after ${ambassadorInfo.rewardLinkMaxExpiryDays} days if unclaimed (${expiryDate()})."
-msgstr ""
+msgstr "Uwaga: niewykorzystane linki wygasną po ${ambassadorInfo.rewardLinkMaxExpiryDays} dniach (${expiryDate()})."
 
 #. i18n: keyword: CreatorPointsGlossary
 msgid "Creator Points are used to redeem skins and codes"
@@ -1275,7 +1275,7 @@ msgstr "Tier twórcy"
 
 #. i18n: keyword: CreatorRewardCost
 msgid "Cost"
-msgstr ""
+msgstr "Koszt"
 
 #. i18n: keyword: CreatorProgramShortDescription
 msgid "As a content creator, you can apply for the Klei Creator program here."
@@ -1287,7 +1287,7 @@ msgstr "Poniżej podłącz co najmniej jedno konto zewnętrzne. Jeśli Twój kan
 
 #. i18n: keyword: CreatorProgramPleaseConnectAccount
 msgid "Please connect at least one external account."
-msgstr ""
+msgstr "Połącz co najmniej jedno konto zewnętrzne."
 
 #. i18n: keyword: CreatorProgramRequirementsNotMet
 msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
@@ -1323,7 +1323,7 @@ msgstr "Odebrano pomyślnie! Wiadomość e-mail z kodami została wysłana na ad
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
-msgstr ""
+msgstr "Konto zostało połączone"
 
 #. i18n: keyword: AccountLinkedTitle
 msgid "Account Linked"
@@ -1375,11 +1375,11 @@ msgstr "Ekwipunek przedmiotów"
 
 #. i18n: keyword: ItemSingle
 msgid "item"
-msgstr ""
+msgstr "przedmiot"
 
 #. i18n: keyword: ItemsMultiple
 msgid "items"
-msgstr ""
+msgstr "przedmioty"
 
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
@@ -1387,7 +1387,7 @@ msgstr "<b>Wskazówki dotyczące wyszukiwania:</b> wpisz jedno lub więcej słó
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
-msgstr ""
+msgstr "Powiązane konto ${quantityData.platformStr}"
 
 #. i18n: keyword: RemoveDuplicateItems
 msgid "Remove Duplicates"
@@ -1491,15 +1491,15 @@ msgstr "Tryb gry"
 
 #. i18n: keyword: ConfigureServerSurvival
 msgid "Survival"
-msgstr ""
+msgstr "Przetrwanie"
 
 #. i18n: keyword: ConfigureServerWilderness
 msgid "Wilderness"
-msgstr ""
+msgstr "Dzicz"
 
 #. i18n: keyword: ConfigureServerEndless
 msgid "Endless"
-msgstr ""
+msgstr "Bez końca"
 
 #. i18n: keyword: ConfigureServerMaximumPlayers
 msgid "Maximum Players"
@@ -1515,7 +1515,7 @@ msgstr "Relaksacyjny"
 
 #. i18n: keyword: ConfigureServerPlaystyleEndless
 msgid "Endless"
-msgstr ""
+msgstr "Bez końca"
 
 #. i18n: keyword: ConfigureServerPlaystyleSurvival
 msgid "Survival"
@@ -1643,7 +1643,7 @@ msgstr "Jeżeli posiadasz klucz lub kod podarunkowy to możesz go wykorzystać p
 
 #. i18n: keyword: GiftCodeRedeemButton
 msgid "Redeem Code"
-msgstr ""
+msgstr "Zrealizuj kod"
 
 #. i18n: keyword: RewardClaimButton
 msgid "Claim Reward"
@@ -1695,7 +1695,7 @@ msgstr "<b>Szpule</b><br>Szpule służą do tkania przedmiotów w Szafce Osobliw
 
 #. i18n: keyword: RewardBoltsGlossary
 msgid "<b>Bolts of Cloth</b><br>(Account for PlayStation® and XBox only) In-game currency used to purchase skins and bundles from the in-game store."
-msgstr ""
+msgstr "<b>Bele tkaniny</b><br>(Tylko konta PlayStation® i Xbox) Waluta służąca do kupowania skórek i zestawów w sklepie w grze."
 
 #. i18n: keyword: RewardNintendoBoltsGlossary
 msgid "<b>Bolts of Cloth</b><br>(Nintendo Switch Only) In-game currency used to purchase skins and bundles from the in-game store."
@@ -1847,51 +1847,51 @@ msgstr "<p>Brawo!</p><p>Znalazłeś odpowiedni link gdzieś w odmętach internet
 
 #. i18n: keyword: CreatorRewardLinkDescription
 msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>.</p>"
-msgstr ""
+msgstr "<p>Gratulacje!</p><p>Udało Ci się znaleźć link twórcy <b>{{.Data.RewardLink.AmbassadorName}}</b>, przygotowany na potrzeby rozdania <b>{{.Data.RewardLink.GiveawayName}}</b>.</p>"
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
 msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
-msgstr ""
+msgstr "Ten link wygaśnie za <b>${expiryDays} dni</b> (${expiryDate})."
 
 #. i18n: keyword: CreatorRewardLinkExpiryHours
 msgid "This link will expire in <b>${expiryHours} hours</b>."
-msgstr ""
+msgstr "Ten link wygaśnie za <b>${expiryHours} godz.</b>."
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
 msgid "You are currently logged in as <b>${profile.name}</b>"
-msgstr ""
+msgstr "Jesteś obecnie zalogowany jako <b>${profile.name}</b>"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation2
 msgid "If you would like to redeem this reward to a different account, please log in to that account first."
-msgstr ""
+msgstr "Jeśli chcesz odebrać tę nagrodę na innym koncie, najpierw się na nie zaloguj."
 
 #. i18n: keyword: CreatorRewardLinkClaim
 msgid "Claim as <b>${profile.name}</b>"
-msgstr ""
+msgstr "Odbierz jako <b>${profile.name}</b>"
 
 #. i18n: keyword: Claiming
 msgid "Claiming..."
-msgstr ""
+msgstr "Odbieranie…"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccess
 msgid "You've successfully redeemed this creator link!"
-msgstr ""
+msgstr "Pomyślnie wykorzystano link twórcy!"
 
 #. i18n: keyword: CreatorRewardLinkRedeemBalanceWillUpdate
 msgid "Your balance will immediately update."
-msgstr ""
+msgstr "Saldo zostanie natychmiast zaktualizowane."
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessFindItIngame
 msgid "You will find this reward in-game next time you play."
-msgstr ""
+msgstr "Nagroda będzie dostępna przy następnym uruchomieniu gry."
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessTransactionExplanation
 msgid "Please refer to the \"User Transactions\" page to understand how this operation affected your account."
-msgstr ""
+msgstr "Na stronie „Transakcje użytkownika” możesz sprawdzić, jak ta operacja wpłynęła na Twoje konto."
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
 msgid "An email has been sent to <b>${profile.email}</b> with your code."
-msgstr ""
+msgstr "Na adres <b>${profile.email}</b> wysłano wiadomość e-mail z Twoim kodem."
 
 #. i18n: keyword: E_INVALID_REFERRER
 msgid "Oops, it looks like this link has been accessed from the wrong location."
@@ -2183,7 +2183,7 @@ msgstr "Rejestrując się, wyrażasz zgodę na naszą <a href='https://www.kleie
 
 #. i18n: keyword: SignUpFollow
 msgid "Thanks for signing up! Feel free to follow us on <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> and <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>."
-msgstr ""
+msgstr "Dziękujemy za rejestrację! Zachęcamy do obserwowania nas na <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebooku</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitterze</a> i <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagramie</a>."
 
 #. i18n: keyword: KleiEntertainment
 msgid "Klei Entertainment"
@@ -2239,23 +2239,23 @@ msgstr "Ta nagroda została już odebrana, Twoje salda zostały zaktualizowane!"
 
 #. i18n: keyword: E_REWARD_LINK_INVALID
 msgid "This link doesn't exist. Please check that you have copied it correctly."
-msgstr ""
+msgstr "Ten link nie istnieje. Sprawdź, czy został poprawnie skopiowany."
 
 #. i18n: keyword: E_REWARD_LINK_EXPIRED
 msgid "Sorry, this link has expired."
-msgstr ""
+msgstr "Niestety ten link wygasł."
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED
 msgid "Sorry, this link was already claimed."
-msgstr ""
+msgstr "Niestety ten link został już wykorzystany."
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED_BY_YOU
 msgid "Whoa! It looks like you already clicked this link before. You can only redeem it once."
-msgstr ""
+msgstr "Ojej! Wygląda na to, że ten link został już przez Ciebie użyty. Możesz go wykorzystać tylko raz."
 
 #. i18n: keyword: E_REWARD_LINK_REDEEM_FAIL
 msgid "You've claimed this link but we ran into an error while trying to give you the reward. Please try this link again in a few seconds."
-msgstr ""
+msgstr "Link został wykorzystany, ale podczas przyznawania nagrody wystąpił błąd. Spróbuj ponownie użyć tego linku za kilka sekund."
 
 #. i18n: keyword: E_INTERNAL_SERVER_ERROR
 msgid "Internal server error, try again in a few seconds."
@@ -2471,7 +2471,7 @@ msgstr "Usunięto opcję połączenia konta Twitch z kontem Klei. Jeśli uważas
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "Twoje konto Klei jest już połączone z kontem Twitch."
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2483,7 +2483,7 @@ msgstr "Serwery Twitcha mają problemy z przetwarzaniem tej operacji. Poczekaj k
 
 #. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
 msgid "Your Twitch account is already linked with a Klei User ID."
-msgstr ""
+msgstr "Twoje konto Twitch jest już powiązane z identyfikatorem użytkownika Klei."
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
@@ -2507,7 +2507,7 @@ msgstr "Twój komputer wysłał nieprawidłowe dane na serwer."
 
 #. i18n: keyword: E_CONTEXT_CANCELED
 msgid "The operation was interrupted. Please try again."
-msgstr ""
+msgstr "Operacja została przerwana. Spróbuj ponownie."
 
 #. i18n: keyword: E_STEAM_FORBIDDEN
 msgid "Your account has been temporarily blocked by Steam."
@@ -2591,7 +2591,7 @@ msgstr "Twoje konto Douyu jest już połączone z identyfikatorem użytkownika K
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "Twoje konto Klei jest już połączone z kontem Douyu."
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2603,7 +2603,7 @@ msgstr "Serwery Douyu (obsługiwane przez Tengine) są obecnie niedostępne. Pro
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "Twoje konto Klei jest już połączone z kontem Discord."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
@@ -2611,7 +2611,7 @@ msgstr "Twoje konto Bilibili jest już połączone z identyfikatorem użytkownik
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "Twoje konto Klei jest już połączone z kontem Bilibili."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2651,7 +2651,7 @@ msgstr "Strona internetowa obsługuje tylko tokeny logowania klienta. Podany prz
 
 #. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
-msgstr ""
+msgstr "Strona obsługuje wyłącznie tokeny logowania przez przeglądarkę. Podany token wydaje się prawidłowy, ale został wygenerowany w zupełnie innym celu."
 
 #. i18n: keyword: E_OAUTH_ACCESS_DENIED
 msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
@@ -2671,7 +2671,7 @@ msgstr "Te konto Google nie jest połączone z żadnym kanałem na Youtube."
 
 #. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
 msgid "This Google account does not have a Play Games profile associated with it."
-msgstr ""
+msgstr "Z tym kontem Google nie jest powiązany profil Gier Google Play."
 
 #. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
@@ -2703,7 +2703,7 @@ msgstr "Już odebrałeś tę nagrodę."
 
 #. i18n: keyword: E_LINK_ALREADY_EXISTS
 msgid "This link already exists, please try a different giveaway name."
-msgstr ""
+msgstr "Ten link już istnieje. Spróbuj użyć innej nazwy rozdania."
 
 #. i18n: keyword: E_UNKNOWN_LINK
 msgid "The link you have used is not valid. Please check the source of this link and try again."
@@ -2739,11 +2739,11 @@ msgstr "Podana ilość jest niepoprawna"
 
 #. i18n: keyword: E_INVALID_PARAMETER
 msgid "Invalid parameter"
-msgstr ""
+msgstr "Nieprawidłowy parametr"
 
 #. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
-msgstr ""
+msgstr "Osiągnięto maksymalną dozwoloną liczbę tokenów serwera. Usuń niektóre z nich, jeśli chcesz dodać nowe."
 
 #. i18n: keyword: GameDropsEarned
 msgid "${dropInfo.GameName} drops earned"
@@ -2771,7 +2771,7 @@ msgstr "Transakcje użytkownika"
 
 #. i18n: keyword: UserTransactionsDescription
 msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
-msgstr ""
+msgstr "Poniżej znajduje się lista transakcji powiązanych z Twoim kontem z ostatniego roku, od najnowszych do najstarszych.<br>Czas transakcji podawany jest w UTC, a nie w Twojej lokalnej strefie czasowej."
 
 #. i18n: keyword: PlatformName
 msgid "Platform Name"
@@ -2843,7 +2843,7 @@ msgstr "Link do przedmiotów"
 
 #. i18n: keyword: TXN_CREATOR_LINK
 msgid "Creator Link"
-msgstr ""
+msgstr "Link twórcy"
 
 #. i18n: keyword: TXN_QUEST_FOR_SPOOLS
 msgid "Quest For Spools"
@@ -2975,7 +2975,7 @@ msgstr "Maszyna Wymian"
 
 #. i18n: keyword: TXN_UNLOCK_ITEM
 msgid "Unlock Item"
-msgstr ""
+msgstr "Odblokuj przedmiot"
 
 #. i18n: keyword: Marketable
 msgid "Marketable"
@@ -3047,7 +3047,7 @@ msgstr "Twoje poprzednie zgłoszenie zostało zbanowane i nie możesz dokonać k
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
-msgstr ""
+msgstr "<li>W tym roku za zgłoszenia nie są przyznawane nagrody.</li><li><strong>Musisz mieć ukończone 18 lat</strong> lub uzyskać zgodę rodziców na przesłanie zgłoszenia.</li><li>Zdjęcie <strong>musi być Twojego autorstwa</strong> i wykonane na potrzeby tego zgłoszenia.</li><li><strong>Zdjęcia MUSZĄ zawierać <em>odręcznie napisany</em> napis „Klei {{ .Data.EventTitle }}”.</strong></li><li>Nie idź na łatwiznę! Postaraj się przygotować ciekawy lub zabawny kostium albo obraz.</li><li>Nie chcesz publikować zdjęcia kostiumu? Nie ma problemu. Opublikuj coś innego związanego z wydarzeniem {{ .Data.EventTitle }}, <strong>co spełnia pozostałe zasady zgłoszeń</strong>. Może to być kostium w grze, praca fanowska, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">dynia halloweenowa</a> lub upiorna scena.</li><li><strong>Wszystkie obrazy muszą być odpowiednie dla odbiorców w każdym wieku (PG)</strong> – nieodpowiednie obrazy zostaną usunięte i wykluczone z udziału.</li><li>Kostiumy nie muszą nawiązywać do Klei ani gier Klei, choć zachęcamy do takich inspiracji!</li><li>Jak w przypadku wszystkich wydarzeń społecznościowych, zasady mogą ulec zmianie.</li><li>Zgłoszenia biorące udział w wydarzeniu zostaną udostępnione <a href=\"https://trickortreat.klei.com/View\">tutaj</a> następnego dnia.</li>"
 
 #. i18n: keyword: FanartEventConfirmResubmission
 msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
@@ -3183,7 +3183,7 @@ msgstr "Pomyślnie przesłałeś rekomendację dla <b>{{ .Data.ReferredCreator }
 
 #. i18n: keyword: RecommendCreatorSubmitBtn
 msgid "Submit"
-msgstr ""
+msgstr "Wyślij"
 
 #. i18n: keyword: RecommendCreatorDescription
 msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
