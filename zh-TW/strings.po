@@ -183,11 +183,11 @@ msgstr "Klei 帳號登入"
 
 #. i18n: keyword: SignupDescription
 msgid "If you already have an account you'd like to link, log in with it. If not, start your new account with the sign up button."
-msgstr "如果已有想連結的帳號，請使用該帳號登入。若沒有，請使用註冊按鈕建立新帳號。"
+msgstr "如果已有想綁定的帳號，請使用該帳號登入。若沒有，請使用註冊按鈕建立新帳號。"
 
 #. i18n: keyword: SignupLoginButton
 msgid "Link existing account"
-msgstr "連結現有帳號"
+msgstr "綁定現有帳號"
 
 #. i18n: keyword: SignupButton
 msgid "Sign up for new account"
@@ -203,7 +203,7 @@ msgstr "您的 Klei 帳號已經成功建立！請完成以下表單來啟用它
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
-msgstr "如果之後想連結另一個 Klei 帳號，可以在您的帳號設定中進行。"
+msgstr "如果之後想綁定另一個 Klei 帳號，可以在您的帳號設定中進行。"
 
 #. i18n: keyword: Birthdate
 msgid "Date of birth"
@@ -295,19 +295,19 @@ msgstr "登入您的 Klei 帳號以查看您擁有的 Klei 遊戲、與好友交
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
-msgstr ""
+msgstr "綁定至現有的 Klei 帳號，即可在兩個帳號之間共用物品。如果綁定錯誤，之後也可以解除綁定。</p><p>請選擇一個平台登入："
 
 #. i18n: keyword: LoginDSTMobile
 msgid "Don't Starve Together mobile accounts:"
-msgstr ""
+msgstr "Don't Starve Together 行動版帳號："
 
 #. i18n: keyword: LoginDSTMobileiOS
 msgid "Launch in iOS<br>to open account"
-msgstr ""
+msgstr "在 iOS 上啟動遊戲<br>以開啟帳號頁面"
 
 #. i18n: keyword: LoginDSTMobileNoniOS
 msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
-msgstr ""
+msgstr "若要登入您的 iOS Don't Starve Together 帳號，請開啟遊戲並點選「帳號」按鈕。"
 
 #. i18n: keyword: Subscribe
 msgid "Subscribe"
@@ -391,11 +391,11 @@ msgstr "找不到使用者"
 
 #. i18n: keyword: ConnectedAccounts
 msgid "Connected Accounts"
-msgstr "已連結帳號"
+msgstr "已綁定帳號"
 
 #. i18n: keyword: ConnectAccountButton
 msgid "Connect Account"
-msgstr "連結帳號"
+msgstr "綁定帳號"
 
 #. i18n: keyword: AddedOn
 msgid "Added On"
@@ -495,23 +495,23 @@ msgstr "我們所使用的第三方電子報訂閱管理服務目前處理我們
 
 #. i18n: keyword: LinkDiscordTitle
 msgid "Link Discord Account"
-msgstr "連結 Discord 帳號"
+msgstr "綁定 Discord 帳號"
 
 #. i18n: keyword: LinkDiscordDescription
 msgid "This will link your Discord Account to your Klei Account."
-msgstr "這會將您的 Discord 帳號連結到您的 Klei 帳號"
+msgstr "這會將您的 Discord 帳號綁定到您的 Klei 帳號"
 
 #. i18n: keyword: UnlinkDiscordTitle
 msgid "Unlink Discord Account"
-msgstr "解除 Discord 帳號連結"
+msgstr "解除 Discord 帳號綁定"
 
 #. i18n: keyword: ConnectAccountsTitle
 msgid "Connect Accounts"
-msgstr "連結帳號"
+msgstr "綁定帳號"
 
 #. i18n: keyword: ConnectAccountsDescription
 msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
-msgstr "將你的 Klei 帳號連結至其他服務，例如 Twitch、Bilibili、鬥魚和 Discord。"
+msgstr "將你的 Klei 帳號綁定至其他服務，例如 Twitch、Bilibili、鬥魚和 Discord。"
 
 #. i18n: keyword: MergeAccountTitle
 msgid "Merge An Account"
@@ -531,11 +531,11 @@ msgstr "目前帳號"
 
 #. i18n: keyword: ProviderConnectedTitle
 msgid "Connected"
-msgstr "已連結"
+msgstr "已綁定"
 
 #. i18n: keyword: ProviderLinkedTitle
 msgid "Linked"
-msgstr "已連結"
+msgstr "已綁定"
 
 #. i18n: keyword: ProviderLinkedID
 msgid "ID:"
@@ -543,23 +543,23 @@ msgstr "ID："
 
 #. i18n: keyword: ProviderNotLinked
 msgid "Not linked"
-msgstr "未連結"
+msgstr "未綁定"
 
 #. i18n: keyword: LinkUnlinkAccountDescription
 msgid "Link your Klei Accounts from different platforms together or unlink an account."
-msgstr "連結不同平台上的 Klei 帳號或是解除帳號連結"
+msgstr "綁定不同平台上的 Klei 帳號或是解除帳號綁定"
 
 #. i18n: keyword: LinkAccountDescription
 msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
-msgstr "這個流程將會<b>連結</b>您在不同平台上的 Klei 帳號，<b>在帳號連結期間</b>，您可以使用其他平台帳號中的物品。"
+msgstr "這個流程將會<b>綁定</b>您在不同平台上的 Klei 帳號，<b>在帳號綁定期間</b>，您可以使用其他平台帳號中的物品。"
 
 #. i18n: keyword: LinkAccountDescription2
 msgid "You can only link a single account per platform  (one Steam account, one Epic account, etc) and <b>you should only do this with accounts that you own</b>. These entitlements will not be transferred to linked accounts but rather you will be given a <b>read-only</b> copy which cannot be turned into spool or otherwise modified. You will be able to reverse this procedure if you make a mistake but to avoid abuse you must wait 30 days before trying again."
-msgstr ""
+msgstr "每個平台只能綁定一個帳號（例如一個 Steam 帳號、一個 Epic 帳號等），而且<b>您只能綁定自己擁有的帳號</b>。這些物品的使用權不會轉移至已綁定的帳號，您取得的將是<b>唯讀</b>副本，無法拆解成線軸或以其他方式修改。如果操作錯誤，您可以復原此程序，但為防止濫用，您必須等待 30 天才能再次嘗試。"
 
 #. i18n: keyword: LinkAccountCurrencyWarning
 msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
-msgstr ""
+msgstr "所有代幣（布捲、Klei 點數和線軸）<b>都不會共用或轉移至已綁定的帳號</b>，而是會保留在原本的帳號中。"
 
 #. i18n: keyword: LinkAccountButton
 msgid "Link Account"
@@ -583,7 +583,7 @@ msgstr "<b>${userProfileA.data.KU}</b> 的帳號將會合併至 <b>${userProfile
 
 #. i18n: keyword: MergeAutoNoEmail
 msgid "Email not linked"
-msgstr "電子郵件未連結"
+msgstr "電子郵件未綁定"
 
 #. i18n: keyword: MergeAccountConsent
 msgid "Please click the checkmark to confirm that you have read and understand the following."
@@ -735,15 +735,15 @@ msgstr "您已經合併了您的 WeGame 帳號。"
 
 #. i18n: keyword: LinkUnlinkAccountTitle
 msgid "Link or Unlink An Account"
-msgstr "連結或解除連結帳號"
+msgstr "綁定或解除綁定帳號"
 
 #. i18n: keyword: LinkAccountTitle
 msgid "Link An Account"
-msgstr "連結帳號"
+msgstr "綁定帳號"
 
 #. i18n: keyword: LinkAccountInstructionsDescription
 msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are linking your own accounts and not someone else's."
-msgstr ""
+msgstr "如果您正在使用公用電腦或與他人共用的電腦，建議您使用瀏覽器的「無痕視窗」功能（或同類功能），以確保您正在綁定的是自己的帳號。"
 
 #. i18n: keyword: LinkAccountInstructionsContinue
 msgid "Continue"
@@ -751,147 +751,147 @@ msgstr "繼續"
 
 #. i18n: keyword: LinkAccountSuccessTitle
 msgid "Successful Account Link"
-msgstr "帳號連結成功"
+msgstr "帳號綁定成功"
 
 #. i18n: keyword: LinkAccountSuccessDescription
 msgid "The account link operation was a success!"
-msgstr "帳號連結操作成功！"
+msgstr "帳號綁定操作成功！"
 
 #. i18n: keyword: LinkAccountSuccessShortDescription
 msgid "The account link operation was a success!"
-msgstr "帳號連結操作成功！"
+msgstr "帳號綁定操作成功！"
 
 #. i18n: keyword: LinkAccountFailedTitle
 msgid "Account Linking Failed"
-msgstr "帳號連結失敗"
+msgstr "帳號綁定失敗"
 
 #. i18n: keyword: LinkAccountFailedErrorDescription
 msgid "An error has occured while linking the following accounts:"
-msgstr "連結以下帳號時發生錯誤："
+msgstr "綁定以下帳號時發生錯誤："
 
 #. i18n: keyword: LinkAccountFailedDescription
 msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr ""
+msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。 "
 
 #. i18n: keyword: UnlinkAccountsTitle
 msgid "Unlink Accounts"
-msgstr "解除連結帳號"
+msgstr "解除綁定帳號"
 
 #. i18n: keyword: UnlinkAccountsDesc
 msgid "Are you sure you want to unlink <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> from:"
-msgstr ""
+msgstr "您確定要將 <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> 與下列帳號解除綁定嗎？"
 
 #. i18n: keyword: UnlinkAccountsWarning
 msgid "If you continue, you will not be able to link a {{ .Data.AuthProvidersToUnlink }} account to this account again for 30 days."
-msgstr ""
+msgstr "如果繼續，您將在 30 天內無法再次將 {{ .Data.AuthProvidersToUnlink }} 帳號綁定至此帳號。"
 
 #. i18n: keyword: UnlinkAccountsContinue
 msgid "Continue To Unlink"
-msgstr ""
+msgstr "繼續解除綁定"
 
 #. i18n: keyword: UnlinkAccountSuccessTitle
 msgid "Successful Account Unlink"
-msgstr ""
+msgstr "帳號解除綁定成功"
 
 #. i18n: keyword: UnlinkAccountSuccessDesc
 msgid "You have successfully unlinked your accounts!"
-msgstr ""
+msgstr "您的帳號已成功解除綁定！"
 
 #. i18n: keyword: UnlinkAccountFailedTitle
 msgid "Account Unlinking Failed"
-msgstr ""
+msgstr "帳號解除綁定失敗"
 
 #. i18n: keyword: UnlinkAccountFailedErrorDescription
 msgid "An error has occured while unlinking your accounts."
-msgstr ""
+msgstr "解除帳號綁定時發生錯誤。"
 
 #. i18n: keyword: UnlinkAccountFailedDescription
 msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr ""
+msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。 "
 
 #. i18n: keyword: LinkAccountWarningsTitle
 msgid "Warning"
-msgstr ""
+msgstr "警告"
 
 #. i18n: keyword: LinkAccountWarningsSubtitle
 msgid "You need to fix these issues"
-msgstr ""
+msgstr "您需要解決以下問題"
 
 #. i18n: keyword: LinkAccountFixWarnings
 msgid "Fix Warnings"
-msgstr ""
+msgstr "解決警告事項"
 
 #. i18n: keyword: LinkAccountWarningsList
 msgid "The following error(s) occured while trying to link accounts:"
-msgstr ""
+msgstr "嘗試綁定帳號時發生下列錯誤："
 
 #. i18n: keyword: LinkAccountDate
 msgid "Account creation date"
-msgstr ""
+msgstr "帳號建立日期"
 
 #. i18n: keyword: LinkAccountEmail
 msgid "Klei Account email"
-msgstr ""
+msgstr "Klei 帳號電子郵件地址"
 
 #. i18n: keyword: LinkAccountReadyButton
 msgid "Link accounts"
-msgstr ""
+msgstr "綁定帳號"
 
 #. i18n: keyword: LinkAccountConfirmation
 msgid "Please type in \"link accounts\" but in UPPERCASE letters, to confirm:"
-msgstr ""
+msgstr "請輸入全大寫的「LINK ACCOUNTS」來確認："
 
 #. i18n: keyword: LinkUnlinkInProgressTitle
 msgid "Account Link or Unlink In Progress"
-msgstr ""
+msgstr "帳號綁定或解除綁定進行中"
 
 #. i18n: keyword: LinkUnlinkInProgressDescription
 msgid "You have been logged out because an interruption occurred while account linking or unlinking was in progress. Please log in again to try to continue the process."
-msgstr ""
+msgstr "由於帳號綁定或解除綁定過程中發生中斷，您已被登出。請重新登入以嘗試繼續此流程。"
 
 #. i18n: keyword: LinkAccountCooldownDesc
 msgid "Your have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
-msgstr ""
+msgstr "您最近已解除 {{ .Data.PlatformName }} 帳號的綁定。您可以在 <b>{{ .Data.CooldownDays }} 天</b>後再次嘗試綁定。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
 msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
-msgstr ""
+msgstr "很抱歉，您嘗試綁定的遊戲平台尚不支援此操作。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_MISSING_DATA
 msgid "It is impossible to link your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the accounts you are going to link are correct."
-msgstr ""
+msgstr "由於缺少部分資料，目前無法綁定您的帳號。請登出並重新開始此流程。請確認您的網頁瀏覽器允許使用 Cookie，且您要綁定的帳號正確無誤。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_EMAIL_NOT_VALIDATED
 msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
-msgstr ""
+msgstr "請先驗證這兩個 Klei 帳號的電子郵件地址，然後重新開始此流程。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.EpicID
 msgid "You already linked your Epic Games account."
-msgstr "您已經連結了您的 Epic Games 帳號。"
+msgstr "您已經綁定了您的 Epic Games 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.SteamID
 msgid "You already linked your Steam account."
-msgstr "您已經連結了您的 Steam 帳號。"
+msgstr "您已經綁定了您的 Steam 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
 msgid "You already linked your Xbox Network account."
-msgstr "您已經連結了您的 Xbox Network 帳號。"
+msgstr "您已經綁定了您的 Xbox Network 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
 msgid "You already linked your Nintendo account."
-msgstr "您已經連結了您的 Nintendo 帳號。"
+msgstr "您已經綁定了您的 Nintendo 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
 msgid "You already linked your WeGame account."
-msgstr "您已經連結了您的 WeGame 帳號。"
+msgstr "您已經綁定了您的 WeGame 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailID
 msgid "You already linked your WeGame account."
-msgstr "您已經連結了您的 WeGame 帳號。"
+msgstr "您已經綁定了您的 WeGame 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.PSNID
 msgid "You already linked your account for PlayStation®."
-msgstr "您已經連結了您的 PlayStation® 帳號。"
+msgstr "您已經綁定了您的 PlayStation® 帳號。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_DIFFERENT_EMAIL
 msgid "Please update your *Klei* accounts to use the same email address and start the process again."
@@ -899,31 +899,31 @@ msgstr "請將您的 *Klei* 更新為使用相同的電子郵件地址，再重�
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_IN_PROGRESS
 msgid "Your account is currently in the process of a linking or unlinking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "您的帳號目前正在進行綁定或解除綁定作業。請登出後重新登入以完成此流程。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_COOLDOWN
 msgid "You have recently unlinked this gaming platform. Please wait before linking again."
-msgstr ""
+msgstr "您最近已解除此遊戲平台的綁定。請稍候再重新綁定。"
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_KU_NOT_LINKED
 msgid "The account you are trying to unlink is not linked to your current account."
-msgstr ""
+msgstr "您嘗試解除綁定的帳號並未與目前的帳號綁定。"
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_UNLINK_IN_PROGRESS
 msgid "Your account is currently in the process of an unlinking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "您的帳號目前正在進行解除綁定作業。請登出後重新登入以完成此流程。"
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_LINK_IN_PROGRESS
 msgid "Your account is currently in the process of a linking operation. Please log out and log back in to complete the process."
-msgstr ""
+msgstr "您的帳號目前正在進行綁定作業。請登出後重新登入以完成此流程。"
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_UNLINK_IN_PROGRESS
 msgid "The account you are trying to unlink is currently in the process of an unlinking operation. Please log in to that account to complete the process."
-msgstr ""
+msgstr "您嘗試解除綁定的帳號目前正在進行解除綁定作業。請登入該帳號以完成此流程。"
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_LINK_IN_PROGRESS
 msgid "The account you are trying to unlink is currently in the process of a linking operation. Please log in to that account to complete the process."
-msgstr ""
+msgstr "您嘗試解除綁定的帳號目前正在進行綁定作業。請登入該帳號以完成此流程。"
 
 #. i18n: keyword: OwnershipDescription
 msgid "Use this page to get access to the games you already own in a different gaming platform."
@@ -979,23 +979,23 @@ msgstr "刪除帳號"
 
 #. i18n: keyword: UnlinkThis
 msgid "Unlink"
-msgstr "解除連結"
+msgstr "解除綁定"
 
 #. i18n: keyword: DisconnectThis
 msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
-msgstr ""
+msgstr "中斷 {{ .Data.ConnectedAccount.PlatformName }} 連接"
 
 #. i18n: keyword: UnlinkThisQuestion
 msgid "Are you sure you want to unlink your"
-msgstr "您確定要解除連結您的"
+msgstr "您確定要解除綁定您的"
 
 #. i18n: keyword: DisconnectThisQuestion
 msgid "Are you sure you want to disconnect your {{ .Data.ConnectedAccount.PlatformName }}?"
-msgstr ""
+msgstr "您確定要中斷 {{ .Data.ConnectedAccount.PlatformName }} 的連接嗎？"
 
 #. i18n: keyword: DisconnectAccount
 msgid "Disconnect Account"
-msgstr ""
+msgstr "中斷帳號連接"
 
 #. i18n: keyword: DeleteAccountDescription
 msgid "Once you delete your account, there is no going back. Please be certain."
@@ -1043,7 +1043,7 @@ msgstr "Ban 掉我的{{.PlatformName}}帳號玩 Klei 遊戲，最少30天"
 
 #. i18n: keyword: DeleteAccountOptionsUnlink
 msgid "Unlink this account from my {{.LinkedAccounts}} account(s)."
-msgstr ""
+msgstr "解除此帳號與我的 {{.LinkedAccounts}} 帳號之間的綁定。"
 
 #. i18n: keyword: DeleteAccountConfirm
 msgid "Confirm Deletion"
@@ -1283,15 +1283,15 @@ msgstr "作為內容創作者，您可以在此處申請 Klei 創作者計劃。
 
 #. i18n: keyword: CreatorProgramDescription
 msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
-msgstr "請在下方連結至少一個外部帳號。如果您的頻道符合條件，您可以申請加入 Klei 創作者計劃。提交申請後，我們需要一些時間進行審核。"
+msgstr "請在下方綁定至少一個外部帳號。如果您的頻道符合條件，您可以申請加入 Klei 創作者計劃。提交申請後，我們需要一些時間進行審核。"
 
 #. i18n: keyword: CreatorProgramPleaseConnectAccount
 msgid "Please connect at least one external account."
-msgstr "請連結至少一個外部帳號。"
+msgstr "請綁定至少一個外部帳號。"
 
 #. i18n: keyword: CreatorProgramRequirementsNotMet
 msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
-msgstr "您目前不符合申請條件，請連結更多帳號或稍後重試。"
+msgstr "您目前不符合申請條件，請綁定更多帳號或稍後重試。"
 
 #. i18n: keyword: CreatorProgramRequirementsMet
 msgid "You qualify for the Creator Program!"
@@ -1323,11 +1323,11 @@ msgstr "已成功領取！包含您的代碼的電子郵件已傳送至 <b>{{ .D
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
-msgstr "已連結的帳戶"
+msgstr "已綁定的帳戶"
 
 #. i18n: keyword: AccountLinkedTitle
 msgid "Account Linked"
-msgstr "已連結的帳戶"
+msgstr "已綁定的帳戶"
 
 #. i18n: keyword: MyGames
 msgid "My Games"
@@ -1387,7 +1387,7 @@ msgstr "<b>搜尋提示：</b>輸入一或多個詞語來搜尋您遊戲庫存�
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
-msgstr ""
+msgstr "已綁定的 ${quantityData.platformStr} 帳號"
 
 #. i18n: keyword: RemoveDuplicateItems
 msgid "Remove Duplicates"
@@ -1651,7 +1651,7 @@ msgstr "兌換"
 
 #. i18n: keyword: RewardWasLinked
 msgid "Successfully Linked!"
-msgstr "成功連結！"
+msgstr "成功綁定！"
 
 #. i18n: keyword: RewardWasClaimed
 msgid "Successfully Claimed!"
@@ -1831,71 +1831,71 @@ msgstr "獎勵連結已被領取！"
 
 #. i18n: keyword: RewardLinkResultDescriptionPoints
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
-msgstr ""
+msgstr "<p>恭喜！</p><p>您找到了一個有效的獎勵連結，可獲得 <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>。</p><p>您的餘額將立即更新。請參閱「使用者交易紀錄」頁面，了解此操作對您帳號餘額的影響。</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionSpools
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
-msgstr ""
+msgstr "<p>恭喜！</p><p>您找到了一個有效的獎勵連結，可獲得 <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>。</p><p>下次遊玩時，您就能在遊戲中找到獎勵。請參閱「使用者交易紀錄」頁面，了解此操作對您帳號餘額的影響。</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionItem
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild for <b>{{.Data.ItemName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account inventory.</p>"
-msgstr ""
+msgstr "<p>恭喜！</p><p>您找到了一個有效的獎勵連結，可獲得 <b>{{.Data.ItemName}}</b>。</p><p>下次遊玩時，您就能在遊戲中找到獎勵。請參閱「使用者交易紀錄」頁面，了解此操作對您帳號物品庫的影響。</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionDefault
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.</p><p>Please refer to the \"User Transactions\" page to understand how this operation affected your account.</p>"
-msgstr ""
+msgstr "<p>恭喜！</p><p>您找到了一個有效的獎勵連結。</p><p>請參閱「使用者交易紀錄」頁面，了解此操作對您帳號的影響。</p>"
 
 #. i18n: keyword: CreatorRewardLinkDescription
 msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>.</p>"
-msgstr ""
+msgstr "<p>恭喜！</p><p>您找到了由 <b>{{.Data.RewardLink.AmbassadorName}}</b> 為贈獎活動 <b>{{.Data.RewardLink.GiveawayName}}</b> 建立的創作者連結。</p>"
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
 msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
-msgstr ""
+msgstr "此連結將於 <b>${expiryDays} 天</b>後（${expiryDate}）到期。"
 
 #. i18n: keyword: CreatorRewardLinkExpiryHours
 msgid "This link will expire in <b>${expiryHours} hours</b>."
-msgstr ""
+msgstr "此連結將於 <b>${expiryHours} 小時</b>後到期。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
 msgid "You are currently logged in as <b>${profile.name}</b>"
-msgstr ""
+msgstr "您目前登入的身分為 <b>${profile.name}</b>"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation2
 msgid "If you would like to redeem this reward to a different account, please log in to that account first."
-msgstr ""
+msgstr "如果您想用其他帳號兌換此獎勵，請先登入該帳號。"
 
 #. i18n: keyword: CreatorRewardLinkClaim
 msgid "Claim as <b>${profile.name}</b>"
-msgstr ""
+msgstr "以 <b>${profile.name}</b> 的身分領取"
 
 #. i18n: keyword: Claiming
 msgid "Claiming..."
-msgstr ""
+msgstr "正在領取…"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccess
 msgid "You've successfully redeemed this creator link!"
-msgstr ""
+msgstr "您已成功兌換此創作者連結的獎勵！"
 
 #. i18n: keyword: CreatorRewardLinkRedeemBalanceWillUpdate
 msgid "Your balance will immediately update."
-msgstr ""
+msgstr "您的餘額將立即更新。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessFindItIngame
 msgid "You will find this reward in-game next time you play."
-msgstr ""
+msgstr "下次遊玩時，您就能在遊戲中找到此獎勵。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessTransactionExplanation
 msgid "Please refer to the \"User Transactions\" page to understand how this operation affected your account."
-msgstr ""
+msgstr "請參閱「使用者交易紀錄」頁面，了解此操作對您帳號的影響。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
 msgid "An email has been sent to <b>${profile.email}</b> with your code."
-msgstr ""
+msgstr "包含兌換碼的電子郵件已寄送至 <b>${profile.email}</b>。"
 
 #. i18n: keyword: E_INVALID_REFERRER
 msgid "Oops, it looks like this link has been accessed from the wrong location."
-msgstr ""
+msgstr "哎呀，您似乎是從錯誤的來源開啟此連結。"
 
 #. i18n: keyword: E_TRANSACTION_REPLAY
 msgid "Whoa! It looks like you already clicked this link before. You can only redeem this reward once."
@@ -1923,7 +1923,7 @@ msgstr "兌換代碼"
 
 #. i18n: keyword: GiftRedemptionSuccess
 msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
-msgstr ""
+msgstr "恭喜！禮物兌換碼 <b>{{ .Data.Code }}</b> 已成功兌換。</p><p>由於時空傳送門異常，送達時間可能有所變動。Klei 不對等待造成的情緒傷害負責。禮物可能導致炫耀、意想不到的喜悅，以及／或更棒的遊戲體驗。"
 
 #. i18n: keyword: GiftRedemptionAgainButton
 msgid "Click here to redeem another gift"
@@ -1991,19 +1991,19 @@ msgstr "帳號合併失敗"
 
 #. i18n: keyword: MergeFailedErrorDescription
 msgid "An error has occured while merging the following KUs:"
-msgstr ""
+msgstr "合併下列 KU 時發生錯誤："
 
 #. i18n: keyword: MergeFailedSourceKU
 msgid "<b>Source KU:</b> {{ .Data.SourceKU }}"
-msgstr ""
+msgstr "<b>來源 KU：</b> {{ .Data.SourceKU }}"
 
 #. i18n: keyword: MergeFailedDestinationKU
 msgid "<b>Destination KU:</b> {{ .Data.DestinationKU }}"
-msgstr ""
+msgstr "<b>目標 KU：</b> {{ .Data.DestinationKU }}"
 
 #. i18n: keyword: MergeFailedDescription
 msgid "You have been logged out of your account. Please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr ""
+msgstr "您已被登出。請<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。 "
 
 #. i18n: keyword: E_INVALID_CODE
 msgid "Item key or gift code is invalid."
@@ -2095,11 +2095,11 @@ msgstr "您已經在數分鐘前送出一個支援請求，請稍等個幾分鐘
 
 #. i18n: keyword: E_ZENDESK_USER_HAS_ALREADY_BEEN_TAKEN
 msgid "It looks like your email address has already been used to create a support identifier with a different Klei account. We can not create duplicate support accounts, so you will need to log in using your secondary Klei account to send a support ticket."
-msgstr ""
+msgstr "您的電子郵件地址似乎已被另一個 Klei 帳號用來建立客服識別資料。我們無法建立重複的客服帳號，因此您需要使用另一個 Klei 帳號登入，才能提交客服請求。"
 
 #. i18n: keyword: E_ZENDESK_INVALID_IAT_PARAMETER
 msgid "There was a problem establish a secure connection between Klei Entertainment and Zendesk. These errors are usually temporary, please wait five minutes and try again. If the issue persists, please send us an email instead."
-msgstr ""
+msgstr "Klei Entertainment 與 Zendesk 之間建立安全連線時發生問題。這類錯誤通常是暫時的，請等待五分鐘後再試一次。如果問題持續發生，請改用電子郵件與我們聯絡。"
 
 #. i18n: keyword: EmailAuthRequired
 msgid "Email Authentication Required. Please check your email and click the authentication link."
@@ -2199,15 +2199,15 @@ msgstr "連接 Steam 失敗"
 
 #. i18n: keyword: RevertAccountLimboTitle
 msgid "Account marked for deletion"
-msgstr ""
+msgstr "帳號已標記為刪除"
 
 #. i18n: keyword: RevertAccountLimboDescription
 msgid "Your account with User ID <b>{{ .Data.KU }}</b> has been marked for deletion and will be permanently unrecoverable within 30 days.<br>If you would like to recover your account, please press the \"Recover Account\" button."
-msgstr ""
+msgstr "您的使用者 ID 為 <b>{{ .Data.KU }}</b> 的帳號已被標記為刪除，並將在 30 天內永久無法復原。<br>如果您想復原帳號，請按下「復原帳號」按鈕。"
 
 #. i18n: keyword: RevertAccountLimboConfirm
 msgid "Recover Account"
-msgstr ""
+msgstr "復原帳號"
 
 #. i18n: keyword: E_JSON_BAD_EOF
 msgid "The server was unable to read the data you submitted. Please try again later."
@@ -2235,27 +2235,27 @@ msgstr "該遊戲不存在。"
 
 #. i18n: keyword: E_REWARD_REPLAYED
 msgid "This reward has already been claimed, your balances have been updated!"
-msgstr ""
+msgstr "此獎勵已經領取，您的餘額已更新！"
 
 #. i18n: keyword: E_REWARD_LINK_INVALID
 msgid "This link doesn't exist. Please check that you have copied it correctly."
-msgstr ""
+msgstr "此連結不存在。請確認您已正確複製連結。"
 
 #. i18n: keyword: E_REWARD_LINK_EXPIRED
 msgid "Sorry, this link has expired."
-msgstr ""
+msgstr "很抱歉，此連結已過期。"
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED
 msgid "Sorry, this link was already claimed."
-msgstr ""
+msgstr "很抱歉，此連結的獎勵已被領取。"
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED_BY_YOU
 msgid "Whoa! It looks like you already clicked this link before. You can only redeem it once."
-msgstr ""
+msgstr "哇！您似乎之前已經點過此連結。此獎勵只能兌換一次。"
 
 #. i18n: keyword: E_REWARD_LINK_REDEEM_FAIL
 msgid "You've claimed this link but we ran into an error while trying to give you the reward. Please try this link again in a few seconds."
-msgstr ""
+msgstr "您已領取此連結的獎勵，但我們在發放獎勵時遇到錯誤。請在幾秒鐘後再次開啟此連結。"
 
 #. i18n: keyword: E_INTERNAL_SERVER_ERROR
 msgid "Internal server error, try again in a few seconds."
@@ -2275,7 +2275,7 @@ msgstr "電子郵件地址無效，請檢查您的輸入是否正確。"
 
 #. i18n: keyword: E_INVALID_EMAIL_BY_MAILGUN
 msgid "Your email address is valid. However, the third-party service that we use to send messages has blacklisted you, which means we will not be able to send verification codes, newsletters, promotions, announcements, and any other type of electronic message. Your Klei account will remain unverified, and you will lose access to some features, but you can still play our games. To fix this problem, you need to input a different email address."
-msgstr ""
+msgstr "您的電子郵件地址有效，但我們用來寄送郵件的第三方服務已將您列入黑名單，因此我們無法向您寄送驗證碼、電子報、促銷訊息、公告或任何其他類型的電子郵件。您的 Klei 帳號將維持未驗證狀態，部分功能也將無法使用，但您仍然可以遊玩我們的遊戲。若要解決此問題，請輸入其他電子郵件地址。"
 
 #. i18n: keyword: E_INVALID_PASSWORD
 msgid "The password provided is invalid."
@@ -2291,7 +2291,7 @@ msgstr "操作已逾時，您必須再次登入。<b>您正在使用 Safari？</
 
 #. i18n: keyword: E_STEAM_SERVICE_UNAVAILABLE
 msgid "The Steam service is unavailable."
-msgstr ""
+msgstr "Steam 服務目前無法使用。"
 
 #. i18n: keyword: E_INVALID_STEAM_REQUEST
 msgid "Fail to authenticate your Steam account without an Internet connection."
@@ -2451,7 +2451,7 @@ msgstr "出生日期無效，日期必須是此格式：YYYY-MM-DD"
 
 #. i18n: keyword: E_TWITCH_NO_REFRESH_TOKEN
 msgid "Twitch refresh token is missing, please unlink and re-link your Twitch account and try again."
-msgstr ""
+msgstr "缺少 Twitch 更新權杖，請解除 Twitch 帳號綁定後重新綁定，再試一次。"
 
 #. i18n: keyword: E_TWITCH_BAD_REQUEST
 msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
@@ -2459,7 +2459,7 @@ msgstr "Twitch 拒絕了連接到您 Klei 帳號的請求，這通常是 Twicth 
 
 #. i18n: keyword: E_TWITCH_DATA_CONFLICT
 msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
-msgstr "很明顯的，您已經以另一個 Twitch 帳號連結您的遊戲 ID，請在網頁瀏覽器中開啟一個新的 session（例如使用「無痕式視窗」或「隱私瀏覽模式」）"
+msgstr "很明顯的，您已經以另一個 Twitch 帳號綁定您的遊戲 ID，請在網頁瀏覽器中開啟一個新的 session（例如使用「無痕式視窗」或「隱私瀏覽模式」）"
 
 #. i18n: keyword: E_TWITCH_DELETED_SECRET
 msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
@@ -2471,7 +2471,7 @@ msgstr "已移除將 Twitch 帳號與您的 Klei 帳號連接的選項，如果�
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "您的 Klei 帳號已經連接至一個 Twitch 帳號。"
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2483,7 +2483,7 @@ msgstr "Twitch 伺服器正發生無法處理此操作的問題，請在數分�
 
 #. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
 msgid "Your Twitch account is already linked with a Klei User ID."
-msgstr ""
+msgstr "您的 Twitch 帳號已經綁定至一個 Klei 使用者 ID。"
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
@@ -2499,7 +2499,7 @@ msgstr "該 beta 測試已不存在。"
 
 #. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
 msgid "You must own the base game to participate in this test."
-msgstr ""
+msgstr "您必須擁有遊戲本體才能參與此測試。"
 
 #. i18n: keyword: E_CANNOT_PARSE_FORM
 msgid "Your computer sent incorrect data to the server."
@@ -2507,7 +2507,7 @@ msgstr "您的電腦向伺服器發送了錯誤的資料。"
 
 #. i18n: keyword: E_CONTEXT_CANCELED
 msgid "The operation was interrupted. Please try again."
-msgstr ""
+msgstr "操作已中斷。請再試一次。"
 
 #. i18n: keyword: E_STEAM_FORBIDDEN
 msgid "Your account has been temporarily blocked by Steam."
@@ -2535,7 +2535,7 @@ msgstr "Steam 伺服器當前無法運作。"
 
 #. i18n: keyword: E_STEAM_E502_L3
 msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
-msgstr ""
+msgstr "Steam 伺服器目前無法使用。這種情況通常發生在大型特賣開始後的一到兩小時內。請聯絡 Steam 客服團隊以取得進一步協助。"
 
 #. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
 msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
@@ -2559,7 +2559,7 @@ msgstr "前一個網站送給我們錯誤的資料，驗證的簽章請求是非
 
 #. i18n: keyword: E_OPENID_ACCESS_DENIED
 msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
-msgstr ""
+msgstr "Steam 拒絕了您的登入請求。Steam 伺服器可能處於離線狀態，這通常會導致 Klei Entertainment 與 Steam 之間的通訊發生問題。請稍候幾分鐘再試一次。如果問題持續發生，請聯絡我們的<a href='https://support.klei.com/'>客服團隊</a>。"
 
 #. i18n: keyword: E_STEAM_ID_IS_MISSING
 msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
@@ -2591,7 +2591,7 @@ msgstr "您的鬥魚帳號已與 Klei User ID 連接。"
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "您的 Klei 帳號已經連接至一個鬥魚帳號。"
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2603,7 +2603,7 @@ msgstr "鬥魚伺服器（採用 Tengine）現在無法使用，請在數分鐘�
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "您的 Klei 帳號已經連接至一個 Discord 帳號。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
@@ -2611,11 +2611,11 @@ msgstr "您的 Bilibili 帳號已經連接到 Klei User ID。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "您的 Klei 帳號已經連接至一個 Bilibili 帳號。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr "您的 Klei 帳號已經從 Bilibili 斷開連結，如果您認為您的連線還存在，請<a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>造訪您的 Bilibili 個人檔案</a>，並手動斷開「Klei Entertainment」的應用程式連結。"
+msgstr "您的 Klei 帳號已經從 Bilibili 解除綁定，如果您認為您的連線還存在，請<a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>造訪您的 Bilibili 個人檔案</a>，並手動斷開「Klei Entertainment」的應用程式綁定。"
 
 #. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
 msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
@@ -2651,7 +2651,7 @@ msgstr "網頁僅支援用戶端登入 token，您提供的 token 似乎有效�
 
 #. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
-msgstr ""
+msgstr "此網頁僅支援網頁登入權杖。您提供的權杖似乎有效，但它是為完全不同的用途產生的。"
 
 #. i18n: keyword: E_OAUTH_ACCESS_DENIED
 msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
@@ -2667,11 +2667,11 @@ msgstr "您的 Klei 帳號已與 Google 斷開連接。 如果您認為仍然連
 
 #. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
 msgid "This Google account has no YouTube channel associated with it."
-msgstr ""
+msgstr "此 Google 帳號未關聯任何 YouTube 頻道。"
 
 #. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
 msgid "This Google account does not have a Play Games profile associated with it."
-msgstr ""
+msgstr "此 Google 帳號未關聯任何 Play 遊戲個人資料。"
 
 #. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
@@ -2703,7 +2703,7 @@ msgstr "您已經領取此獎勵。"
 
 #. i18n: keyword: E_LINK_ALREADY_EXISTS
 msgid "This link already exists, please try a different giveaway name."
-msgstr ""
+msgstr "此連結已存在，請嘗試使用不同的贈獎活動名稱。"
 
 #. i18n: keyword: E_UNKNOWN_LINK
 msgid "The link you have used is not valid. Please check the source of this link and try again."
@@ -2715,43 +2715,43 @@ msgstr "我們很抱歉但此獎勵已不再可用，請追蹤我們的社群媒
 
 #. i18n: keyword: E_DOUBLE_ROLLBACK
 msgid "This transaction has already been rolled back."
-msgstr ""
+msgstr "此交易已經復原。"
 
 #. i18n: keyword: E_UNSUPPORTED_FOR_ROLLBACK
 msgid "This transaction cannot be rolled back."
-msgstr ""
+msgstr "此交易無法復原。"
 
 #. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
 msgid "You currently do not meet the requirements for application to the Creator Program."
-msgstr ""
+msgstr "您目前不符合申請創作者計畫的資格。"
 
 #. i18n: keyword: E_CREATOR_INVALID_SELF_DESCRIPTION
 msgid "The self description field was either empty or exceeded the max character count."
-msgstr ""
+msgstr "自我介紹欄位為空白或超過字數上限。"
 
 #. i18n: keyword: E_INVALID_YOUTUBE_CHANNELID
 msgid "Invalid YouTube channel ID"
-msgstr ""
+msgstr "無效的 YouTube 頻道 ID"
 
 #. i18n: keyword: E_INVALID_QUANTITY
 msgid "The quantity entered is invalid"
-msgstr ""
+msgstr "輸入的數量無效"
 
 #. i18n: keyword: E_INVALID_PARAMETER
 msgid "Invalid parameter"
-msgstr ""
+msgstr "無效的參數"
 
 #. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
-msgstr ""
+msgstr "您的伺服器權杖數量已達上限。如需新增，請先刪除部分權杖。"
 
 #. i18n: keyword: GameDropsEarned
 msgid "${dropInfo.GameName} drops earned"
-msgstr ""
+msgstr "已獲得的 ${dropInfo.GameName} 掉落獎勵"
 
 #. i18n: keyword: KleiWeekDropsTitle
 msgid "Klei Week ${currentWeek} Drops"
-msgstr ""
+msgstr "Klei 第 ${currentWeek} 週掉落獎勵"
 
 #. i18n: keyword: KleiWeekEndsIn
 msgid "Ends in ${weekCountdown}"
@@ -2771,7 +2771,7 @@ msgstr "使用者交易紀錄"
 
 #. i18n: keyword: UserTransactionsDescription
 msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
-msgstr ""
+msgstr "以下列出您的帳號過去一年的交易紀錄，由新到舊排列。<br>交易時間以 UTC 顯示，而非您的當地時間。"
 
 #. i18n: keyword: PlatformName
 msgid "Platform Name"
@@ -2911,15 +2911,15 @@ msgstr "以物品兌換點數"
 
 #. i18n: keyword: TXN_TWITCH_ITEM_DROP
 msgid "Twitch Item Drop"
-msgstr ""
+msgstr "Twitch 物品掉落"
 
 #. i18n: keyword: TXN_DOUYU_ITEM_DROP
 msgid "Douyu Item Drop"
-msgstr ""
+msgstr "鬥魚物品掉落"
 
 #. i18n: keyword: TXN_BILIBILI_ITEM_DROP
 msgid "Bilibili Item Drop"
-msgstr ""
+msgstr "Bilibili 物品掉落"
 
 #. i18n: keyword: TXN_DAILY_GIFT_ITEM
 msgid "Daily Gift Item"
@@ -2947,7 +2947,7 @@ msgstr "Steam 箱子 DLC"
 
 #. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
 msgid "Shop Chest (WeGame DLC)"
-msgstr ""
+msgstr "商店箱子（WeGame DLC）"
 
 #. i18n: keyword: TXN_CURRENCY_EXCHANGE
 msgid "Currency Exchange"
@@ -2959,11 +2959,11 @@ msgstr "使用兌換碼"
 
 #. i18n: keyword: TXN_SUPPORT_ISSUED_CURRENCY
 msgid "Klei Support Issued Currency"
-msgstr ""
+msgstr "Klei 客服發放的貨幣"
 
 #. i18n: keyword: TXN_SUPPORT_ISSUED_ITEM
 msgid "Klei Support Issued Item"
-msgstr ""
+msgstr "Klei 客服發放的物品"
 
 #. i18n: keyword: TXN_LORE_INTERACTION
 msgid "Lore Interaction"
@@ -2975,7 +2975,7 @@ msgstr "交易小店"
 
 #. i18n: keyword: TXN_UNLOCK_ITEM
 msgid "Unlock Item"
-msgstr ""
+msgstr "解鎖物品"
 
 #. i18n: keyword: Marketable
 msgid "Marketable"
@@ -2987,208 +2987,208 @@ msgstr "可交易"
 
 #. i18n: keyword: MismatchedKuTitle
 msgid "Mismatched User IDs"
-msgstr ""
+msgstr "使用者 ID 不符"
 
 #. i18n: keyword: LoginToAnotherAccount
 msgid "Login to another account"
-msgstr ""
+msgstr "登入其他帳號"
 
 #. i18n: keyword: MismatchedKuDescription
 msgid "You are currently logged in as <b>{{ .Data.CurrentKU }}</b> but you are trying to access a link for user ID <b>{{ .Data.ExpectedKU }}</b>. Would you like to continue on your current account or login to another account?"
-msgstr ""
+msgstr "您目前登入的帳號為 <b>{{ .Data.CurrentKU }}</b>，但您嘗試開啟的連結屬於使用者 ID <b>{{ .Data.ExpectedKU }}</b>。您要繼續使用目前的帳號，還是登入其他帳號？"
 
 #. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
 msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
-msgstr ""
+msgstr "布捲餘額不足。請前往<a href='/account/transactions'>交易紀錄頁面</a>，確認您有足夠的布捲進行此操作。"
 
 #. i18n: keyword: E_INSUFFICIENT_SPOOLS_BALANCE
 msgid "Insufficient Spools Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Spools to proceed with this operation."
-msgstr ""
+msgstr "線軸餘額不足。請前往<a href='/account/transactions'>交易紀錄頁面</a>，確認您有足夠的線軸進行此操作。"
 
 #. i18n: keyword: E_INSUFFICIENT_POINTS_BALANCE
 msgid "Insufficient Points Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Points to proceed with this operation."
-msgstr ""
+msgstr "點數餘額不足。請前往<a href='/account/transactions'>交易紀錄頁面</a>，確認您有足夠的點數進行此操作。"
 
 #. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
 msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
-msgstr ""
+msgstr "不支援您選取的檔案類型。請選取 JPEG、GIF 或 PNG 檔案。"
 
 #. i18n: keyword: E_INVALID_SELECTED_FILE_SIZE
 msgid "The file you selected is too big. Please reduce the size to proceed with the upload."
-msgstr ""
+msgstr "您選取的檔案過大。請縮小檔案後再上傳。"
 
 #. i18n: keyword: E_FILE_SIZE_ZERO
 msgid "The file you selected has a size of zero bytes. Please try again with a different file."
-msgstr ""
+msgstr "您選取的檔案大小為零位元組。請改用其他檔案再試一次。"
 
 #. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_RULES
 msgid "Unfortunately, you can not participate in the event if you do not agree with the event rules."
-msgstr ""
+msgstr "很抱歉，若您不同意活動規則，就無法參與此活動。"
 
 #. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_SHARE
 msgid "Unfortunately, you can not participate in the event if you do not agree to share your image."
-msgstr ""
+msgstr "很抱歉，若您不同意分享圖片，就無法參與此活動。"
 
 #. i18n: keyword: E_FANART_EVENT_USER_ALREADY_PARTICIPATED
 msgid "An administrator has already approved one of your submissions."
-msgstr ""
+msgstr "管理員已核准您的其中一件投稿。"
 
 #. i18n: keyword: E_FANART_EVENT_REACHED_USER_SUBMISSIONS_LIMIT
 msgid "Thanks for the submission. Unfortunately, you seem to have reached the limit for this event. Please wait until the other requests are approved or rejected before attempting to send another one."
-msgstr ""
+msgstr "感謝您的投稿。很抱歉，您的投稿數量似乎已達本次活動的上限。請等待其他投稿獲得核准或遭到拒絕後，再嘗試提交新的投稿。"
 
 #. i18n: keyword: E_FANART_EVENT_OPTIONAL_MESSAGE_IS_TOO_LONG
 msgid "Thanks for the submission and the message. Unfortunately, we need to enforce a limit of eighty (80) characters. Please try one more time with a shorter message."
-msgstr ""
+msgstr "感謝您的投稿與留言。很抱歉，留言長度上限為八十（80）個字元。請縮短留言後再試一次。"
 
 #. i18n: keyword: E_FANART_EVENT_USER_BANNED
 msgid "Your previous submission has been banned and you are not allowed to make another submission."
-msgstr ""
+msgstr "您先前的投稿已遭封禁，您無法再次投稿。"
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
-msgstr ""
+msgstr "<li>今年的投稿不會獲頒獎品。</li><li>投稿者<strong>必須年滿 18 歲</strong>，或已取得家長同意。</li><li>圖片<strong>必須是您自己的作品</strong>，並且是為此次投稿而拍攝的。</li><li><strong>照片必須包含一張寫有「Klei {{ .Data.EventTitle }}」的<em>手寫</em>標語牌。</strong></li><li>不給糖就搗蛋也要有誠意！您必須「盡力」讓服裝或圖片有趣或好笑。</li><li>如果您不想分享變裝照片，也沒問題。您可以分享其他與 {{ .Data.EventTitle }} 相關，且<strong>符合其他投稿規則</strong>的內容，例如遊戲內的變裝、同人創作、<a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">南瓜燈</a>或詭異場景。</li><li><strong>所有圖片都必須適合兒童在家長指導下觀看</strong>，任何不當圖片都會被刪除，投稿者也將被禁止參與。</li><li>服裝不一定要與 Klei 或 Klei 遊戲相關，但我們鼓勵您這麼做！</li><li>與所有社群投稿活動一樣，活動規則可能有所變動。</li><li>參與活動的投稿將於隔日在<a href=\"https://trickortreat.klei.com/View\">此處</a>分享。</li>"
 
 #. i18n: keyword: FanartEventConfirmResubmission
 msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
-msgstr ""
+msgstr "您已經提交過一張圖片。確定要覆寫先前的投稿嗎？"
 
 #. i18n: keyword: FanartEventStatusSubmissionID
 msgid "Submission ID:"
-msgstr ""
+msgstr "投稿 ID："
 
 #. i18n: keyword: FanartEventSubmissionSuccess
 msgid "Your picture has been recorded!"
-msgstr ""
+msgstr "您的圖片已收錄！"
 
 #. i18n: keyword: FanartEventStatusSubmissionStatus
 msgid "Submission status:"
-msgstr ""
+msgstr "投稿狀態："
 
 #. i18n: keyword: FanartEventStatusNoSubmission
 msgid "You have not submitted an image yet"
-msgstr ""
+msgstr "您尚未提交圖片"
 
 #. i18n: keyword: FanartEventStatusKleiMessage
 msgid "Message from Klei:"
-msgstr ""
+msgstr "來自 Klei 的訊息："
 
 #. i18n: keyword: FanartEventCheckStatus
 msgid "Already made a submission? Check the status of your submission <a href=\"https://accounts.klei.com/account/fanartevent/status\">here</a>"
-msgstr ""
+msgstr "已經投稿了嗎？請在<a href=\"https://accounts.klei.com/account/fanartevent/status\">此處</a>查看您的投稿狀態"
 
 #. i18n: keyword: FanartEventRulesLabel
 msgid "Event Rules:"
-msgstr ""
+msgstr "活動規則："
 
 #. i18n: keyword: FanartEventAgreeToRules
 msgid "I agree to abide by the event rules."
-msgstr ""
+msgstr "我同意遵守活動規則。"
 
 #. i18n: keyword: FanartEventShareLabel
 msgid "Share Image?"
-msgstr ""
+msgstr "分享圖片？"
 
 #. i18n: keyword: FanartEventShareImage
 msgid "I agree to share my image and message publicly on the event page."
-msgstr ""
+msgstr "我同意在活動頁面上公開分享我的圖片和留言。"
 
 #. i18n: keyword: FanartEventMessageLabel
 msgid "Message"
-msgstr ""
+msgstr "留言"
 
 #. i18n: keyword: FanartEventStatusApproved
 msgid "Approved"
-msgstr ""
+msgstr "已核准"
 
 #. i18n: keyword: FanartEventStatusRejected
 msgid "Rejected"
-msgstr ""
+msgstr "已拒絕"
 
 #. i18n: keyword: FanartEventStatusUnderReview
 msgid "Under review"
-msgstr ""
+msgstr "審核中"
 
 #. i18n: keyword: FanartEventStatusBanned
 msgid "Banned"
-msgstr ""
+msgstr "已封禁"
 
 #. i18n: keyword: ReviewEULATitle
 msgid "Review End-User License Agreement and Terms of Service"
-msgstr ""
+msgstr "檢閱最終用戶許可協議與服務條款"
 
 #. i18n: keyword: ReviewEULADescription
 msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
-msgstr ""
+msgstr "您好，<code>{{.Data.KU}}</code>：<br><br>您的帳號因違反最終用戶許可協議或服務條款而遭到封禁。<br><br>請仔細閱讀，並慎重決定是否要繼續參與我們的社群及遊玩我們的遊戲。"
 
 #. i18n: keyword: ReviewEULAWarning
 msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
-msgstr ""
+msgstr "再次違反服務條款可能導致您的帳號受到額外限制，例如暫時或永久禁止使用線上服務。"
 
 #. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
 msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr ""
+msgstr "您似乎尚未檢閱最終用戶許可協議與服務條款。請點選各個連結並閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
 
 #. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
 msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr ""
+msgstr "您似乎尚未完整檢閱最終用戶許可協議與服務條款。請回到上一頁閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
 
 #. i18n: keyword: E_USER_IS_NOT_BANNED
 msgid "Your account is not banned."
-msgstr ""
+msgstr "您的帳號未遭封禁。"
 
 #. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
 msgid "The ban in your account is not reversible."
-msgstr ""
+msgstr "您帳號的封禁無法解除。"
 
 #. i18n: keyword: E_INVALID_GOTO_URL
 msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
-msgstr ""
+msgstr "糟糕！您似乎點選了失效的連結。您可能需要重新驗證身分。"
 
 #. i18n: keyword: E_CREATOR_ALREADY_REFERRED
 msgid "You have already submitted a recommendation for this creator."
-msgstr ""
+msgstr "您已經推薦過這位創作者。"
 
 #. i18n: keyword: E_CREATOR_REFERRAL_LIMIT_REACHED
 msgid "You have reached your recommendation limit. Please try again later."
-msgstr ""
+msgstr "您的推薦次數已達上限。請稍後再試。"
 
 #. i18n: keyword: RecommendCreatorLimitTitle
 msgid "Creator Recommendation Limit Reached"
-msgstr ""
+msgstr "創作者推薦次數已達上限"
 
 #. i18n: keyword: RecommendCreatorLimitDescription
 msgid "You have reached your recommendation limit. You can submit a new recommendation in <b>{{ .Data.CooldownDays }} day(s)</b>."
-msgstr ""
+msgstr "您的推薦次數已達上限。您可以在 <b>{{ .Data.CooldownDays }} 天</b>後提交新的推薦。"
 
 #. i18n: keyword: BackToCreatorPage
 msgid "Back To Creator Page"
-msgstr ""
+msgstr "返回創作者頁面"
 
 #. i18n: keyword: RecommendCreatorBtn
 msgid "Recommend"
-msgstr ""
+msgstr "推薦"
 
 #. i18n: keyword: RecommendCreatorTitle
 msgid "Recommend A Creator"
-msgstr ""
+msgstr "推薦創作者"
 
 #. i18n: keyword: RecommendCreatorSuccessTitle
 msgid "Creator Recommendation Submitted"
-msgstr ""
+msgstr "創作者推薦已提交"
 
 #. i18n: keyword: RecommendCreatorSuccessDescription
 msgid "You have successfully submitted your recommendation for <b>{{ .Data.ReferredCreator }}</b>!"
-msgstr ""
+msgstr "您已成功提交對 <b>{{ .Data.ReferredCreator }}</b> 的推薦！"
 
 #. i18n: keyword: RecommendCreatorSubmitBtn
 msgid "Submit"
-msgstr ""
+msgstr "提交"
 
 #. i18n: keyword: RecommendCreatorDescription
 msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
-msgstr ""
+msgstr "推薦您認為適合此計畫的創作者。<a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">（點選查看詳情）</a>"
 
 #. i18n: keyword: RecommendCreatorShortDesc
 msgid "Recommend a creator"
-msgstr ""
+msgstr "推薦創作者"
