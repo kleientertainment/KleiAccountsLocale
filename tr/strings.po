@@ -75,31 +75,31 @@ msgstr "Oyunlar"
 
 #. i18n: keyword: About
 msgid "About"
-msgstr ""
+msgstr "Hakkımızda"
 
 #. i18n: keyword: Careers
 msgid "Careers"
-msgstr ""
+msgstr "Kariyer"
 
 #. i18n: keyword: Forums
 msgid "Forums"
-msgstr ""
+msgstr "Forumlar"
 
 #. i18n: keyword: Contact
 msgid "Contact"
-msgstr ""
+msgstr "İletişim"
 
 #. i18n: keyword: Store
 msgid "Store"
-msgstr ""
+msgstr "Mağaza"
 
 #. i18n: keyword: Privacy
 msgid "Privacy"
-msgstr ""
+msgstr "Gizlilik"
 
 #. i18n: keyword: YouTubePolicy
 msgid "YouTube &amp; Mod Policy"
-msgstr ""
+msgstr "YouTube ve Mod Politikası"
 
 #. i18n: keyword: Betas
 msgid "Betas"
@@ -171,7 +171,7 @@ msgstr "Etkinleştir"
 
 #. i18n: keyword: SignupBackButton
 msgid "Back"
-msgstr ""
+msgstr "Geri"
 
 #. i18n: keyword: Activating
 msgid "Activating..."
@@ -179,19 +179,19 @@ msgstr "Etkinleştiriliyor..."
 
 #. i18n: keyword: SignupTitle
 msgid "Klei Account Log In"
-msgstr ""
+msgstr "Klei Hesabına Giriş Yap"
 
 #. i18n: keyword: SignupDescription
 msgid "If you already have an account you'd like to link, log in with it. If not, start your new account with the sign up button."
-msgstr ""
+msgstr "Bağlamak istediğiniz bir hesabınız varsa onunla giriş yapın. Yoksa kayıt ol butonuyla yeni hesabınızı oluşturun."
 
 #. i18n: keyword: SignupLoginButton
 msgid "Link existing account"
-msgstr ""
+msgstr "Mevcut hesabı bağla"
 
 #. i18n: keyword: SignupButton
 msgid "Sign up for new account"
-msgstr ""
+msgstr "Yeni hesap oluştur"
 
 #. i18n: keyword: ActivateAccountTitle
 msgid "Activate Account"
@@ -203,7 +203,7 @@ msgstr "Klei hesabınız başarıyla oluşturuldu! Etkinleştirmek ve ek özelli
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
-msgstr ""
+msgstr "Daha sonra başka bir Klei hesabı bağlamak isterseniz bunu hesap Ayarlarınızdan yapabilirsiniz."
 
 #. i18n: keyword: Birthdate
 msgid "Date of birth"
@@ -295,19 +295,19 @@ msgstr "Tüm Klei oyunlarınızı görmek, arkadaşlarınızla oyun eşyaların�
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
-msgstr ""
+msgstr "Curio'ları iki hesap arasında paylaşmak için mevcut bir Klei Hesabına bağlanın. Bir hata yaparsanız bağlantıyı daha sonra kaldırabilirsiniz.</p><p>Giriş yapmak için bir platform seçin:"
 
 #. i18n: keyword: LoginDSTMobile
 msgid "Don't Starve Together mobile accounts:"
-msgstr ""
+msgstr "Don't Starve Together mobil hesapları:"
 
 #. i18n: keyword: LoginDSTMobileiOS
 msgid "Launch in iOS<br>to open account"
-msgstr ""
+msgstr "Hesabı açmak için<br>iOS'ta başlatın"
 
 #. i18n: keyword: LoginDSTMobileNoniOS
 msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
-msgstr ""
+msgstr "iOS Don't Starve Together hesabınıza giriş yapmak için oyunu açın ve Hesap butonuna dokunun."
 
 #. i18n: keyword: Subscribe
 msgid "Subscribe"
@@ -319,7 +319,7 @@ msgstr "Abone oluyorsunuz..."
 
 #. i18n: keyword: SubscribeContent
 msgid "Get the latest major news and updates for {{.GameName}}. We do not send a lot of email, but when we do we try to make it count! Easily unsubscribe at any time from the bottom of any email we do send. For the latest news you can also follow us on Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> and visit our official <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
-msgstr "{{.GameName}} ile ilgili en son önemli haberleri ve güncellemeleri alın. Çok fazla e-posta göndermiyoruz, ancak yaptığımızda saymaya çalışıyoruz! Gönderdiğimiz herhangi bir e-postanın altından istediğiniz zaman kolayca abonelikten çıkabilirsiniz. En son haberler için bizi Twitter'da da takip edebilirsiniz <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> ve resmi href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
+msgstr "{{.GameName}} ile ilgili en son önemli haberleri ve güncellemeleri alın. Çok sık e-posta göndermiyoruz ama gönderdiğimizde değmesi için uğraşıyoruz! Gönderdiğimiz her e-postanın altından istediğiniz zaman kolayca abonelikten çıkabilirsiniz. En son haberler için bizi Twitter'da <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> hesabından takip edebilir ve resmi <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a> forumunu ziyaret edebilirsiniz!"
 
 #. i18n: keyword: SubscribeComplete
 msgid "Subscription is complete"
@@ -527,7 +527,7 @@ msgstr "Devam et"
 
 #. i18n: keyword: CurrentAccount
 msgid "Current Account"
-msgstr ""
+msgstr "Mevcut Hesap"
 
 #. i18n: keyword: ProviderConnectedTitle
 msgid "Connected"
@@ -559,7 +559,7 @@ msgstr "Platform başına yalnızca tek bir hesabı bağlayabilirsiniz (bir Stea
 
 #. i18n: keyword: LinkAccountCurrencyWarning
 msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
-msgstr ""
+msgstr "Tüm para birimleri (Kumaş Cıvataları, Klei Puanları ve Makaralar) <b>bağlı hesaplarla paylaşılmaz veya bu hesaplara aktarılmaz</b>, kendi orijinal hesaplarında kalır."
 
 #. i18n: keyword: LinkAccountButton
 msgid "Link Account"
@@ -787,7 +787,7 @@ msgstr "Devam ederseniz, {{ .Data.AuthProvidersToUnlink }} hesabını 30 gün bo
 
 #. i18n: keyword: UnlinkAccountsContinue
 msgid "Continue To Unlink"
-msgstr ""
+msgstr "Bağlantıyı Kaldırmaya Devam Et"
 
 #. i18n: keyword: UnlinkAccountSuccessTitle
 msgid "Successful Account Unlink"
@@ -823,7 +823,7 @@ msgstr "Uyarıları Düzelt"
 
 #. i18n: keyword: LinkAccountWarningsList
 msgid "The following error(s) occured while trying to link accounts:"
-msgstr ""
+msgstr "Hesaplar bağlanmaya çalışılırken aşağıdaki hata(lar) oluştu:"
 
 #. i18n: keyword: LinkAccountDate
 msgid "Account creation date"
@@ -983,7 +983,7 @@ msgstr "Bağlantıyı kaldır"
 
 #. i18n: keyword: DisconnectThis
 msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
-msgstr ""
+msgstr "{{ .Data.ConnectedAccount.PlatformName }} Bağlantısını Kes"
 
 #. i18n: keyword: UnlinkThisQuestion
 msgid "Are you sure you want to unlink your"
@@ -991,7 +991,7 @@ msgstr "Bağlantınızı kaldırmak istediğinizden emin misiniz?"
 
 #. i18n: keyword: DisconnectThisQuestion
 msgid "Are you sure you want to disconnect your {{ .Data.ConnectedAccount.PlatformName }}?"
-msgstr ""
+msgstr "{{ .Data.ConnectedAccount.PlatformName }} hesabınızın bağlantısını kesmek istediğinizden emin misiniz?"
 
 #. i18n: keyword: DisconnectAccount
 msgid "Disconnect Account"
@@ -1383,7 +1383,7 @@ msgstr "eşyalar"
 
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
-msgstr "<b>Arama İpuçları:</b> Oyun envanterinizdeki bir eşyayı aramak için bir veya daha fazla kelime yazın. <b>Wilson Kırmızı Şapka</b> Adlı bir eşyayı bulmak istiyorsanız <b>Wilson</b> veya <b>Şapka</b> ve hatta <b>Wilson Şapka</b>'da yazabilirsiniz."
+msgstr "<b>Arama İpuçları:</b> Oyun envanterinizdeki bir eşyayı aramak için bir veya daha fazla kelime yazın. <b>Wilson Kırmızı Şapka</b> adlı bir eşyayı bulmak istiyorsanız <b>Wilson</b>, <b>Şapka</b> ya da <b>Wilson Şapka</b> yazabilirsiniz. Arama terimlerinin sırası önemlidir; yani \"Şapka Wilson\" aramasında kelimeler farklı sırada olduğu için sonuç bulamazsınız. Aramayı göndermek için <b>Enter'a basın</b>. Filtreleri sıfırlamak için arama terimlerini silip tekrar Enter'a basın."
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
@@ -1851,11 +1851,11 @@ msgstr "<p>Tebrikler!</p><p><b>{{.Data.RewardLink.AmbassadorName}}</b> tarafınd
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
 msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
-msgstr ""
+msgstr "Bu bağlantının süresi <b>${expiryDays} gün</b> içinde dolacak (${expiryDate})."
 
 #. i18n: keyword: CreatorRewardLinkExpiryHours
 msgid "This link will expire in <b>${expiryHours} hours</b>."
-msgstr ""
+msgstr "Bu bağlantının süresi <b>${expiryHours} saat</b> içinde dolacak."
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
 msgid "You are currently logged in as <b>${profile.name}</b>"
@@ -2175,15 +2175,15 @@ msgstr "Doğum tarihi (yaşınızı doğrulamak için)"
 
 #. i18n: keyword: EULAAgreement
 msgid "I agree to the <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
-msgstr "<a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">Son Kullanıcı Lisans Anlaşmasını (EULA)</a> 'nı Kabul ediyorum"
+msgstr "<a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>Son Kullanıcı Lisans Sözleşmesi'ni (EULA)</a> kabul ediyorum"
 
 #. i18n: keyword: PrivatePolicyAgreement
 msgid "By signing up, you are agreeing to our <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Privacy Policy</a>"
-msgstr "Kayıt olarak <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Gizlilik Politikası</a> kabul etmiş oluyorsunuz"
+msgstr "Kaydolarak <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Gizlilik Politikamızı</a> kabul etmiş olursunuz"
 
 #. i18n: keyword: SignUpFollow
 msgid "Thanks for signing up! Feel free to follow us on <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> and <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>."
-msgstr ""
+msgstr "Kaydolduğunuz için teşekkürler! Bizi <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> ve <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>'da takip etmeyi unutmayın."
 
 #. i18n: keyword: KleiEntertainment
 msgid "Klei Entertainment"
@@ -2471,11 +2471,11 @@ msgstr "Bir Twitch hesabını Klei hesabınızla bağlama seçeneği kaldırıld
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "Klei hesabınız zaten bir Twitch hesabına bağlı."
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr "Klei hesabınızın Twitch ile bağlantısı zaten kesilmiş. Bağlantının hala var olduğunu düşünüyorsanız, lütfen <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>Twitch profilinizi ziyaret edin</a> \"Klei Entertainment\" uygulamasını manuel olarak ayırın."
+msgstr "Klei hesabınızın Twitch ile bağlantısı zaten kesilmiş. Bağlantının hâlâ var olduğunu düşünüyorsanız lütfen <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>Twitch profilinizi ziyaret edin</a> ve “Klei Entertainment” uygulamasının bağlantısını manuel olarak kesin."
 
 #. i18n: keyword: E_TWITCH_INTERNAL_SERVER_ERROR
 msgid "Twitch servers are having problems processing this operation. Please wait a few minutes and try again."
@@ -2483,7 +2483,7 @@ msgstr "Twitch sunucuları bu işlemi yaparken sorun yaşıyor. Lütfen birkaç 
 
 #. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
 msgid "Your Twitch account is already linked with a Klei User ID."
-msgstr ""
+msgstr "Twitch hesabınız zaten bir Klei Kullanıcı Kimliği ile bağlantılı."
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
@@ -2591,11 +2591,11 @@ msgstr "Douyu hesabınız zaten bir Klei Kullanıcı Kimliği ile bağlantılı.
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "Klei hesabınız zaten bir Douyu hesabına bağlı."
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr "Klei hesabınızın Douyu ile bağlantısı zaten kesilmiş. Bağlantının hala var olduğunu düşünüyorsanız, lütfen<a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>Douyu profilinizi ziyaret edin</a> \"Klei Entertainment\" uygulamasının bağlantısını manuel olarak kaldırın."
+msgstr "Klei hesabınızın Douyu ile bağlantısı zaten kesilmiş. Bağlantının hâlâ var olduğunu düşünüyorsanız lütfen <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>Douyu profilinizi ziyaret edin</a> ve “Klei Entertainment” uygulamasının bağlantısını manuel olarak kesin."
 
 #. i18n: keyword: E_DOUYU_GATEWAY_TIMEOUT
 msgid "Douyu servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
@@ -2603,7 +2603,7 @@ msgstr "Douyu sunucuları (Tengine tarafından desteklenmektedir) şu anda kulla
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "Klei hesabınız zaten bir Discord hesabına bağlı."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
@@ -2611,11 +2611,11 @@ msgstr "Bilibili hesabınız zaten bir Klei Kullanıcı Kimliği ile bağlantıl
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "Klei hesabınız zaten bir Bilibili hesabına bağlı."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr "Klei hesabınızın Bilibili ile bağlantısı zaten kesilmiş. Bağlantının hala devam ettiğini düşünüyorsanız, lütfen <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'> Bilibili profilinizi ziyaret edin </a> ve “Klei Eğlence ”uygulamasını elle seçin."
+msgstr "Klei hesabınızın Bilibili ile bağlantısı zaten kesilmiş. Bağlantının hâlâ var olduğunu düşünüyorsanız lütfen <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>Bilibili profilinizi ziyaret edin</a> ve “Klei Entertainment” uygulamasının bağlantısını manuel olarak kesin."
 
 #. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
 msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
@@ -2651,7 +2651,7 @@ msgstr "Web sayfası yalnızca istemci oturum açma jetonlarını destekler. Sa�
 
 #. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
-msgstr ""
+msgstr "Web sayfası yalnızca web giriş jetonlarını destekler. Girdiğiniz jeton geçerli görünüyor ancak tamamen farklı bir amaç için oluşturulmuş."
 
 #. i18n: keyword: E_OAUTH_ACCESS_DENIED
 msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
@@ -2671,7 +2671,7 @@ msgstr "Bu Google hesabıyla ilişkilendirilmiş bir YouTube kanalı yok."
 
 #. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
 msgid "This Google account does not have a Play Games profile associated with it."
-msgstr ""
+msgstr "Bu Google hesabıyla ilişkili bir Play Games profili yok."
 
 #. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
@@ -2743,7 +2743,7 @@ msgstr "Geçersiz parametre"
 
 #. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
-msgstr ""
+msgstr "İzin verilen en fazla sunucu jetonu sayısına ulaştınız. Yenilerini eklemek istiyorsanız lütfen bazılarını silin."
 
 #. i18n: keyword: GameDropsEarned
 msgid "${dropInfo.GameName} drops earned"
@@ -3047,7 +3047,7 @@ msgstr "Önceki gönderiminiz yasaklandı ve başka bir gönderim yapmanıza izi
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
-msgstr "Bu yıl yapılan başvurular için ödül verilmiyor.</li><li><strong>Göndermek için en az 18 yaşında olmalısınız</strong> veya ebeveyn izninizin olması gerekir.</li><li>Resim <strong> size ait</strong> olmalı ve bu gönderimin amacı doğrultusunda çekilmiş olmalıdır.</li><li><strong>Fotoğraflar \"Klei {{ .Data.EventTitle ile <em>el yazısı</em> işareti İÇERMEK ZORUNDADIR İçinde }}\" var.</strong></li><li>İkram için numara yok! İlginç veya komik bir kostüm veya görsele sahip olmak için \"denemelisiniz\".</li><li>Bir kostüm yayınlamak istemiyorsanız, harika. {{ .Data.EventTitle }} ile ilgili <strong>diğer giriş kurallarına uyan</strong> başka bir şey yayınlayın. Oyun İçi Kostüm, Hayran Sanatı, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank \">Jack o' Lantern</a> veya ürkütücü sahne.</li><li><strong>Tüm resimler PG olmalıdır</strong> - uygunsuz resimler silinecek ve katılımları engellenecektir.</li> <li>Kostümlerin Klei veya Klei oyunlarıyla ilgili olması zorunlu değildir, ancak teşvik edilirler!</li><li>Herhangi bir topluluk gönderiminde olduğu gibi, etkinlik kuralları değişebilir.</li><li>Katılıyorum gönderiler ertesi gün <a href=\"https://trickortreat.klei.com/View\">burada</a> paylaşılacaktır.</li>"
+msgstr "<li>Bu yıl gönderimler için ödül verilmiyor.</li><li><strong>Gönderim yapmak için en az 18 yaşında olmalı</strong> ya da ebeveyn izniniz olmalıdır.</li><li>Görsel <strong>size ait olmalı</strong> ve bu gönderim için çekilmiş olmalıdır.</li><li><strong>Fotoğraflarda üzerinde \"Klei {{ .Data.EventTitle }}\" yazan <em>el yazısıyla</em> hazırlanmış bir tabela BULUNMAK ZORUNDADIR.</strong></li><li>Şeker için hile yok! İlginç ya da komik bir kostüm veya görsel için \"çaba göstermelisiniz\".</li><li>Kostüm paylaşmak istemiyorsanız sorun değil. {{ .Data.EventTitle }} ile ilgili, <strong>diğer katılım kurallarına uyan</strong> başka bir şey paylaşın: oyun içi kostüm, hayran çizimi, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> veya ürkütücü bir sahne.</li><li><strong>Tüm görseller genel izleyiciye uygun (PG) olmalıdır</strong> - uygunsuz görseller silinecek ve sahipleri katılımdan engellenecektir.</li><li>Kostümlerin Klei veya Klei oyunlarıyla ilgili olması zorunlu değildir, ama teşvik edilir!</li><li>Tüm topluluk gönderimlerinde olduğu gibi etkinlik kuralları değişebilir.</li><li>Katılan gönderiler ertesi gün <a href=\"https://trickortreat.klei.com/View\">burada</a> paylaşılacaktır.</li>"
 
 #. i18n: keyword: FanartEventConfirmResubmission
 msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
