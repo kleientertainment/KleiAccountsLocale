@@ -851,7 +851,7 @@ msgstr "由于账户关联或解除关联过程中发生中断，你已被退出
 
 #. i18n: keyword: LinkAccountCooldownDesc
 msgid "You have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
-msgstr "你最近解除关联了一个 {{ .Data.PlatformName }} 账户的关联。你可以在 <b>{{ .Data.CooldownDays }} 天</b>后再次尝试关联。"
+msgstr "你最近解除了与 {{ .Data.PlatformName }} 账户的关联。你可以在 <b>{{ .Data.CooldownDays }} 天</b>后再次尝试关联。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
 msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
