@@ -103,7 +103,7 @@ msgstr "YouTube 和模組政策"
 
 #. i18n: keyword: Betas
 msgid "Betas"
-msgstr "Betas 測試"
+msgstr "Beta 測試"
 
 #. i18n: keyword: Language
 msgid "Language"
@@ -199,7 +199,7 @@ msgstr "啟用帳號"
 
 #. i18n: keyword: ActivateAccountDescription
 msgid "Your Klei account was successfully created! Please complete the form to activate it and have access to additional features. You can also subscribe to our newsletter to receive information about your favorite game."
-msgstr "您的 Klei 帳號已經成功建立！請完成以下表單來啟用它來存取其他功能，您也可以訂閱我們的郵件推送，來獲取您最喜歡的遊戲的資訊。"
+msgstr "您的 Klei 帳號已經成功建立！請完成以下表單以啟用帳號並使用更多功能。您也可以訂閱我們的電子報，以取得您最喜愛遊戲的資訊。"
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
@@ -215,15 +215,15 @@ msgstr "我想要收到電子報"
 
 #. i18n: keyword: EULA
 msgid "I agree to the <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">EULA</a>"
-msgstr "我同意 <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">最終用戶許可協議</a>"
+msgstr "我同意 <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">終端使用者授權合約</a>"
 
 #. i18n: keyword: MustAcceptEULA
 msgid "EULA Must Be Accepted to Register. Please read our EULA and check the confirmation box to proceed."
-msgstr "必須接受最終用戶許可協議才能通過註冊，請閱讀我們的最終用戶許可協議並勾選確認框以繼續進行。"
+msgstr "必須接受終端使用者授權合約才能完成註冊，請閱讀我們的終端使用者授權合約並勾選確認框以繼續。"
 
 #. i18n: keyword: PrivacyPolicy
 msgid "By submitting this form, you are agreeing to our <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>."
-msgstr "通過註冊，您將同意我們的 <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a>"
+msgstr "提交此表單即表示您同意我們的 <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">隱私政策</a>。"
 
 #. i18n: keyword: SteamAccount
 msgid "Steam Account"
@@ -231,15 +231,15 @@ msgstr "Steam 帳號"
 
 #. i18n: keyword: VerifyEmail
 msgid "Verify email"
-msgstr "驗證"
+msgstr "驗證電子郵件"
 
 #. i18n: keyword: VerificationEmailSuccessTitle
 msgid "Verification Email Sent"
-msgstr "已發送驗證郵件"
+msgstr "已寄送驗證郵件"
 
 #. i18n: keyword: VerificationEmailSuccessDescription
 msgid "We’ve sent a verification email to your email address. To complete your registration, please click the link contained in the email. Emails are usually sent instantly. If you have not received the email after an hour, first check your spam folder."
-msgstr "我們已經向您的電子郵件發送了一封驗證郵件，請點擊郵件中的超連結以完成註冊，郵件通常是立即發送的，如果在一個小時後仍未收到郵件，請檢查郵件是否在垃圾桶裡。"
+msgstr "我們已經向您的電子郵件寄送了一封驗證郵件，請點擊郵件中的連結以完成註冊。郵件通常會立即寄出，如果一個小時後仍未收到，請先檢查垃圾郵件匣。"
 
 #. i18n: keyword: VerificationEmailFailureTitle
 msgid "Invalid Verification"
@@ -247,7 +247,7 @@ msgstr "無效驗證"
 
 #. i18n: keyword: VerificationEmailFailureDescription
 msgid "Oops, it looks like the link you used to get here was invalid."
-msgstr "哎呀，您的超連結好像是無效的。"
+msgstr "哎呀，您的連結好像是無效的。"
 
 #. i18n: keyword: E_EMAIL_IS_NOT_VERIFIED
 msgid "Please verify your email address to continue."
@@ -255,7 +255,7 @@ msgstr "請先驗證您的電子郵件。"
 
 #. i18n: keyword: E_EMAIL_VERIFIED
 msgid "Your email has already been verified."
-msgstr "你的電子郵件已被驗證。"
+msgstr "您的電子郵件已驗證。"
 
 #. i18n: keyword: EmailStatusNotVerified
 msgid "Not Verified"
@@ -271,7 +271,7 @@ msgstr "驗證成功"
 
 #. i18n: keyword: RegistrationCompleteDescription
 msgid "Thanks for verifying your email.</p><p>You’re good to go! You can now return to your game and play online. If you have suggestions, feedback or need support during the beta, head over to the Klei community forum."
-msgstr "感謝驗證您的郵箱。</p><p>一切準備就緒！現在您可以回到遊戲遊玩了，如果您有任何建議、反饋或者在 beta 測試期間需要幫助，請前往 Klei 社群論壇。"
+msgstr "感謝您驗證電子郵件。</p><p>一切準備就緒！現在您可以回到遊戲並進行線上遊玩。如果您有任何建議、意見回饋，或在 Beta 測試期間需要協助，請前往 Klei 社群論壇。"
 
 #. i18n: keyword: VisitCommunityForum
 msgid "Visit Klei Community Forum"
@@ -291,7 +291,7 @@ msgstr "Klei 帳號登入"
 
 #. i18n: keyword: LoginDescription
 msgid "Log into your Klei account to see all your Klei games, trade game items with friends, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
-msgstr "登入您的 Klei 帳號以查看您擁有的 Klei 遊戲、與好友交換物品、註冊參與 beta 測試以及取得獨家內容。</p><p>請選擇一個平台登入："
+msgstr "登入您的 Klei 帳號以查看您擁有的 Klei 遊戲、與好友交換物品、註冊參與 Beta 測試以及取得獨家內容。</p><p>請選擇一個平台登入："
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
@@ -299,7 +299,7 @@ msgstr "綁定至現有的 Klei 帳號，即可在兩個帳號之間共用物品
 
 #. i18n: keyword: LoginDSTMobile
 msgid "Don't Starve Together mobile accounts:"
-msgstr "Don't Starve Together 行動版帳號："
+msgstr "饑荒聯機版（行動版）帳號："
 
 #. i18n: keyword: LoginDSTMobileiOS
 msgid "Launch in iOS<br>to open account"
@@ -307,7 +307,7 @@ msgstr "在 iOS 上啟動遊戲<br>以開啟帳號頁面"
 
 #. i18n: keyword: LoginDSTMobileNoniOS
 msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
-msgstr "若要登入您的 iOS Don't Starve Together 帳號，請開啟遊戲並點選「帳號」按鈕。"
+msgstr "若要登入您 iOS 版饑荒聯機版的帳號，請開啟遊戲並點選「帳號」按鈕。"
 
 #. i18n: keyword: Subscribe
 msgid "Subscribe"
@@ -319,7 +319,7 @@ msgstr "訂閱中…"
 
 #. i18n: keyword: SubscribeContent
 msgid "Get the latest major news and updates for {{.GameName}}. We do not send a lot of email, but when we do we try to make it count! Easily unsubscribe at any time from the bottom of any email we do send. For the latest news you can also follow us on Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> and visit our official <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
-msgstr "取得最新的 {{.GameName}} 主要新聞與更新，我們不會送很多電子郵件，但我們會盡力去做！簡單地在任何時候按下電子郵件底部的取消訂閱。您也可以追蹤我們的 Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> 來收到第一手新聞，或造訪我們的 <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a> 官方網站。"
+msgstr "取得 {{.GameName}} 最新的重大新聞與更新。我們不會經常寄送電子郵件，但每一封都會盡量讓它值得一讀！您隨時可以透過任何一封郵件底部的連結輕鬆取消訂閱。您也可以追蹤我們的 Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> 來取得最新消息，或造訪我們的 <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a> 官方論壇！"
 
 #. i18n: keyword: SubscribeComplete
 msgid "Subscription is complete"
@@ -371,7 +371,7 @@ msgstr "了解更多"
 
 #. i18n: keyword: UnsubscribeFromEmails
 msgid "Unsubscribe from emails"
-msgstr "取消訂閱郵件訊息推送"
+msgstr "取消訂閱電子郵件"
 
 #. i18n: keyword: SignupForABeta
 msgid "Sign up for a Beta"
@@ -379,7 +379,7 @@ msgstr "註冊參與 Beta 測試"
 
 #. i18n: keyword: DownloadPersonalData
 msgid "Download Personal Data"
-msgstr "下載個人數據"
+msgstr "下載個人資料"
 
 #. i18n: keyword: GamePlayerID
 msgid "Player ID"
@@ -399,7 +399,7 @@ msgstr "綁定帳號"
 
 #. i18n: keyword: AddedOn
 msgid "Added On"
-msgstr "添加於"
+msgstr "新增於"
 
 #. i18n: keyword: ChangeEmail
 msgid "Change Email"
@@ -407,11 +407,11 @@ msgstr "修改電子郵件地址"
 
 #. i18n: keyword: ChangeEmailDescription
 msgid "This is the email associated with this account. It is what we use for important system alerts and account support."
-msgstr "我們會把關於您的帳號或遊戲的新消息和更新發送到該電子郵件。"
+msgstr "這是與此帳號關聯的電子郵件地址，我們會用它來寄送重要的系統通知並提供帳號支援。"
 
 #. i18n: keyword: ChangeEmailInProgress
 msgid "We have sent a verification code to your new email address to authorize the change."
-msgstr "我們已向您的新電子郵件發送驗證碼以授權變更。"
+msgstr "我們已向您的新電子郵件寄送驗證碼以授權變更。"
 
 #. i18n: keyword: Profile
 msgid "Profile"
@@ -483,11 +483,11 @@ msgstr "關於每個遊戲的更多詳細資料，請勾選以下選項框："
 
 #. i18n: keyword: MarketingOptionsPending
 msgid "We have sent you an email to confirm your subscription to our mailing list."
-msgstr "我們已向您發送電子郵件以確認您訂閱我們的郵件清單。"
+msgstr "我們已寄送電子郵件給您以確認您訂閱我們的郵件清單。"
 
 #. i18n: keyword: MarketingOptionsArchived
 msgid "Your newsletter subscription has been archived due to recent changes in your account. We archive newsletter subscriptions when you request deletion of your Klei account or when you make repetitive changes in your marketing options. You can try to subscribe one more time. If this does not work, please contact support."
-msgstr "由於您帳戶近期的變更，您的電子報訂閱已被封存。當您要求刪除 Klei 帳戶或多次變更行銷選項時，我們會將您的電子報訂閱封存。您可以再一次嘗試訂閱。如果此方法無法解決您的問題，請聯絡客服。"
+msgstr "由於您帳號近期的變更，您的電子報訂閱已被封存。當您要求刪除 Klei 帳號或多次變更行銷選項時，我們會將您的電子報訂閱封存。您可以再一次嘗試訂閱。如果此方法無法解決您的問題，請聯絡客服。"
 
 #. i18n: keyword: E_MARKETING_API_SERVICE_IS_OFFLINE
 msgid "The third-party service we use to manage your newsletter subscription is having problems processing our requests. Please try again later."
@@ -499,7 +499,7 @@ msgstr "綁定 Discord 帳號"
 
 #. i18n: keyword: LinkDiscordDescription
 msgid "This will link your Discord Account to your Klei Account."
-msgstr "這會將您的 Discord 帳號綁定到您的 Klei 帳號"
+msgstr "這會將您的 Discord 帳號綁定到您的 Klei 帳號。"
 
 #. i18n: keyword: UnlinkDiscordTitle
 msgid "Unlink Discord Account"
@@ -511,7 +511,7 @@ msgstr "綁定帳號"
 
 #. i18n: keyword: ConnectAccountsDescription
 msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
-msgstr "將你的 Klei 帳號綁定至其他服務，例如 Twitch、Bilibili、鬥魚和 Discord。"
+msgstr "將您的 Klei 帳號綁定至其他服務，例如 Twitch、Bilibili、鬥魚和 Discord。"
 
 #. i18n: keyword: MergeAccountTitle
 msgid "Merge An Account"
@@ -547,7 +547,7 @@ msgstr "未綁定"
 
 #. i18n: keyword: LinkUnlinkAccountDescription
 msgid "Link your Klei Accounts from different platforms together or unlink an account."
-msgstr "綁定不同平台上的 Klei 帳號或是解除帳號綁定"
+msgstr "綁定不同平台上的 Klei 帳號或是解除帳號綁定。"
 
 #. i18n: keyword: LinkAccountDescription
 msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
@@ -659,7 +659,7 @@ msgstr "這個流程將是永久性的，且無法被復原或更改。"
 
 #. i18n: keyword: MergeAccountConsentQuestion3
 msgid "Once a platform is linked to a Klei Account it cannot be unlinked."
-msgstr "一但有平台被連接到一個 Klei 帳號，它將無法被解除連接。"
+msgstr "一旦平台綁定至 Klei 帳號，就無法解除綁定。"
 
 #. i18n: keyword: MergeInProgressTitle
 msgid "Merge In Progress"
@@ -687,7 +687,7 @@ msgstr "繼續合併"
 
 #. i18n: keyword: E_ACCOUNT_MERGE_NOT_SUPPORTED
 msgid "Unfortunately, the gaming platform you are trying to merge does not have the capabilities to execute this operation yet."
-msgstr "不幸的是，您嘗試合併的遊戲平台尚不具備執行此操作的功能。"
+msgstr "很抱歉，您嘗試合併的遊戲平台尚不具備執行此操作的功能。"
 
 #. i18n: keyword: E_ACCOUNT_MERGE_INVALID_CONSENT
 msgid "Invalid user consent, you need to read the account merge instructions very carefully."
@@ -695,11 +695,11 @@ msgstr "無效的使用者同意，您需要非常仔細地閱讀帳號合併說
 
 #. i18n: keyword: E_ACCOUNT_MERGE_MISSING_DATA
 msgid "It is impossible to merge your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the two accounts you are going to merge are correct."
-msgstr "由於某些資料丟失，現在無法合併您的帳號。請取消並重新開始該流程，確保您的網頁瀏覽器接受 cookie，並且您要合併的兩個帳號是正確的。"
+msgstr "由於某些資料遺失，目前無法合併您的帳號。請登出並重新開始此流程，確認您的網頁瀏覽器允許使用 Cookie，且您要合併的兩個帳號正確無誤。"
 
 #. i18n: keyword: E_ACCOUNT_MERGE_WARNING_BANNED
 msgid "We cannot merge your accounts because one of them is banned."
-msgstr "我們無法合併您的帳號，因為其中一個帳號已被 ban。"
+msgstr "我們無法合併您的帳號，因為其中一個帳號已遭停權。"
 
 #. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PASSWORD_RESET
 msgid "It appears your password was reset some time ago but you never finished the verification process."
@@ -743,7 +743,7 @@ msgstr "綁定帳號"
 
 #. i18n: keyword: LinkAccountInstructionsDescription
 msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are linking your own accounts and not someone else's."
-msgstr "如果您正在使用公用電腦或與他人共用的電腦，建議您使用瀏覽器的「無痕視窗」功能（或同類功能），以確保您正在綁定的是自己的帳號。"
+msgstr "如果您正在使用公用電腦或與他人共用的電腦，建議您使用瀏覽器的「無痕模式」功能（或同類功能），以確保您正在綁定的是自己的帳號。"
 
 #. i18n: keyword: LinkAccountInstructionsContinue
 msgid "Continue"
@@ -927,7 +927,7 @@ msgstr "您嘗試解除綁定的帳號目前正在進行綁定作業。請登入
 
 #. i18n: keyword: OwnershipDescription
 msgid "Use this page to get access to the games you already own in a different gaming platform."
-msgstr "使用此頁面可以造訪您在其他遊戲平台上已經擁有的遊戲。"
+msgstr "使用此頁面取得您在其他遊戲平台上已擁有的遊戲。"
 
 #. i18n: keyword: OwnershipTableDescription
 msgid "The table below shows you the ownership status of your games in different gaming platforms."
@@ -935,7 +935,7 @@ msgstr "下表顯示了您在不同遊戲平台上的遊戲的擁有狀態。"
 
 #. i18n: keyword: OwnershipGrantingText
 msgid "Game granting is in progress. This operation may take several minutes, in the meantime you can visit the game ownership page for updates. We appreciate your patience and hope you enjoy playing the game with your friends."
-msgstr "正在進行遊戲授權中，此操作可能需要幾分鐘，與此同時，您可以造訪我的遊戲頁面以進行更新。感謝您的耐心配合，並由衷希望您與朋友能快樂地遊玩。"
+msgstr "正在進行遊戲授權，此操作可能需要幾分鐘。在此期間，您可以造訪我的遊戲頁面查看最新進度。感謝您的耐心配合，並由衷希望您與朋友能快樂地遊玩。"
 
 #. i18n: keyword: OwnershipPageButton
 msgid "Visit Game Ownership Page"
@@ -943,7 +943,7 @@ msgstr "造訪我的遊戲頁面"
 
 #. i18n: keyword: OWNERSHIP_STATUS_OWNED_BOUGHT
 msgid "Purchased"
-msgstr "購買"
+msgstr "已購買"
 
 #. i18n: keyword: OWNERSHIP_STATUS_OWNED_GRANTED
 msgid "Granted by Klei"
@@ -1003,19 +1003,19 @@ msgstr "刪除帳號後，無法還原此操作，請確認您了解後果。"
 
 #. i18n: keyword: DeleteAccountAreYouSure
 msgid "Are you absolutely sure?"
-msgstr "你真的確定嗎？"
+msgstr "您真的確定嗎？"
 
 #. i18n: keyword: MustReadAllWarnings
 msgid "Unexpected bad things will happen if you don’t read this!"
-msgstr "如果你不讀這個就會發生意想不到的壞事！"
+msgstr "如果您不閱讀這段內容，就會發生意想不到的壞事！"
 
 #. i18n: keyword: DeleteAccountExplanation
 msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account will be banned permanently, and all records will be destroyed forever including progress, items and entitlements.</strong>"
-msgstr "根據您的請求，您的 Klei 帳號和所有與您的帳號相關的個人身份資料（不包括交易以及與您負面行為有關的資料），將被從我們的系統中永久刪除。</p><p><b>請注意：您將無法回復此操作，所有的資料將被徹底和不可逆轉地刪除。</b></p><p><strong>這意味著您將無法繼續遊玩任何需要使用 Klei 帳號的遊戲（饑荒 和 Hot Lava），您的{{.PlatformName}}帳號將被永久禁止使用，包括進度、物品和權限在內的所有記錄資料都會被徹底永久地刪除。</strong>"
+msgstr "根據您的請求，您的 <b>Klei 帳號</b>和所有與您的帳號相關的個人身分資料（不包括交易以及與您負面行為有關的資料），將被從我們的系統中永久刪除。</p><p><b>請注意：您將無法回復此操作，所有的資料將被徹底和不可逆轉地刪除。</b></p><p><strong>這意味著您將無法繼續遊玩任何需要使用 Klei 帳號的遊戲（饑荒聯機版和 Hot Lava），您的 {{.PlatformName}} 帳號將被永久停權，包括進度、物品和使用權在內的所有記錄資料都會被徹底永久地刪除。</strong>"
 
 #. i18n: keyword: DeleteAccountOptions
 msgid "Check the boxes to confirm you understand what is going to happen:"
-msgstr "刪除帳號後將導致下列後果，如執意刪除請勾選各項後果："
+msgstr "請勾選下列各項，以確認您了解將會發生的後果："
 
 #. i18n: keyword: DeleteAccountOptionsProgress
 msgid "Delete my progress in Klei games"
@@ -1023,7 +1023,7 @@ msgstr "刪除我在 Klei 遊戲中的進度"
 
 #. i18n: keyword: DeleteAccountOptionsInventory
 msgid "Delete all the items in my game inventory"
-msgstr "刪除我的遊戲廣告資源中的所有項目"
+msgstr "刪除我遊戲物品庫中的所有物品"
 
 #. i18n: keyword: DeleteAccountOptionsPurchases
 msgid "Delete items from my Steam inventory, including purchased items"
@@ -1039,7 +1039,7 @@ msgstr "我不想再玩 Hot Lava 了"
 
 #. i18n: keyword: DeleteAccountOptionsBanAccount
 msgid "Ban my {{.PlatformName}} account from playing Klei games for a MINIMUM of 30 days"
-msgstr "Ban 掉我的{{.PlatformName}}帳號玩 Klei 遊戲，最少30天"
+msgstr "停權我的 {{.PlatformName}} 帳號，禁止遊玩 Klei 遊戲至少 30 天"
 
 #. i18n: keyword: DeleteAccountOptionsUnlink
 msgid "Unlink this account from my {{.LinkedAccounts}} account(s)."
@@ -1047,7 +1047,7 @@ msgstr "解除此帳號與我的 {{.LinkedAccounts}} 帳號之間的綁定。"
 
 #. i18n: keyword: DeleteAccountConfirm
 msgid "Confirm Deletion"
-msgstr "確認"
+msgstr "確認刪除"
 
 #. i18n: keyword: DeleteAccountConfirmation
 msgid "Please type in “delete my account” but in UPPERCASE letters, to confirm:"
@@ -1067,7 +1067,7 @@ msgstr "刪除帳號驗證"
 
 #. i18n: keyword: VerifyAccountDeletionDescription
 msgid "We emailed you a verification code to confirm the deletion of your account, please copy the code, and paste it into the form below.</p><p>If you didn’t receive the verification code, click “Cancel”, make sure your email is correct, and start the process again.</p><p>If you didn’t request the deletion of your account, then someone else with access to your {{.PlatformName}} account did it on your behalf. Click “Cancel” to stop the process entirely, and then change the password of your {{.PlatformName}} account to prevent this from happening again."
-msgstr "我們通過電子郵件向您發送了驗證碼以確認您的帳號會被刪除，請複製驗證碼並將其貼上至以下文字輸入框。</p><p>如果您沒有收到驗證碼，請點擊「取消」，並確認您的電子郵件填寫正確無誤，然後重新操作。</p><p>如果您並未請求刪除您的帳號，則有可能是其他擁有您{{.PlatformName}}帳號登入權限的人在進行操作。單擊「取消」完全停止刪除帳號流程，並請更改您的{{.PlatformName}}帳號密碼以防止這種情況再次發生。"
+msgstr "我們透過電子郵件向您寄送了驗證碼以確認您的帳號會被刪除，請複製驗證碼並將其貼上至以下文字輸入框。</p><p>如果您沒有收到驗證碼，請點擊「取消」，並確認您的電子郵件填寫正確無誤，然後重新操作。</p><p>如果您並未請求刪除您的帳號，則有可能是其他擁有您{{.PlatformName}}帳號登入權限的人在進行操作。點擊「取消」完全停止刪除帳號流程，並請更改您的{{.PlatformName}}帳號密碼以防止這種情況再次發生。"
 
 #. i18n: keyword: VerifyAccountDeletionCode
 msgid "Verification Code"
@@ -1099,7 +1099,7 @@ msgstr "創作者計畫內容及需知"
 
 #. i18n: keyword: CreatorProgramInfoDescription
 msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
-msgstr "感謝您對 Klei 創作者計畫的關注。<p>Klei 創作者計畫的設立，是為了感謝內容創作者對我們的支持，並協助他們在製作以我們遊戲為主題的內容時，能更順利與粉絲互動。</p><p>此計劃面向各種規模的創作者；然而，為了維護該計劃的初衷，我們要求創作者在參與之前在社區中擁有一定的知名度。</p><p>如需了解有關創作者計劃及其內容的更多資訊，請查看<a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>此處的文章</a>。</p>"
+msgstr "感謝您對 Klei 創作者計畫的關注。<p>Klei 創作者計畫的設立，是為了感謝內容創作者對我們的支持，並協助他們在製作以我們遊戲為主題的內容時，能更順利與粉絲互動。</p><p>此計畫面向各種規模的創作者；然而，為了維護該計畫的初衷，我們要求創作者在參與之前在社群中擁有一定的知名度。</p><p>如需了解有關創作者計畫及其內容的更多資訊，請查看<a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>此處的文章</a>。</p>"
 
 #. i18n: keyword: CreatorProgramInfoConsent
 msgid "If you would like to apply, please confirm the following."
@@ -1115,15 +1115,15 @@ msgstr "您了解參與創作者計畫並不代表認可，也不構成與 Klei 
 
 #. i18n: keyword: CreatorProgramInfoConsentItem3
 msgid "You understand that you are to remain a community member in good standing and while not bound by Klei’s Community Guidelines, you will act in good faith with other community members and Creators."
-msgstr "您了解參加本創作者計畫並不等同於 Klei Entertainment 的推薦，亦不視為雙方之間建立任何商業關係。"
+msgstr "您了解您必須維持良好的社群成員身分；雖然不受 Klei 社群守則約束，但您仍會友善對待其他社群成員與創作者。"
 
 #. i18n: keyword: CreatorProgramInfoConsentItem4
 msgid "Klei expects nothing in return as a member of the program. However, we do expect members to act in good faith and may remove benefits from the program if we believe the program is being misused or your behavior is harmful to the community."
-msgstr "作為該計劃的參與方，Klei 不期望任何回報。但是，我們期望成員秉持誠信原則，如果我們認為該計劃被濫用或您的行為對社區造成危害，我們可能會取消您的計劃權益。"
+msgstr "Klei 不要求計畫成員提供任何回報。但是，我們期望成員秉持誠信原則；如果我們認為計畫遭到濫用，或您的行為對社群造成危害，我們可能會取消您的計畫權益。"
 
 #. i18n: keyword: CreatorProgramSignupInfo
 msgid "When you sign up, we will review your application. If approved, you will be added to our program and provided a link to the Creator Discord server where you can find additional information about the program."
-msgstr "當您申請加入後，我們會審核您的申請。如果獲得批准，您將被添加到我們的計劃中，並獲得一個 Creator Discord 伺服器鏈接，您可以在 Creator Discord 伺服器中找到有關該計劃的更多資訊。"
+msgstr "當您申請加入後，我們會審核您的申請。如果獲得批准，您將被加入我們的計畫，並獲得一個 Creator Discord 伺服器連結，您可以在 Creator Discord 伺服器中找到有關該計畫的更多資訊。"
 
 #. i18n: keyword: CreatorProgramSignupAgree
 msgid "I understand and agree. I would like to sign-up."
@@ -1139,7 +1139,7 @@ msgstr "我主要提供 YouTube 內容"
 
 #. i18n: keyword: CreatorYouTubeInfo
 msgid "<p>Please provide the Channel ID of your YouTube channel below.<br>The instructions to find your YouTube Channel ID are <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">here.</a></p><p><b>The email address listed in your YouTube \"About\" page must be the same as the verified email address for your Klei Account.</b></p>"
-msgstr "<p>請在下方提供您的 YouTube 頻道 ID。<br>有關如何找到您的 YouTube 頻道 ID 的說明，請參閱<a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">此處</a>。</p><p><b>您的 YouTube「關於」頁面中列出的電子郵件地址必須與您的 Klei 帳戶中已驗證的電子郵件地址相同。</b></p>"
+msgstr "<p>請在下方提供您的 YouTube 頻道 ID。<br>有關如何找到您的 YouTube 頻道 ID 的說明，請參閱<a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">此處</a>。</p><p><b>您的 YouTube「關於」頁面中列出的電子郵件地址必須與您的 Klei 帳號中已驗證的電子郵件地址相同。</b></p>"
 
 #. i18n: keyword: CreatorBilibiliVerificationStepsDesc
 msgid "Please follow the steps below to verify your Bilibili account:"
@@ -1147,7 +1147,7 @@ msgstr "請依照下列步驟驗證您的 Bilibili 帳號："
 
 #. i18n: keyword: CreatorBilibiliVerificationStep1
 msgid "Provide a link to your Bilibili profile"
-msgstr "提供您的 Bilibili 個人資料鏈結"
+msgstr "提供您的 Bilibili 個人資料連結"
 
 #. i18n: keyword: CreatorBilibiliVerificationStep2
 msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
@@ -1159,7 +1159,7 @@ msgstr "請依照以下步驟驗證您的鬥魚帳號："
 
 #. i18n: keyword: CreatorDouyuVerificationStep1
 msgid "Provide a link to your Douyu profile"
-msgstr "提供您的鬥魚個人資料鏈結"
+msgstr "提供您的鬥魚個人資料連結"
 
 #. i18n: keyword: CreatorDouyuVerificationStep2
 msgid "Put the following code in the description of your Douyu profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
@@ -1275,15 +1275,15 @@ msgstr "創作者等級"
 
 #. i18n: keyword: CreatorRewardCost
 msgid "Cost"
-msgstr "物品需要"
+msgstr "花費"
 
 #. i18n: keyword: CreatorProgramShortDescription
 msgid "As a content creator, you can apply for the Klei Creator program here."
-msgstr "作為內容創作者，您可以在此處申請 Klei 創作者計劃。"
+msgstr "作為內容創作者，您可以在此處申請 Klei 創作者計畫。"
 
 #. i18n: keyword: CreatorProgramDescription
 msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
-msgstr "請在下方綁定至少一個外部帳號。如果您的頻道符合條件，您可以申請加入 Klei 創作者計劃。提交申請後，我們需要一些時間進行審核。"
+msgstr "請在下方綁定至少一個外部帳號。如果您的頻道符合條件，您可以申請加入 Klei 創作者計畫。提交申請後，我們需要一些時間進行審核。"
 
 #. i18n: keyword: CreatorProgramPleaseConnectAccount
 msgid "Please connect at least one external account."
@@ -1319,15 +1319,15 @@ msgstr "您已經提交申請，目前正在審核中。"
 
 #. i18n: keyword: CreatorRewardClaimed
 msgid "Successfully Claimed! An email has been sent to <b>{{ .Data.Email }}<b> with your codes."
-msgstr "已成功領取！包含您的代碼的電子郵件已傳送至 <b>{{ .Data.Email }}</b>。"
+msgstr "已成功領取！包含您的代碼的電子郵件已寄送至 <b>{{ .Data.Email }}</b>。"
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
-msgstr "已綁定的帳戶"
+msgstr "帳號已綁定"
 
 #. i18n: keyword: AccountLinkedTitle
 msgid "Account Linked"
-msgstr "已綁定的帳戶"
+msgstr "帳號已綁定"
 
 #. i18n: keyword: MyGames
 msgid "My Games"
@@ -1347,7 +1347,7 @@ msgstr "前往網站"
 
 #. i18n: keyword: GetDRMFreeGames
 msgid "Get DRM-free Games"
-msgstr "獲取 DRM-free 遊戲"
+msgstr "取得 DRM-free 遊戲"
 
 #. i18n: keyword: DRMFreeGameKey
 msgid "DRM Game Key"
@@ -1359,7 +1359,7 @@ msgstr "DRM-Free 下載"
 
 #. i18n: keyword: DRMFreeDownloadDescription
 msgid "You can get a DRM-free download of this game. More information <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>here</a>."
-msgstr "您可以在 DRM-free 下載這個遊戲。更多資料詳見 <a href=\"/\">這裡</a>."
+msgstr "您可以下載此遊戲的 DRM-free 版本。更多資訊請參閱<a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>這裡</a>。"
 
 #. i18n: keyword: E_DRM_KEYS_NO_GAMES
 msgid "Error: You do not seem to own any elegible games."
@@ -1371,7 +1371,7 @@ msgstr "遊戲伺服器"
 
 #. i18n: keyword: ItemsInventory
 msgid "Items Inventory"
-msgstr "物品庫存"
+msgstr "物品庫"
 
 #. i18n: keyword: ItemSingle
 msgid "item"
@@ -1383,7 +1383,7 @@ msgstr "個"
 
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
-msgstr "<b>搜尋提示：</b>輸入一或多個詞語來搜尋您遊戲庫存的物品，如果您想要找一個名叫 <b>Wilson Red Hat</b> 的物品，你可以輸入 <b>Wilson</b>、<b>Hat</b> 或 <b>Wilson Hat</b>。另外搜尋關鍵字的順序很重要，這代表您無法以 \"Hat Wilson\" 找到任何物品，因為順序不對。按下 Enter 鍵來送出搜尋，刪除搜尋關鍵字並按下 Enter 來取消搜尋。"
+msgstr "<b>搜尋提示：</b>輸入一或多個詞語來搜尋您遊戲物品庫的物品，如果您想要找一個名叫 <b>Wilson Red Hat</b> 的物品，您可以輸入 <b>Wilson</b>、<b>Hat</b> 或 <b>Wilson Hat</b>。另外搜尋關鍵字的順序很重要，這代表您無法以 \"Hat Wilson\" 找到任何物品，因為順序不對。<b>按下 Enter 鍵</b>即可送出搜尋，刪除搜尋關鍵字並再次按下 Enter 鍵即可重設篩選條件。"
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
@@ -1391,11 +1391,11 @@ msgstr "已綁定的 ${quantityData.platformStr} 帳號"
 
 #. i18n: keyword: RemoveDuplicateItems
 msgid "Remove Duplicates"
-msgstr "刪除重複的項目"
+msgstr "刪除重複的物品"
 
 #. i18n: keyword: RemoveDuplicateItemsConfirmation
 msgid "Are you sure you want to remove all duplicates of this item and only keep one?"
-msgstr "您確定要刪除此項目的所有重複項並僅保留一個嗎？"
+msgstr "您確定要刪除此物品的所有重複項目，只保留一個嗎？"
 
 #. i18n: keyword: RemoveDuplicateItemsQuantityToRemove
 msgid "Quantity to remove: "
@@ -1411,11 +1411,11 @@ msgstr "無"
 
 #. i18n: keyword: RemoveDuplicateItemsSuccess
 msgid "Duplicates Removed!"
-msgstr "已刪除重複的項目！"
+msgstr "已刪除重複的物品！"
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_INVENTORY
 msgid "The game you selected does not have items."
-msgstr "你選擇的遊戲並未擁有任何物品。"
+msgstr "您選擇的遊戲沒有任何物品。"
 
 #. i18n: keyword: PlayerInfo
 msgid "Player Info"
@@ -1435,7 +1435,7 @@ msgstr "下載"
 
 #. i18n: keyword: GetKey
 msgid "Get Key"
-msgstr "獲取密鑰"
+msgstr "取得金鑰"
 
 #. i18n: keyword: Servers
 msgid "Servers"
@@ -1443,7 +1443,7 @@ msgstr "伺服器"
 
 #. i18n: keyword: ServerNameDescription
 msgid "Adding a server here gives you an access token that allows you to run your own dedicated game instance."
-msgstr "在這裡新增伺服器，可以取得一個存取令牌，讓您可以建立自己的專屬遊戲伺服器。"
+msgstr "在這裡新增伺服器，可以取得一個存取權杖，讓您可以建立自己的專屬遊戲伺服器。"
 
 #. i18n: keyword: NoServersDescription
 msgid "There are no servers associated to this game for your account."
@@ -1451,7 +1451,7 @@ msgstr "您的帳號中沒有與此遊戲相關的伺服器。"
 
 #. i18n: keyword: AddNewServer
 msgid "Add New Server"
-msgstr "新增新伺服器"
+msgstr "新增伺服器"
 
 #. i18n: keyword: AddingServer
 msgid "Adding Server…"
@@ -1459,7 +1459,7 @@ msgstr "正在新增伺服器…"
 
 #. i18n: keyword: GameServerWasGenerated
 msgid "The server was successfully created."
-msgstr "成功新增伺服器"
+msgstr "已成功新增伺服器。"
 
 #. i18n: keyword: DeleteGameServer
 msgid "Delete Game Server"
@@ -1471,19 +1471,19 @@ msgstr "您確定要刪除此伺服器嗎："
 
 #. i18n: keyword: RemoveServer
 msgid "Delete"
-msgstr "移除伺服器"
+msgstr "刪除"
 
 #. i18n: keyword: ConfigureServerTitle
 msgid "Configure Server"
-msgstr "配置伺服器"
+msgstr "設定伺服器"
 
 #. i18n: keyword: ConfigureServerDescription
 msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
-msgstr "以下表單讓您可以配置遊戲伺服器的設定。根據您擁有的作業系統，您還需要執行一些腳本，請按照與您的作業系統對應的說明進行操作：<a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>。"
+msgstr "以下表單讓您可以調整遊戲伺服器的設定。根據您擁有的作業系統，您還需要執行一些腳本，請按照與您的作業系統對應的說明進行操作：<a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>。"
 
 #. i18n: keyword: ConfigureServerToken
 msgid "Server Token"
-msgstr "伺服器 token"
+msgstr "伺服器權杖"
 
 #. i18n: keyword: ConfigureServerGameMode
 msgid "Game Mode"
@@ -1543,7 +1543,7 @@ msgstr "叢集密碼"
 
 #. i18n: keyword: ItemsInventoryTitle
 msgid "Your Items Inventory"
-msgstr "你的物品清單"
+msgstr "您的物品庫"
 
 #. i18n: keyword: ItemsDialogRarity
 msgid "Rarity:"
@@ -1563,7 +1563,7 @@ msgstr "您確定要復原此交易嗎？"
 
 #. i18n: keyword: RollbackDialogNotEnoughCurrency
 msgid "You don't have enough currency for this rollback! You need another"
-msgstr "您的貨幣不足，無法進行此復原！您需要其他"
+msgstr "您的貨幣不足，無法進行此復原！您還需要"
 
 #. i18n: keyword: TransactionWillGain
 msgid "You will gain"
@@ -1571,7 +1571,7 @@ msgstr "您將獲得"
 
 #. i18n: keyword: TransactionWillLose
 msgid "You will lose"
-msgstr "你會失去"
+msgstr "您將失去"
 
 #. i18n: keyword: DownloadSettings
 msgid "Download Settings"
@@ -1583,7 +1583,7 @@ msgstr "即將推出的專案測試"
 
 #. i18n: keyword: UpcomingBetasDescription
 msgid "You can register for testing alpha and beta projects in which you are interested. You will receive an email if you are accepted into one."
-msgstr "您可以申請測試您感興趣的 Alpha 和 Beta 項目。如果您被選中參加測試，您將收到一封電子郵件。"
+msgstr "您可以申請測試您感興趣的 Alpha 和 Beta 專案。如果您被選中參加測試，您將收到一封電子郵件。"
 
 #. i18n: keyword: BetaStatus
 msgid "Status:"
@@ -1603,7 +1603,7 @@ msgstr "申請已提交。如果您被選中參加測試，我們將會通知您
 
 #. i18n: keyword: BetaAccepted
 msgid "Accepted"
-msgstr "使用者已被接受"
+msgstr "已入選"
 
 #. i18n: keyword: BetaRegistrationEnded
 msgid "Registration has ended"
@@ -1623,11 +1623,11 @@ msgstr "如果您想要貢獻新的翻譯，或是修正錯誤，<a href='https:
 
 #. i18n: keyword: RewardTitle
 msgid "Drops & Rewards (Beta)"
-msgstr "Drops 以及獎勵（Beta測試）"
+msgstr "掉落與獎勵（Beta 測試）"
 
 #. i18n: keyword: RewardDescription
 msgid "Keep up to date and earn in-game rewards. We'll be adding new rewards from time to time, so check back often to see what's new! Use points to redeem items listed in the page below. Spools are useful inside the games."
-msgstr "持續關注動態並獲得遊戲內獎勵，我們會不時添加新的獎勵，所以記得回來看看有什麼新內容哦！"
+msgstr "持續關注動態並獲得遊戲內獎勵，我們會不時推出新的獎勵，所以記得常回來看看有什麼新內容哦！您可以使用點數兌換下方頁面列出的物品。線軸可在遊戲中使用。"
 
 #. i18n: keyword: RewardLabel
 msgid "Reward"
@@ -1635,11 +1635,11 @@ msgstr "獎勵"
 
 #. i18n: keyword: GiftCodeRedeemTitle
 msgid "Redeem a Gift Code"
-msgstr "兌換禮品碼"
+msgstr "兌換禮品代碼"
 
 #. i18n: keyword: GiftCodeRedeemDesc
 msgid "If you have an item key or gift code, you can redeem it below."
-msgstr "如果您有物品金鑰或禮品碼，您可以在下面兌換。"
+msgstr "如果您有物品金鑰或禮品代碼，您可以在下面兌換。"
 
 #. i18n: keyword: GiftCodeRedeemButton
 msgid "Redeem Code"
@@ -1647,7 +1647,7 @@ msgstr "兌換代碼"
 
 #. i18n: keyword: RewardClaimButton
 msgid "Claim Reward"
-msgstr "兌換"
+msgstr "領取獎勵"
 
 #. i18n: keyword: RewardWasLinked
 msgid "Successfully Linked!"
@@ -1655,7 +1655,7 @@ msgstr "成功綁定！"
 
 #. i18n: keyword: RewardWasClaimed
 msgid "Successfully Claimed!"
-msgstr "已獲得！"
+msgstr "已成功領取！"
 
 #. i18n: keyword: RewardWasRedeemed
 msgid "Successfully Redeemed!"
@@ -1663,15 +1663,15 @@ msgstr "成功兌換！"
 
 #. i18n: keyword: PlayerOwnsAnotherItemRarity
 msgid "You already own a different rarity version of this item, are you sure you would like to redeem points for it? Please, visit the <a href='/account/game/inventory?game=DST'>game inventory</a> page for more information."
-msgstr "您已擁有此物品的其他稀有度版本，確定要用積分兌換嗎？請造訪<a href='/account/game/inventory?game=DST'>遊戲庫存</a>頁面以了解更多資訊。"
+msgstr "您已擁有此物品的其他稀有度版本，確定要用點數兌換嗎？請造訪<a href='/account/game/inventory?game=DST'>遊戲物品庫</a>頁面以了解更多資訊。"
 
 #. i18n: keyword: RewardAlternative
 msgid "Alternative"
-msgstr "另一個"
+msgstr "替代選項"
 
 #. i18n: keyword: RewardPoints
 msgid "Klei Points"
-msgstr "Klei 積分"
+msgstr "Klei 點數"
 
 #. i18n: keyword: RewardSpools
 msgid "Spools"
@@ -1687,7 +1687,7 @@ msgstr "燈絲"
 
 #. i18n: keyword: RewardPointsGlossary
 msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
-msgstr "<b>Klei 積分</b><br>Klei 積分可用於從 Klei 獎勵頁面兌換遊戲內獎勵。"
+msgstr "<b>Klei 點數</b><br>Klei 點數可用於從 Klei 獎勵頁面兌換遊戲內獎勵。"
 
 #. i18n: keyword: RewardSpoolsGlossary
 msgid "<b>Spools</b><br>Spools are used to weave items in the Curio Cabinet in-game."
@@ -1695,15 +1695,15 @@ msgstr "<b>線軸</b><br>線軸用於在遊戲中編織珍奇櫃中的物品。"
 
 #. i18n: keyword: RewardBoltsGlossary
 msgid "<b>Bolts of Cloth</b><br>(Account for PlayStation® and XBox only) In-game currency used to purchase skins and bundles from the in-game store."
-msgstr "<b>布捲</b><br>（僅限 PlayStation® 和 XBox）遊戲內貨幣，用於從遊戲內商店購買皮膚和套装。"
+msgstr "<b>布捲</b><br>（僅限 PlayStation® 和 XBox）遊戲內貨幣，用於從遊戲內商店購買皮膚和套裝。"
 
 #. i18n: keyword: RewardNintendoBoltsGlossary
 msgid "<b>Bolts of Cloth</b><br>(Nintendo Switch Only) In-game currency used to purchase skins and bundles from the in-game store."
-msgstr "<b>布捲</b><br>（僅限 Nintendo Switch）遊戲內貨幣，用於從遊戲內商店購買皮膚和套装。"
+msgstr "<b>布捲</b><br>（僅限 Nintendo Switch）遊戲內貨幣，用於從遊戲內商店購買皮膚和套裝。"
 
 #. i18n: keyword: RewardFilamentGlossary
 msgid "<b>Filament</b> is used to print items in the Supply Closet in-game."
-msgstr "<b>燈絲</b>用於打印遊戲中補給櫃中的物品。"
+msgstr "<b>燈絲</b>用於在遊戲中的補給櫃列印物品。"
 
 #. i18n: keyword: RewardPointsAbbreviation
 msgid "pts"
@@ -1711,7 +1711,7 @@ msgstr "點"
 
 #. i18n: keyword: RewardBoltsAbbreviation
 msgid "bolts"
-msgstr "螺栓"
+msgstr "布捲"
 
 #. i18n: keyword: RewardSpoolsAbbreviation
 msgid "spools"
@@ -1727,7 +1727,7 @@ msgstr "分鐘"
 
 #. i18n: keyword: RewardBalance
 msgid "Current Balance"
-msgstr "剩餘點數"
+msgstr "目前餘額"
 
 #. i18n: keyword: RewardNameTwitch
 msgid "Watch “Don’t Starve Together” on Twitch"
@@ -1823,11 +1823,11 @@ msgstr "獎勵連結"
 
 #. i18n: keyword: RewardLinkClaimSuccess
 msgid "Reward Link Claimed!"
-msgstr "獎勵連結已領取！"
+msgstr "獎勵領取成功！"
 
 #. i18n: keyword: RewardLinkAlreadyClaimed
 msgid "Reward Link Already Claimed!"
-msgstr "獎勵連結已被領取！"
+msgstr "您已領取過此獎勵！"
 
 #. i18n: keyword: RewardLinkResultDescriptionPoints
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
@@ -1891,7 +1891,7 @@ msgstr "請參閱「使用者交易紀錄」頁面，了解此操作對您帳號
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
 msgid "An email has been sent to <b>${profile.email}</b> with your code."
-msgstr "包含兌換碼的電子郵件已寄送至 <b>${profile.email}</b>。"
+msgstr "包含代碼的電子郵件已寄送至 <b>${profile.email}</b>。"
 
 #. i18n: keyword: E_INVALID_REFERRER
 msgid "Oops, it looks like this link has been accessed from the wrong location."
@@ -1903,15 +1903,15 @@ msgstr "哇～看來您似乎已經點擊過這個連結，您只能兌換一次
 
 #. i18n: keyword: GiftRedemptionTitle
 msgid "Gift Redemption"
-msgstr "禮物兌換"
+msgstr "禮品兌換"
 
 #. i18n: keyword: GiftRedemptionDescription
 msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
-msgstr "嗨～看來您有物品鑰匙或禮品代碼，您要現在兌換嗎？在下面的表單中輸入代碼，我們將會以迅雷不及掩耳的速度兌換給您。"
+msgstr "嗨～看來您有物品金鑰或禮品代碼，要現在兌換嗎？在下方表單中輸入代碼，我們會在您眨眼之前把物品給您<em>——除非您眨眼非常快，那您應該閉上眼睛幾毫秒——</em>"
 
 #. i18n: keyword: GiftRedemptionGoToValidation
 msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
-msgstr "如果你想在不兌換代碼的情況下確認代碼是否有效，可以前往<a href='/account/validate-gift'>禮品代碼驗證頁面</a>。"
+msgstr "如果您想在不兌換代碼的情況下確認代碼是否有效，可以前往<a href='/account/validate-gift'>禮品代碼驗證頁面</a>。"
 
 #. i18n: keyword: GiftCodeLabel
 msgid "Enter Your Code"
@@ -1923,7 +1923,7 @@ msgstr "兌換代碼"
 
 #. i18n: keyword: GiftRedemptionSuccess
 msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
-msgstr "恭喜！禮物兌換碼 <b>{{ .Data.Code }}</b> 已成功兌換。</p><p>由於時空傳送門異常，送達時間可能有所變動。Klei 不對等待造成的情緒傷害負責。禮物可能導致炫耀、意想不到的喜悅，以及／或更棒的遊戲體驗。"
+msgstr "恭喜！禮品代碼 <b>{{ .Data.Code }}</b> 已成功兌換。</p><p>由於時空傳送門異常，送達時間可能有所變動。Klei 不對等待造成的情緒傷害負責。禮物可能導致炫耀、意想不到的喜悅，以及／或更棒的遊戲體驗。"
 
 #. i18n: keyword: GiftRedemptionAgainButton
 msgid "Click here to redeem another gift"
@@ -1935,7 +1935,7 @@ msgstr "禮品代碼驗證"
 
 #. i18n: keyword: ValidateGiftDescription
 msgid "Use this page to check if your gift code is valid and has not been redeemed yet. This will NOT redeem the gift code. "
-msgstr "使用此頁面確認你的禮品代碼是否有效且尚未兌換。此操作不會兌換禮品代碼。"
+msgstr "使用此頁面確認您的禮品代碼是否有效且尚未兌換。此操作不會兌換禮品代碼。"
 
 #. i18n: keyword: ValidateGiftSubmitButton
 msgid "Validate Code"
@@ -1959,7 +1959,7 @@ msgstr "<b>\"{{ .Data.Code }}\"</b> 是有效代碼且尚未被兌換。"
 
 #. i18n: keyword: ViewTransactionsPage
 msgid "You can view all of your recent transactions <a href=\"/account/transactions\">here</a>."
-msgstr "你可以 <a href=\"/account/transactions\">在此</a> 查看近期所有交易紀錄。"
+msgstr "您可以<a href=\"/account/transactions\">在此</a>查看近期所有交易紀錄。"
 
 #. i18n: keyword: LP_STEAM_Username
 msgid "Steam username"
@@ -2007,19 +2007,19 @@ msgstr "您已被登出。請<a href='http://support.klei.com/' target='blank_' 
 
 #. i18n: keyword: E_INVALID_CODE
 msgid "Item key or gift code is invalid."
-msgstr "物品鑰匙或禮品代碼是失效的。"
+msgstr "物品金鑰或禮品代碼無效。"
 
 #. i18n: keyword: E_ALREADY_USED
 msgid "Item key or gift code has already been used."
-msgstr "物品鑰匙或禮品代碼已經被使用。"
+msgstr "物品金鑰或禮品代碼已經被使用。"
 
 #. i18n: keyword: E_INVALID_PLATFORM
 msgid "The token used to redeem the gift code does not support the gaming platform you selected."
-msgstr "用來兌換禮品代碼的 token 不支援您選擇的遊戲平台。"
+msgstr "用來兌換禮品代碼的權杖不支援您選擇的遊戲平台。"
 
 #. i18n: keyword: E_INVALID_TOKENTYPE
 msgid "The token used to redeem the gift code has a different purpose."
-msgstr "用來兌換禮品代碼的 token 有不同的用途。"
+msgstr "用來兌換禮品代碼的權杖有不同的用途。"
 
 #. i18n: keyword: Facebook
 msgid "Facebook"
@@ -2047,11 +2047,11 @@ msgstr "送出支援請求"
 
 #. i18n: keyword: SupportDescription
 msgid "Please enter the details of your request. A member of our support staff will respond as soon as possible."
-msgstr "請輸入關於您請求的詳細資訊，我們支援小組的成員將會盡快回覆您。"
+msgstr "請輸入您請求的詳細資訊，我們的客服人員將會盡快回覆您。"
 
 #. i18n: keyword: SupportSuccess
 msgid "Your support request was successfully recorded. A member of our support staff will respond as soon as possible. Thank you for your patience."
-msgstr "您的支援請求已經成功紀錄，我們支援小組的成員將會盡可能快速回覆您，感謝您的參與。"
+msgstr "您的支援請求已成功記錄，我們的客服人員將會盡快回覆您，感謝您的耐心等候。"
 
 #. i18n: keyword: SupportName
 msgid "Name"
@@ -2079,7 +2079,7 @@ msgstr "送出"
 
 #. i18n: keyword: E_ZENDESK_AUTH_PROBLEMS
 msgid "Could not authenticate you. Check your email address or register."
-msgstr "無法對您授權，請確認您的電子郵件地址或註冊"
+msgstr "無法驗證您的身分，請確認您的電子郵件地址或進行註冊。"
 
 #. i18n: keyword: E_ZENDESK_EMAIL_IS_MISSING
 msgid "Please <a href='/account/settings'>associate a valid email address to your account</a>. Otherwise, we will not be able to reply to your support request."
@@ -2087,7 +2087,7 @@ msgstr "請 <a href='/account/settings'>綁定一個可用的電子郵件至您�
 
 #. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
 msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
-msgstr "此支援系統只開放給有驗證過電子郵件的玩家，請至「使用者資訊」，然後移駕到「偏好設定」版塊的「驗證」按鈕"
+msgstr "此支援系統僅開放給已驗證電子郵件的玩家。請前往「使用者資料」，並在「偏好設定」區塊中找到「驗證」按鈕。"
 
 #. i18n: keyword: E_ZENDESK_COOLDOWN_TIME
 msgid "You already submitted a support request a few minutes ago. Please wait a few minutes to give us time to reply to you and other users."
@@ -2103,11 +2103,11 @@ msgstr "Klei Entertainment 與 Zendesk 之間建立安全連線時發生問題�
 
 #. i18n: keyword: EmailAuthRequired
 msgid "Email Authentication Required. Please check your email and click the authentication link."
-msgstr "需要電子郵件驗證，請查看您的電子郵件並點擊驗證超連結."
+msgstr "需要電子郵件驗證，請查看您的電子郵件並點擊驗證連結。"
 
 #. i18n: keyword: EnterDOB
 msgid "Please Enter Your Date of Birth"
-msgstr "請輸入您的出生日期。"
+msgstr "請輸入您的出生日期"
 
 #. i18n: keyword: VerifyAge
 msgid "Please verify your age to complete registration."
@@ -2119,7 +2119,7 @@ msgstr "錯誤－出生日期：出生日期需要以正確的格式輸入（日
 
 #. i18n: keyword: ErrorTooYoung
 msgid "Whoa There, Whipper-Snapper. You need to be 13 years of age or older to register for an account."
-msgstr "哈囉，小朋友，你必須年滿 13 歲能才註冊帳號。"
+msgstr "哈囉，小朋友，你必須年滿 13 歲才能註冊帳號。"
 
 #. i18n: keyword: EmailInvalid
 msgid "Invalid Email. Please check that the email address you entered is in the correct format. (Example name@email.com)"
@@ -2135,31 +2135,31 @@ msgstr "建立新帳號"
 
 #. i18n: keyword: EmailInfoText
 msgid "Your email address will be used to manage your account. We will send a confirmation email here as well."
-msgstr "您的電子郵件地址將用於管理您的帳號，我們也會對它發送確認電子郵件。"
+msgstr "您的電子郵件地址將用於管理您的帳號，我們也會將確認電子郵件寄送到這個地址。"
 
 #. i18n: keyword: DOBInfoText
 msgid "Date of birth is required for age verification, security, and account recovery support."
-msgstr "我們需要您提供出生日期來做年齡核實、安全和帳號復原。"
+msgstr "出生日期用於年齡驗證、帳號安全及帳號復原支援。"
 
 #. i18n: keyword: EmailNewsletterText
 msgid "Get emails for major announcements, events and promotions. You may change this setting later."
-msgstr "通過郵件來獲取重大公告、活動和促銷活動，以後還是可以變更此設定。"
+msgstr "透過電子郵件取得重大公告、活動和促銷資訊，您之後仍可變更此設定。"
 
 #. i18n: keyword: EULACheck
 msgid "Please review the EULA terms and agree by selecting the checkbox. You must agree with the EULA to continue."
-msgstr "請閱讀最終用戶許可協議的條款，並勾選同意，您必須同意最終用戶許可協議才能繼續。"
+msgstr "請閱讀終端使用者授權合約的條款，並勾選同意，您必須同意終端使用者授權合約才能繼續。"
 
 #. i18n: keyword: ResendAccountInfo
 msgid "Re-send Account Activation email"
-msgstr "重新發送帳號啟動電子郵件"
+msgstr "重新寄送帳號啟用電子郵件"
 
 #. i18n: keyword: AwaitingVerification
 msgid "Your account has been created previously, but is still awaiting email verification.  Check your email account for a message sent from noreply@kleientertainment.com and click the verification link contained therein to complete your account registration.  Be sure to check your Spam or Junk folders if you can’t find the email."
-msgstr "您曾經建立過此帳號，但仍在等待電子郵件驗證，請檢視您的電子郵件，以獲得 norespon@kolyentertainment.com 發送的郵件，單擊裡頭包含的驗證超連結以完成您的帳號註冊。如果找不到電子郵件，請務必檢查您電子郵件的垃圾桶。"
+msgstr "您曾經建立過此帳號，但仍在等待電子郵件驗證。請在您的電子郵件信箱中尋找由 noreply@kleientertainment.com 寄出的郵件，並點擊信中的驗證連結以完成帳號註冊。如果找不到這封郵件，請務必檢查您的垃圾郵件匣。"
 
 #. i18n: keyword: ResendVerification
 msgid "If you still can’t find the email, you can complete the form below to have the verification email re-sent.  You may use a different email address. Please double-check it for accuracy!"
-msgstr "如果您仍未找到電子郵件，您可以填寫下面的表格，以便重新發送驗證電子郵件。您可以使用不同的電子郵件地址，請再次檢查它是否正確！"
+msgstr "如果您仍未找到電子郵件，您可以填寫下面的表格，以便重新寄送驗證電子郵件。您可以使用不同的電子郵件地址，請再次檢查它是否正確！"
 
 #. i18n: keyword: LoadingSteamProfile
 msgid "Loading Steam Profile…"
@@ -2175,11 +2175,11 @@ msgstr "出生日期（用於驗證您的年齡）"
 
 #. i18n: keyword: EULAAgreement
 msgid "I agree to the <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
-msgstr "我同意 <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>最終用戶協議</a>"
+msgstr "我同意 <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>終端使用者授權合約</a>"
 
 #. i18n: keyword: PrivatePolicyAgreement
 msgid "By signing up, you are agreeing to our <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Privacy Policy</a>"
-msgstr "為了通過註冊, 您需要同意我們的 <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>隱私政策</a>"
+msgstr "註冊即表示您同意我們的 <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>隱私政策</a>"
 
 #. i18n: keyword: SignUpFollow
 msgid "Thanks for signing up! Feel free to follow us on <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> and <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>."
@@ -2215,7 +2215,7 @@ msgstr "伺服器無法讀取您提交的資料。請稍後再試。"
 
 #. i18n: keyword: E_AUTH_FAILURE
 msgid "The authentication information provided did not match an existing account."
-msgstr "所提供的身份驗證資料與現有帳號不相符。"
+msgstr "所提供的身分驗證資料與現有帳號不相符。"
 
 #. i18n: keyword: E_EMAIL_IN_USE
 msgid "The email address is already being used."
@@ -2263,7 +2263,7 @@ msgstr "內部伺服器錯誤，請在幾秒鐘後重試。"
 
 #. i18n: keyword: E_INVALID_HTTP_REFERER
 msgid "We are unable to verify the origin of the request, please close this page and start again."
-msgstr "我們無法去驗證您原本的請求，請關閉此頁面並重新開始。"
+msgstr "我們無法驗證此請求的來源，請關閉此頁面並重新開始。"
 
 #. i18n: keyword: E_INVALID_DISPLAYNAME
 msgid "The user name chosen contained invalid characters."
@@ -2283,11 +2283,11 @@ msgstr "您提供的密碼無效。"
 
 #. i18n: keyword: E_INVALID_SESSION
 msgid "Session has expired, you have to log in once again."
-msgstr "操作已逾時，您必須再次登入。"
+msgstr "登入狀態已過期，您必須重新登入。"
 
 #. i18n: keyword: E_INVALID_SESSION_SAFARI
 msgid "Session has expired, you have to log in once again. <b>Are you using Safari?</b> If yes, please use an alternative web browser for now. <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit’s new Tracking Prevention Policy</a>, which is built in the newest versions of Safari, have inadvertently disabled the communication between the website and the back-end servers."
-msgstr "操作已逾時，您必須再次登入。<b>您正在使用 Safari？</b>如果是，請使用其他網頁瀏覽器。<a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit 的新防止追蹤政策</a>，被內建在最新版的 Safari，導致無意間禁止了網站與後端伺服器間的通訊。"
+msgstr "登入狀態已過期，您必須重新登入。<b>您正在使用 Safari？</b>如果是，請使用其他網頁瀏覽器。<a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit 的新防止追蹤政策</a>，被內建在最新版的 Safari，導致無意間禁止了網站與後端伺服器間的通訊。"
 
 #. i18n: keyword: E_STEAM_SERVICE_UNAVAILABLE
 msgid "The Steam service is unavailable."
@@ -2319,15 +2319,15 @@ msgstr "授權狀態無效，請重試。"
 
 #. i18n: keyword: E_INVALID_OAUTH_TOKEN
 msgid "The OAuth access token is missing, try again."
-msgstr "缺少 OAuth 存取令牌，請重試。"
+msgstr "缺少 OAuth 存取權杖，請重試。"
 
 #. i18n: keyword: E_KU_NOT_FOUND
 msgid "It was not possible to get a copy of the information associated to your user account."
-msgstr "無法獲得與使用者帳號資料關聯的遊戲。"
+msgstr "無法取得與您的使用者帳號相關的資料副本。"
 
 #. i18n: keyword: E_INVALID_TOKEN
 msgid "The server token is not valid anymore."
-msgstr "伺服器令牌不再有效。"
+msgstr "伺服器權杖已失效。"
 
 #. i18n: keyword: E_EXPIRED_TOKEN
 msgid "The server token is not valid anymore because it has expired."
@@ -2335,39 +2335,39 @@ msgstr "伺服器權杖不再有效，因為它已過期。"
 
 #. i18n: keyword: E_BANNED
 msgid "Your account has been banned."
-msgstr "您的帳號已經被 Ban。"
+msgstr "您的帳號已遭停權。"
 
 #. i18n: keyword: E_LOGIN_ERROR
 msgid "We cannot validate your credentials right now. Try again after a few minutes."
-msgstr "我們現在無法驗證您的證書，請稍後再試。"
+msgstr "我們目前無法驗證您的憑證，請稍後再試。"
 
 #. i18n: keyword: E_LOGIN_ERROR_BANNED
 msgid "You are not allowed to log in with this account because it has been banned."
-msgstr "您的帳號已經被 Ban。"
+msgstr "此帳號已遭停權，因此您無法使用此帳號登入。"
 
 #. i18n: keyword: E_LOGIN_ERROR_DELETED
 msgid "Your account has been marked for deletion and will be permanently unrecoverable within 30 days. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
-msgstr "您的帳號已被標記為刪除，並將在 30 天內變為永久無法恢復的狀態， 如果您需要進一步的協助，<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>請聯繫支援</a>。"
+msgstr "您的帳號已被標記為刪除，並將在 30 天內變為永久無法復原的狀態。如果您需要進一步協助，請<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>。"
 
 #. i18n: keyword: E_LOGIN_ERROR_JWT_AUTH
 msgid "The authentication failed. The details have been sent to the administrators to investigate. Try again after a few minutes."
-msgstr "身份驗證失敗，詳細資料已發送給管理員進行調查，幾分鐘後再試。"
+msgstr "身分驗證失敗，詳細資料已傳送給管理員進行調查，請幾分鐘後再試。"
 
 #. i18n: keyword: E_LOGIN_ERROR_JWT_MISSING
 msgid "The platform you are coming from didn’t provide us with the code to validate your account."
-msgstr "您所在的平台沒有為我們提供驗證您帳號的代碼。"
+msgstr "您登入時使用的平台未提供驗證您帳號所需的代碼。"
 
 #. i18n: keyword: E_LOGIN_ERROR_JWT_AUDIENCE
 msgid "The authentication code was generated for a different platform."
-msgstr "身份驗證代碼是不同的平台產生的。"
+msgstr "此身分驗證代碼是為其他平台產生的。"
 
 #. i18n: keyword: E_LOGIN_ERROR_FROM_XBOX
 msgid "Unable to log in with that account at this time. Please sign-in at Xbox.com to resolve the issue with your Xbox Network account."
-msgstr "此時無法登入該帳號，請登入 Xbox.com 以解決 XboxLive 帳號的問題。"
+msgstr "目前無法使用該帳號登入，請前往 Xbox.com 登入以解決您 Xbox Network 帳號的問題。"
 
 #. i18n: keyword: E_SESSION_ALREADY_EXISTS
 msgid "It appears you already have a valid session. If you want to login using a different gaming platform, please log out first."
-msgstr "您已經有了一個有效的 session，如果您想使用其他遊戲平台登入，請先登出。"
+msgstr "您已經登入了。如果您想使用其他遊戲平台登入，請先登出。"
 
 #. i18n: keyword: E_MISSING_DATA
 msgid "There’s not enough data to execute this action."
@@ -2375,7 +2375,7 @@ msgstr "沒有足夠的資訊來執行此操作。"
 
 #. i18n: keyword: E_MISSING_FIELD
 msgid "You must provide a Steam ID, user name, or email address."
-msgstr "您必須提供 Steam ID、使用者名稱或電子郵件地址."
+msgstr "您必須提供 Steam ID、使用者名稱或電子郵件地址。"
 
 #. i18n: keyword: E_MUST_VALIDATE_EMAIL
 msgid "The account has already been created, but is awaiting validation.  Check your email."
@@ -2387,11 +2387,11 @@ msgstr "該帳號已設定一個電子郵件地址。"
 
 #. i18n: keyword: E_NO_AUTH
 msgid "No authentication mechanism provided"
-msgstr "沒有提供身份驗證機制"
+msgstr "沒有提供身分驗證機制"
 
 #. i18n: keyword: E_NO_EULA
 msgid "You must agree to the End User License Agreement in order to proceed."
-msgstr "您必須同意最終用戶許可協議才能繼續。"
+msgstr "您必須同意終端使用者授權合約才能繼續。"
 
 #. i18n: keyword: E_NO_GAME_OWNERSHIP
 msgid "You do not appear to own the game."
@@ -2407,15 +2407,15 @@ msgstr "顯示名稱／未找到電子郵件"
 
 #. i18n: keyword: E_PASSWORD_RESET_CODE_EXPIRED
 msgid "This password change request has expired. Please make a new request if you still require a new password."
-msgstr "此密碼變更請求已逾期，如果您仍然需要一個新密碼，請發送新的請求。"
+msgstr "此密碼變更請求已過期，如果您仍然需要一個新密碼，請發送新的請求。"
 
 #. i18n: keyword: E_PASSWORD_RESET_CODE_MISMATCH
 msgid "Password code mismatch."
-msgstr "密碼不相符。"
+msgstr "密碼重設驗證碼不相符。"
 
 #. i18n: keyword: E_POST_DATA_STATUS
 msgid "Internal Server Error: The details has been sent to the Klei development team."
-msgstr "內部伺服器錯誤：詳細資訊已發送給 Klei 開發團隊。"
+msgstr "內部伺服器錯誤：詳細資訊已傳送給 Klei 開發團隊。"
 
 #. i18n: keyword: E_NO_SUPPORT_ENTRY
 msgid "There is no information about this event in our system logs."
@@ -2455,19 +2455,19 @@ msgstr "缺少 Twitch 更新權杖，請解除 Twitch 帳號綁定後重新綁�
 
 #. i18n: keyword: E_TWITCH_BAD_REQUEST
 msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
-msgstr "Twitch 拒絕了連接到您 Klei 帳號的請求，這通常是 Twicth 授權伺服器內的暫時性錯誤，請在數分鐘後<a href='/account/twitch/link'>重新嘗試</a>。"
+msgstr "Twitch 拒絕了連接到您 Klei 帳號的請求，這通常是 Twitch 授權伺服器的暫時性問題，請在數分鐘後<a href='/account/twitch/link'>重新嘗試</a>。"
 
 #. i18n: keyword: E_TWITCH_DATA_CONFLICT
 msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
-msgstr "很明顯的，您已經以另一個 Twitch 帳號綁定您的遊戲 ID，請在網頁瀏覽器中開啟一個新的 session（例如使用「無痕式視窗」或「隱私瀏覽模式」）"
+msgstr "看來您已經用另一個 Twitch 帳號綁定了您的遊戲 ID。請在網頁瀏覽器中開啟新的工作階段（例如使用「無痕模式」或「隱私瀏覽模式」），並以另一個 Twitch 帳號登入，前往「設定」頁面中的「連結」，然後中斷與 Klei Entertainment 應用程式的連結。最後，返回此頁面並再次嘗試綁定您的 Twitch 帳號。"
 
 #. i18n: keyword: E_TWITCH_DELETED_SECRET
 msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
-msgstr "Twitch 正發生驗證您的憑證關聯到我們的應用程式的問題，這通常發生在 Twitch 基礎設施中的一個內部服務出現內部伺服器錯誤，請在數分鐘後重新嘗試。"
+msgstr "Twitch 在驗證我們應用程式的相關憑證時發生問題。這通常是因為 Twitch 基礎設施中的某個內部服務發生伺服器錯誤，請在數分鐘後重新嘗試。"
 
 #. i18n: keyword: E_TWITCH_BLACKLISTED
 msgid "The option to link a Twitch account with your Klei account has been removed. If you think this is a mistake, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>please contact us</a>."
-msgstr "已移除將 Twitch 帳號與您的 Klei 帳號連接的選項，如果您認為這是一個錯誤，<a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>請與我們聯繫</a>。"
+msgstr "已移除將 Twitch 帳號與您的 Klei 帳號連接的選項，如果您認為這是一個錯誤，<a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>請與我們聯絡</a>。"
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
@@ -2491,11 +2491,11 @@ msgstr "該遊戲尚未支援其它的伺服器。"
 
 #. i18n: keyword: E_ALREADY_JOINED_BETA
 msgid "Your account is already registered for this beta."
-msgstr "您的帳號已經註冊了 beta 測試。"
+msgstr "您的帳號已經註冊了 Beta 測試。"
 
 #. i18n: keyword: E_NOT_ACTIVE_BETA
 msgid "The beta is not active anymore."
-msgstr "該 beta 測試已不存在。"
+msgstr "該 Beta 測試已結束。"
 
 #. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
 msgid "You must own the base game to participate in this test."
@@ -2503,7 +2503,7 @@ msgstr "您必須擁有遊戲本體才能參與此測試。"
 
 #. i18n: keyword: E_CANNOT_PARSE_FORM
 msgid "Your computer sent incorrect data to the server."
-msgstr "您的電腦向伺服器發送了錯誤的資料。"
+msgstr "您的電腦向伺服器傳送了錯誤的資料。"
 
 #. i18n: keyword: E_CONTEXT_CANCELED
 msgid "The operation was interrupted. Please try again."
@@ -2511,15 +2511,15 @@ msgstr "操作已中斷。請再試一次。"
 
 #. i18n: keyword: E_STEAM_FORBIDDEN
 msgid "Your account has been temporarily blocked by Steam."
-msgstr "您的帳號已暫時被 Steam 禁止。"
+msgstr "您的帳號已暫時被 Steam 封鎖。"
 
 #. i18n: keyword: E_STEAM_INTERNAL_SERVER_ERROR
 msgid "Steam servers are currently offline."
-msgstr "Steam 伺服器當前處於無法服務狀態。"
+msgstr "Steam 伺服器目前處於離線狀態。"
 
 #. i18n: keyword: E_STEAM_INVALID_RETURN_TO
 msgid "Steam redirected you to the incorrect URL, we cannot validate your credentials here. Please clear your web browser cache and cookies, and try to login one more time. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
-msgstr "Steam 將您導向到錯誤的網址，我們目前無法驗證您的證書，請清空您網頁瀏覽器的快取與 Cookie 後重新登入，如果您要更多的協助，請<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯繫支援</a>。"
+msgstr "Steam 將您導向到錯誤的網址，我們目前無法驗證您的憑證，請清空您網頁瀏覽器的快取與 Cookie 後重新登入，如果您需要更多協助，請<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>。"
 
 #. i18n: keyword: E_STEAM_PLAYER_SUMMARY_FORBIDDEN
 msgid "Steam prevented us from showing your profile information."
@@ -2531,7 +2531,7 @@ msgstr "我們無法顯示您的個人資訊，因為您的電腦送出太多請
 
 #. i18n: keyword: E_STEAM_PLAYER_SUMMARY_INTERNAL_SERVER_ERROR
 msgid "Steam servers are unavailable at the moment."
-msgstr "Steam 伺服器當前無法運作。"
+msgstr "Steam 伺服器目前無法使用。"
 
 #. i18n: keyword: E_STEAM_E502_L3
 msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
@@ -2539,23 +2539,23 @@ msgstr "Steam 伺服器目前無法使用。這種情況通常發生在大型特
 
 #. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
 msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
-msgstr "看來您正在使用 Steam 遊戲內瀏覽器查看此網頁，不幸的是，我們網站的一些功能無法在此環境下運作，如果您發生一些問題，請考慮使用 Steam 以外的一般的網頁瀏覽器。"
+msgstr "看來您正在使用 Steam 遊戲內瀏覽器查看此網頁，很抱歉，我們網站的一些功能無法在此環境下運作，如果您發生一些問題，請考慮使用 Steam 以外的一般的網頁瀏覽器。"
 
 #. i18n: keyword: E_OPENID_INVALID_MODE
 msgid "The previous website sent us invalid data. The OpenID “mode” parameter is invalid. Please start the login flow again."
-msgstr "前一個網站送給我們錯誤的資料，OpenID 的「mode」參數是非法的，請重新開始登入流程。"
+msgstr "前一個網站傳送給我們的資料無效，OpenID 的「mode」參數無效，請重新開始登入流程。"
 
 #. i18n: keyword: E_OPENID_INVALID_RETURN_TO
 msgid "The previous website sent us invalid data. The OpenID “return_to” parameter is invalid. Please start the login flow again."
-msgstr "前一個網站送給我們錯誤的資料，OpenID 的「return_to」參數是非法的，請重新開始登入流程。"
+msgstr "前一個網站傳送給我們的資料無效，OpenID 的「return_to」參數無效，請重新開始登入流程。"
 
 #. i18n: keyword: E_OPENID_INVALID_NAMESPACE
 msgid "The previous website sent us invalid data. The OpenID “namespace” parameter is invalid. Please start the login flow again."
-msgstr "前一個網站送給我們錯誤的資料，OpenID 的「namespace」參數是非法的，請重新開始登入流程。"
+msgstr "前一個網站傳送給我們的資料無效，OpenID 的「namespace」參數無效，請重新開始登入流程。"
 
 #. i18n: keyword: E_OPENID_INVALID_SIGNATURE
 msgid "The previous website sent us invalid data. The signature of the verification request is invalid. Please start the login flow again."
-msgstr "前一個網站送給我們錯誤的資料，驗證的簽章請求是非法的，請重新開始登入流程。"
+msgstr "前一個網站傳送給我們的資料無效，驗證請求的簽章無效，請重新開始登入流程。"
 
 #. i18n: keyword: E_OPENID_ACCESS_DENIED
 msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
@@ -2563,19 +2563,19 @@ msgstr "Steam 拒絕了您的登入請求。Steam 伺服器可能處於離線狀
 
 #. i18n: keyword: E_STEAM_ID_IS_MISSING
 msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr "遊戲用戶端無法提供所有我們所需要的授權資訊，請關閉遊戲並再次啟動。"
+msgstr "缺少 Steam 識別碼。遊戲用戶端未提供驗證您帳號所需的所有資訊，請關閉遊戲並重新啟動。"
 
 #. i18n: keyword: E_STEAM_BROKEN_TICKET
 msgid "Steam ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr "遊戲用戶端無法提供所有我們所需要的授權資訊，請關閉遊戲並再次啟動。"
+msgstr "Steam 票證無效。遊戲用戶端未提供驗證您帳號所需的所有資訊，請關閉遊戲並重新啟動。"
 
 #. i18n: keyword: E_RAIL_ID_IS_MISSING
 msgid "Tencent Games identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr "遊戲用戶端無法提供所有我們所需要的授權資訊，請關閉遊戲並再次啟動。"
+msgstr "缺少騰訊遊戲識別碼。遊戲用戶端未提供驗證您帳號所需的所有資訊，請關閉遊戲並重新啟動。"
 
 #. i18n: keyword: E_RAIL_BROKEN_TICKET
 msgid "Tencent Games ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr "遊戲用戶端無法提供所有我們所需要的授權資訊，請關閉遊戲並再次啟動。"
+msgstr "騰訊遊戲票證無效。遊戲用戶端未提供驗證您帳號所需的所有資訊，請關閉遊戲並重新啟動。"
 
 #. i18n: keyword: E_RAIL_EXPIRED_TOKEN
 msgid "The access token has expired. Tencent is asking you to start the process again."
@@ -2623,7 +2623,7 @@ msgstr "Bilibili 伺服器（採用 Tengine）現在無法使用，請在數分�
 
 #. i18n: keyword: E_INVALID_CSRF_TOKEN
 msgid "The form has expired, please go back, reload the page, and try again."
-msgstr "表單已逾期，請回到上一頁，重新整理頁面，然後重試。"
+msgstr "表單已過期，請回到上一頁，重新整理頁面，然後重試。"
 
 #. i18n: keyword: E_INVALID_USER_CONSENT
 msgid "Invalid user consent, you need to read the account deletion instructions very carefully."
@@ -2639,15 +2639,15 @@ msgstr "授權提供者未被偵測到，請確認您的網頁瀏覽器允許此
 
 #. i18n: keyword: E_CLIENT_TOKEN_HAS_EXPIRED
 msgid "Client login token has expired."
-msgstr "用戶端登入 token 已逾期。"
+msgstr "用戶端登入權杖已過期。"
 
 #. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_GAME
 msgid "Client login token was generated for a different game."
-msgstr "用戶端登入 token 是為不同的遊戲產生的。"
+msgstr "用戶端登入權杖是為不同的遊戲產生的。"
 
 #. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports client login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
-msgstr "網頁僅支援用戶端登入 token，您提供的 token 似乎有效，但是它是為完全不同的事物產生的。"
+msgstr "此網頁僅支援用戶端登入權杖。您提供的權杖似乎有效，但它是為完全不同的用途產生的。"
 
 #. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
@@ -2663,7 +2663,7 @@ msgstr "您的 Klei 帳號已與 Twitter 斷開連接，如果您認為仍然連
 
 #. i18n: keyword: E_GOOGLE_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Google. If you believe the connection still exists, please <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>visit your Google profile</a> and disconnect the “Klei Accounts” app manually."
-msgstr "您的 Klei 帳號已與 Google 斷開連接。 如果您認為仍然連接著，請 <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>訪問您的 Google 個人資料</a> 並手動斷開「Klei Accounts」應用程式。"
+msgstr "您的 Klei 帳號已與 Google 斷開連接。如果您認為仍然連接著，請 <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>造訪您的 Google 個人資料</a> 並手動斷開「Klei Accounts」應用程式。"
 
 #. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
 msgid "This Google account has no YouTube channel associated with it."
@@ -2675,7 +2675,7 @@ msgstr "此 Google 帳號未關聯任何 Play 遊戲個人資料。"
 
 #. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
-msgstr "您的 Klei 帳號已與 Facebook 斷開連接。 如果您認為仍然連接著，請 <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>造訪您的 Facebook 個人資料</a> 並手動斷開「Klei Accounts」應用程式。"
+msgstr "您的 Klei 帳號已與 Facebook 斷開連接。如果您認為仍然連接著，請 <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>造訪您的 Facebook 個人資料</a> 並手動斷開「Klei Accounts」應用程式。"
 
 #. i18n: keyword: E_FACEBOOK_IS_UNAVAILABLE
 msgid "Facebook is unavailable right now. To process your request we need to pass some information to Facebook, but it seems their service is offline right now. Please wait a few minutes before trying again."
@@ -2683,15 +2683,15 @@ msgstr "Facebook 當下無法使用，為了處理您的請求我們必須傳送
 
 #. i18n: keyword: E_FACEBOOK_OAUTH_EXCEPTION
 msgid "An unexpected error has occurred on Facebook. Please retry your request later."
-msgstr "一個未預期的錯誤發生在 Facebook，請稍後重新嘗試您的請求。"
+msgstr "Facebook 發生未預期的錯誤，請稍後再重新嘗試您的請求。"
 
 #. i18n: keyword: E_FACEBOOK_CHECKPOINT_BLOCK
 msgid "Facebook stopped the process because there is an error validating access token: The user is enrolled in a blocking, logged-in checkpoint."
-msgstr "Facebook 停止程序，因為發生一個錯誤的驗證存取 token：The user is enrolled in a blocking, logged-in checkpoint."
+msgstr "Facebook 已停止此程序，因為驗證存取權杖時發生錯誤：此使用者已被列入登入檢查點封鎖。"
 
 #. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
 msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
-msgstr "不幸的是，這個我們用來與 Epic Games 通訊的 token 已逾期，您將要必須重新登入來讓系統取得新 token。"
+msgstr "很抱歉，這個我們用來與 Epic Games 通訊的權杖已過期，您必須重新登入來讓系統取得新權杖。"
 
 #. i18n: keyword: E_NOT_ENOUGH_CURRENCY
 msgid "You do not have enough points to claim this item."
@@ -2711,7 +2711,7 @@ msgstr "您使用的此連結是無效的，請檢查此連結的來源並重新
 
 #. i18n: keyword: E_EXPIRED_LINK
 msgid "We're sorry but this reward is no longer active. Please follow us on social media and subscribe to our mailing list to get new rewards as we publish them."
-msgstr "我們很抱歉但此獎勵已不再可用，請追蹤我們的社群媒體，並訂閱我們的郵件列表來取得我們公布在上面的新獎勵。"
+msgstr "很抱歉，此獎勵已經結束。請追蹤我們的社群媒體並訂閱我們的郵件清單，第一時間取得新推出的獎勵。"
 
 #. i18n: keyword: E_DOUBLE_ROLLBACK
 msgid "This transaction has already been rolled back."
@@ -2759,7 +2759,7 @@ msgstr "在 ${weekCountdown} 後結束"
 
 #. i18n: keyword: KleiWeekEnded
 msgid "Week ended"
-msgstr "本周已結束"
+msgstr "本週已結束"
 
 #. i18n: keyword: DropsDescription
 msgid "Earn the currently available drops by playing the respective games throughout the drop period."
@@ -2799,7 +2799,7 @@ msgstr "交易："
 
 #. i18n: keyword: GiftingEventWeek
 msgid "Week"
-msgstr "周"
+msgstr "週"
 
 #. i18n: keyword: GiftingEventGift
 msgid "Gift"
@@ -2875,7 +2875,7 @@ msgstr "以布捲兌換物品"
 
 #. i18n: keyword: TXN_REFUND_PURCHASE
 msgid "Refund Purchase"
-msgstr "退貨"
+msgstr "退款"
 
 #. i18n: keyword: TXN_MARKET_LIST_ITEM
 msgid "Market List Item"
@@ -2887,7 +2887,7 @@ msgstr "市集購買"
 
 #. i18n: keyword: TXN_MARKET_ROLLBACK
 msgid "Market Rollback"
-msgstr "市集退貨"
+msgstr "市集交易復原"
 
 #. i18n: keyword: TXN_ITEM_TRADE_LOSE
 msgid "Item Trade Lose"
@@ -2927,23 +2927,23 @@ msgstr "每日禮物"
 
 #. i18n: keyword: TXN_WEEKLY_GIFT_ITEM
 msgid "Weekly Gift Item"
-msgstr "每周禮物"
+msgstr "每週禮物"
 
 #. i18n: keyword: TXN_PURCHASEBOX_STEAM
 msgid "Shop Chest (Steam)"
-msgstr "Steam 箱子"
+msgstr "商店箱子（Steam）"
 
 #. i18n: keyword: TXN_PURCHASEBOX_TENCENT
 msgid "Shop Chest (Tencent Games)"
-msgstr "騰訊遊戲箱子"
+msgstr "商店箱子（騰訊遊戲）"
 
 #. i18n: keyword: TXN_PURCHASEBOX_CURRENCY
 msgid "Shop Chest (Currency)"
-msgstr "貨幣箱子"
+msgstr "商店箱子（貨幣）"
 
 #. i18n: keyword: TXN_PURCHASEBOX_STEAM_SKINDLC
 msgid "Shop Chest (Steam DLC)"
-msgstr "Steam 箱子 DLC"
+msgstr "商店箱子（Steam DLC）"
 
 #. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
 msgid "Shop Chest (WeGame DLC)"
@@ -3043,7 +3043,7 @@ msgstr "感謝您的投稿與留言。很抱歉，留言長度上限為八十（
 
 #. i18n: keyword: E_FANART_EVENT_USER_BANNED
 msgid "Your previous submission has been banned and you are not allowed to make another submission."
-msgstr "您先前的投稿已遭封禁，您無法再次投稿。"
+msgstr "您先前的投稿已遭封鎖，您無法再次投稿。"
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
@@ -3111,15 +3111,15 @@ msgstr "審核中"
 
 #. i18n: keyword: FanartEventStatusBanned
 msgid "Banned"
-msgstr "已封禁"
+msgstr "已封鎖"
 
 #. i18n: keyword: ReviewEULATitle
 msgid "Review End-User License Agreement and Terms of Service"
-msgstr "檢閱最終用戶許可協議與服務條款"
+msgstr "檢閱終端使用者授權合約與服務條款"
 
 #. i18n: keyword: ReviewEULADescription
 msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
-msgstr "您好，<code>{{.Data.KU}}</code>：<br><br>您的帳號因違反最終用戶許可協議或服務條款而遭到封禁。<br><br>請仔細閱讀，並慎重決定是否要繼續參與我們的社群及遊玩我們的遊戲。"
+msgstr "您好，<code>{{.Data.KU}}</code>：<br><br>您的帳號因違反終端使用者授權合約或服務條款而遭到停權。<br><br>請仔細閱讀，並慎重決定是否要繼續參與我們的社群及遊玩我們的遊戲。"
 
 #. i18n: keyword: ReviewEULAWarning
 msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
@@ -3127,19 +3127,19 @@ msgstr "再次違反服務條款可能導致您的帳號受到額外限制，例
 
 #. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
 msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr "您似乎尚未檢閱最終用戶許可協議與服務條款。請點選各個連結並閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
+msgstr "您似乎尚未檢閱終端使用者授權合約與服務條款。請點選各個連結並閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
 
 #. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
 msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr "您似乎尚未完整檢閱最終用戶許可協議與服務條款。請回到上一頁閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
+msgstr "您似乎尚未完整檢閱終端使用者授權合約與服務條款。請回到上一頁閱讀內容，若您在充分理解後同意服務條款，請勾選核取方塊。"
 
 #. i18n: keyword: E_USER_IS_NOT_BANNED
 msgid "Your account is not banned."
-msgstr "您的帳號未遭封禁。"
+msgstr "您的帳號未遭停權。"
 
 #. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
 msgid "The ban in your account is not reversible."
-msgstr "您帳號的封禁無法解除。"
+msgstr "您帳號的停權無法解除。"
 
 #. i18n: keyword: E_INVALID_GOTO_URL
 msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
@@ -3183,7 +3183,7 @@ msgstr "您已成功提交對 <b>{{ .Data.ReferredCreator }}</b> 的推薦！"
 
 #. i18n: keyword: RecommendCreatorSubmitBtn
 msgid "Submit"
-msgstr "提交"
+msgstr "送出"
 
 #. i18n: keyword: RecommendCreatorDescription
 msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
