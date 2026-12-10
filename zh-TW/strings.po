@@ -2087,7 +2087,7 @@ msgstr "請 <a href='/account/settings'>綁定一個可用的電子郵件至您�
 
 #. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
 msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
-msgstr "此支援系統僅開放給已驗證電子郵件的玩家。請前往「使用者資料」，並在「偏好設定」區塊中找到「驗證」按鈕。"
+msgstr "此支援系統僅開放給已驗證電子郵件的玩家。請前往「使用者資料」，並在「偏好設定」區塊中找到「驗證電子郵件」按鈕。"
 
 #. i18n: keyword: E_ZENDESK_COOLDOWN_TIME
 msgid "You already submitted a support request a few minutes ago. Please wait a few minutes to give us time to reply to you and other users."
