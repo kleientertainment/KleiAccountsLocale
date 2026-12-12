@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: klei-accounts\n"
 "Report-Msgid-Bugs-To: support@kleientertainment.com\n"
 "POT-Creation-Date: 2018-05-24 11:14-0700\n"
-"PO-Revision-Date: 2026-12-12 15:03+0000\n"
+"PO-Revision-Date: 2026-12-12 15:11+0000\n"
 "Last-Translator: ffe111\n"
 "Language-Team: Thai (https://accounts.klei.com/community-translations)\n"
 "Language: th\n"
@@ -1180,7 +1180,7 @@ msgstr ""
 #. i18n: keyword: CreatorRewardRedeem
 #. i18n: keyword: RewardItemReedem
 msgid "Redeem"
-msgstr ""
+msgstr "แลก"
 
 #. i18n: keyword: CreatorCreateRewardLinks
 msgid "Create links"
@@ -1257,7 +1257,7 @@ msgstr ""
 #. i18n: keyword: CreatorRewardCost
 #. i18n: keyword: RewardItemCost
 msgid "Cost"
-msgstr ""
+msgstr "ค่าใช้จ่าย"
 
 #. i18n: keyword: CreatorProgramShortDescription
 msgid "As a content creator, you can apply for the Klei Creator program here."
@@ -1305,167 +1305,167 @@ msgstr ""
 
 #. i18n: keyword: CopyToClipboard
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "คัดลอกไปยังคลิปบอร์ด"
 
 #. i18n: keyword: CopiedToClipboard
 msgid "Copied!"
-msgstr ""
+msgstr "คัดลอกแล้ว!"
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
-msgstr ""
+msgstr "เชื่อมต่อบัญชีแล้ว"
 
 #. i18n: keyword: AccountLinkedTitle
 msgid "Account Linked"
-msgstr ""
+msgstr "เชื่อมโยงบัญชีแล้ว"
 
 #. i18n: keyword: MyGames
 msgid "My Games"
-msgstr ""
+msgstr "เกมของฉัน"
 
 #. i18n: keyword: OtherGames
 msgid "Other Games"
-msgstr ""
+msgstr "เกมอื่น ๆ"
 
 #. i18n: keyword: AvailableOn
 msgid "Available on all these platforms:"
-msgstr ""
+msgstr "เล่นได้บนแพลตฟอร์มต่อไปนี้:"
 
 #. i18n: keyword: GoToWebsite
 msgid "Go to Website"
-msgstr ""
+msgstr "ไปที่เว็บไซต์"
 
 #. i18n: keyword: GetDRMFreeGames
 msgid "Get DRM-free Games"
-msgstr ""
+msgstr "รับเกมแบบไม่มี DRM"
 
 #. i18n: keyword: DRMFreeGameKey
 msgid "DRM Game Key"
-msgstr ""
+msgstr "คีย์เกมแบบ DRM"
 
 #. i18n: keyword: DRMFreeDownload
 msgid "DRM-Free Download"
-msgstr ""
+msgstr "ดาวน์โหลดแบบไม่มี DRM"
 
 #. i18n: keyword: DRMFreeDownloadDescription
 msgid "You can get a DRM-free download of this game. More information <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>here</a>."
-msgstr ""
+msgstr "คุณสามารถดาวน์โหลดเกมนี้ในเวอร์ชันที่ไม่มี DRM ดูข้อมูลเพิ่มเติมได้<a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>ที่นี่</a>"
 
 #. i18n: keyword: E_DRM_KEYS_NO_GAMES
 msgid "Error: You do not seem to own any elegible games."
-msgstr ""
+msgstr "เกิดข้อผิดพลาด: ดูเหมือนว่าคุณไม่มีเกมที่เข้าเงื่อนไข"
 
 #. i18n: keyword: DontStarveTogetherServers
 msgid "Game Servers"
-msgstr ""
+msgstr "เซิร์ฟเวอร์เกม"
 
 #. i18n: keyword: ItemsInventory
 msgid "Items Inventory"
-msgstr ""
+msgstr "คลังไอเทม"
 
 #. i18n: keyword: ItemSingle
 msgid "item"
-msgstr ""
+msgstr "ไอเทม"
 
 #. i18n: keyword: ItemsMultiple
 msgid "items"
-msgstr ""
+msgstr "ไอเทม"
 
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
-msgstr ""
+msgstr "<b>เคล็ดลับการค้นหา:</b> พิมพ์คำค้นตั้งแต่หนึ่งคำขึ้นไปเพื่อหาไอเทมในคลังของเกม เช่น หากต้องการหา <b>Wilson Red Hat</b> ให้พิมพ์ <b>Wilson</b>, <b>Hat</b> หรือ <b>Wilson Hat</b> ลำดับคำมีผลต่อการค้นหา หากพิมพ์ “Hat Wilson” จะไม่พบผลลัพธ์เพราะลำดับคำไม่ตรงกัน <b>กด Enter (Return)</b> เพื่อค้นหา หากต้องการล้างตัวกรอง ให้ลบคำค้นแล้วกด Enter อีกครั้ง"
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
-msgstr ""
+msgstr "บัญชี ${quantityData.platformStr} ที่เชื่อมโยงไว้"
 
 #. i18n: keyword: RemoveDuplicateItems
 msgid "Remove Duplicates"
-msgstr ""
+msgstr "ลบไอเทมซ้ำ"
 
 #. i18n: keyword: RemoveDuplicateItemsConfirmation
 msgid "Are you sure you want to remove all duplicates of this item and only keep one?"
-msgstr ""
+msgstr "ต้องการลบไอเทมชิ้นนี้ที่ซ้ำกันทั้งหมดและเก็บไว้เพียงชิ้นเดียวใช่ไหม?"
 
 #. i18n: keyword: RemoveDuplicateItemsQuantityToRemove
 msgid "Quantity to remove: "
-msgstr ""
+msgstr "จำนวนที่จะลบ: "
 
 #. i18n: keyword: RemoveDuplicateItemsToReceive
 msgid "You'll receive: "
-msgstr ""
+msgstr "คุณจะได้รับ: "
 
 #. i18n: keyword: RemoveDuplicateItemsReceiveNothing
 msgid "Nothing"
-msgstr ""
+msgstr "ไม่ได้รับอะไร"
 
 #. i18n: keyword: RemoveDuplicateItemsSuccess
 msgid "Duplicates Removed!"
-msgstr ""
+msgstr "ลบไอเทมซ้ำแล้ว!"
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_INVENTORY
 msgid "The game you selected does not have items."
-msgstr ""
+msgstr "เกมที่เลือกไม่มีไอเทม"
 
 #. i18n: keyword: PlayerInfo
 msgid "Player Info"
-msgstr ""
+msgstr "ข้อมูลผู้เล่น"
 
 #. i18n: keyword: EnteredARGs
 msgid "Entered ARGs"
-msgstr ""
+msgstr "ARG ที่เข้าร่วม"
 
 #. i18n: keyword: ParticipatedEvents
 msgid "Participated Events"
-msgstr ""
+msgstr "กิจกรรมที่เข้าร่วม"
 
 #. i18n: keyword: Download
 msgid "Download"
-msgstr ""
+msgstr "ดาวน์โหลด"
 
 #. i18n: keyword: GetKey
 msgid "Get Key"
-msgstr ""
+msgstr "รับคีย์"
 
 #. i18n: keyword: Servers
 msgid "Servers"
-msgstr ""
+msgstr "เซิร์ฟเวอร์"
 
 #. i18n: keyword: ServerNameDescription
 msgid "Adding a server here gives you an access token that allows you to run your own dedicated game instance."
-msgstr ""
+msgstr "เมื่อเพิ่มเซิร์ฟเวอร์ที่นี่ คุณจะได้รับโทเคนสำหรับเปิดเซิร์ฟเวอร์เกมแบบเฉพาะของคุณเอง"
 
 #. i18n: keyword: NoServersDescription
 msgid "There are no servers associated to this game for your account."
-msgstr ""
+msgstr "บัญชีของคุณยังไม่มีเซิร์ฟเวอร์สำหรับเกมนี้"
 
 #. i18n: keyword: AddNewServer
 msgid "Add New Server"
-msgstr ""
+msgstr "เพิ่มเซิร์ฟเวอร์ใหม่"
 
 #. i18n: keyword: AddingServer
 msgid "Adding Server…"
-msgstr ""
+msgstr "กำลังเพิ่มเซิร์ฟเวอร์…"
 
 #. i18n: keyword: GameServerWasGenerated
 msgid "The server was successfully created."
-msgstr ""
+msgstr "สร้างเซิร์ฟเวอร์สำเร็จ"
 
 #. i18n: keyword: DeleteGameServer
 msgid "Delete Game Server"
-msgstr ""
+msgstr "ลบเซิร์ฟเวอร์เกม"
 
 #. i18n: keyword: DeleteGameServerConfirmation
 msgid "Are you sure you want to delete this server:"
-msgstr ""
+msgstr "แน่ใจหรือไม่ว่าต้องการลบเซิร์ฟเวอร์นี้:"
 
 #. i18n: keyword: RemoveServer
 msgid "Delete"
-msgstr ""
+msgstr "ลบ"
 
 #. i18n: keyword: ConfigureServerTitle
 msgid "Configure Server"
-msgstr ""
+msgstr "ตั้งค่าเซิร์ฟเวอร์"
 
 #. i18n: keyword: ConfigureServerDescription
 msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
@@ -1473,122 +1473,122 @@ msgstr ""
 
 #. i18n: keyword: ConfigureServerToken
 msgid "Server Token"
-msgstr ""
+msgstr "โทเคนเซิร์ฟเวอร์"
 
 #. i18n: keyword: ConfigureServerGameMode
 msgid "Game Mode"
-msgstr ""
+msgstr "โหมดเกม"
 
 #. i18n: keyword: ConfigureServerSurvival
 #. i18n: keyword: ConfigureServerPlaystyleSurvival
 msgid "Survival"
-msgstr ""
+msgstr "เอาชีวิตรอด"
 
 #. i18n: keyword: ConfigureServerWilderness
 #. i18n: keyword: ConfigureServerPlaystyleWilderness
 msgid "Wilderness"
-msgstr ""
+msgstr "แดนรกร้าง"
 
 #. i18n: keyword: ConfigureServerEndless
 #. i18n: keyword: ConfigureServerPlaystyleEndless
 msgid "Endless"
-msgstr ""
+msgstr "ไม่สิ้นสุด"
 
 #. i18n: keyword: ConfigureServerMaximumPlayers
 msgid "Maximum Players"
-msgstr ""
+msgstr "จำนวนผู้เล่นสูงสุด"
 
 #. i18n: keyword: ConfigureServerPlaystyle
 msgid "Server Playstyle"
-msgstr ""
+msgstr "รูปแบบการเล่นของเซิร์ฟเวอร์"
 
 #. i18n: keyword: ConfigureServerPlaystyleRelaxed
 msgid "Relaxed"
-msgstr ""
+msgstr "เล่นสบาย ๆ"
 
 #. i18n: keyword: ConfigureServerPlaystyleLightsOut
 msgid "Lights Out"
-msgstr ""
+msgstr "มืดสนิท"
 
 #. i18n: keyword: ConfigureServerClusterName
 msgid "Cluster Name"
-msgstr ""
+msgstr "ชื่อคลัสเตอร์"
 
 #. i18n: keyword: ConfigureServerClusterDescription
 msgid "Cluster Description"
-msgstr ""
+msgstr "คำอธิบายคลัสเตอร์"
 
 #. i18n: keyword: ConfigureServerClusterPassword
 msgid "Cluster Password"
-msgstr ""
+msgstr "รหัสผ่านคลัสเตอร์"
 
 #. i18n: keyword: ItemsInventoryTitle
 msgid "Your Items Inventory"
-msgstr ""
+msgstr "คลังไอเทมของคุณ"
 
 #. i18n: keyword: ItemsDialogRarity
 msgid "Rarity:"
-msgstr ""
+msgstr "ความหายาก:"
 
 #. i18n: keyword: ItemsDialogRedeemed
 msgid "Redeemed:"
-msgstr ""
+msgstr "แลกเมื่อ:"
 
 #. i18n: keyword: ItemsFilterRarity
 msgid "Rarity"
-msgstr ""
+msgstr "ความหายาก"
 
 #. i18n: keyword: RollbackDialogConfirmation
 msgid "Are you sure you want to rollback this transaction?"
-msgstr ""
+msgstr "แน่ใจหรือไม่ว่าต้องการย้อนรายการนี้?"
 
 #. i18n: keyword: RollbackDialogNotEnoughCurrency
 msgid "You don't have enough currency for this rollback! You need another"
-msgstr ""
+msgstr "สกุลเงินไม่พอสำหรับย้อนรายการนี้! คุณต้องมีเพิ่มอีก"
 
 #. i18n: keyword: TransactionWillGain
 msgid "You will gain"
-msgstr ""
+msgstr "คุณจะได้รับ"
 
 #. i18n: keyword: TransactionWillLose
 msgid "You will lose"
-msgstr ""
+msgstr "คุณจะเสีย"
 
 #. i18n: keyword: DownloadSettings
 msgid "Download Settings"
-msgstr ""
+msgstr "ดาวน์โหลดการตั้งค่า"
 
 #. i18n: keyword: UpcomingBetasTitle
 msgid "Testing of Upcoming Projects"
-msgstr ""
+msgstr "ทดสอบโปรเจกต์ที่กำลังจะมาถึง"
 
 #. i18n: keyword: UpcomingBetasDescription
 msgid "You can register for testing alpha and beta projects in which you are interested. You will receive an email if you are accepted into one."
-msgstr ""
+msgstr "คุณสามารถสมัครทดสอบโปรเจกต์ระยะอัลฟ่าหรือเบต้าที่สนใจ หากได้รับเลือก เราจะแจ้งให้ทราบทางอีเมล"
 
 #. i18n: keyword: BetaStatus
 msgid "Status:"
-msgstr ""
+msgstr "สถานะ:"
 
 #. i18n: keyword: BetaStartDate
 msgid "Start:"
-msgstr ""
+msgstr "เริ่ม:"
 
 #. i18n: keyword: BetaRegister
 msgid "Register"
-msgstr ""
+msgstr "สมัคร"
 
 #. i18n: keyword: BetaRegistered
 msgid "Registered. We will notify you if you have been selected to participate in this test."
-msgstr ""
+msgstr "สมัครแล้ว หากได้รับเลือกให้เข้าร่วมการทดสอบ เราจะแจ้งให้ทราบ"
 
 #. i18n: keyword: BetaAccepted
 msgid "Accepted"
-msgstr ""
+msgstr "ได้รับเลือกแล้ว"
 
 #. i18n: keyword: BetaRegistrationEnded
 msgid "Registration has ended"
-msgstr ""
+msgstr "ปิดรับสมัครแล้ว"
 
 #. i18n: keyword: CommunityTranslations
 msgid "Translations"
@@ -1729,155 +1729,155 @@ msgstr "ติดตามเราบน YouTube"
 
 #. i18n: keyword: RewardNameTwitter
 msgid "Follow us on Twitter"
-msgstr ""
+msgstr "ติดตามเราบน Twitter"
 
 #. i18n: keyword: RewardNameFacebook
 msgid "Follow us on Facebook"
-msgstr ""
+msgstr "ติดตามเราบน Facebook"
 
 #. i18n: keyword: RewardNameWechat
 msgid "Follow us on WeChat"
-msgstr ""
+msgstr "ติดตามเราบน WeChat"
 
 #. i18n: keyword: RewardNameInstagram
 msgid "Follow us on Instagram"
-msgstr ""
+msgstr "ติดตามเราบน Instagram"
 
 #. i18n: keyword: RewardNameNewsletter
 msgid "Subscribe to our newsletter"
-msgstr ""
+msgstr "สมัครรับจดหมายข่าวของเรา"
 
 #. i18n: keyword: RewardNameMerge
 msgid "Merge Klei Accounts"
-msgstr ""
+msgstr "รวมบัญชี Klei"
 
 #. i18n: keyword: RewardNameRedeemableCode
 msgid "Redeemable Code"
-msgstr ""
+msgstr "รหัสสำหรับแลกรางวัล"
 
 #. i18n: keyword: RewardMessageFacebook
 msgid "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>Follow us on Facebook</a> to claim this reward."
-msgstr ""
+msgstr "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>ติดตามเราบน Facebook</a>เพื่อรับรางวัลนี้"
 
 #. i18n: keyword: RewardMessageInstagram
 msgid "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>Follow us on Instagram</a> to claim this reward."
-msgstr ""
+msgstr "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>ติดตามเราบน Instagram</a>เพื่อรับรางวัลนี้"
 
 #. i18n: keyword: RewardMessageNewsletter
 msgid "<a href='/account/settings#marketing-options' target='_blank'>Subscribe to our newsletter</a> to claim this reward."
-msgstr ""
+msgstr "<a href='/account/settings#marketing-options' target='_blank'>สมัครรับจดหมายข่าวของเรา</a>เพื่อรับรางวัลนี้"
 
 #. i18n: keyword: RewardMessagMissingEmail
 msgid "<a href='/account/settings' target='_blank'>Set your email address</a> to claim this reward."
-msgstr ""
+msgstr "<a href='/account/settings' target='_blank'>ระบุที่อยู่อีเมลของคุณ</a>เพื่อรับรางวัลนี้"
 
 #. i18n: keyword: RewardMessageMerge
 msgid "<a href='/account/merge' target='_blank'>Merge an account</a> to claim this reward."
-msgstr ""
+msgstr "<a href='/account/merge' target='_blank'>รวมบัญชี</a>เพื่อรับรางวัลนี้"
 
 #. i18n: keyword: RewardItemReskins
 msgid "Reskins: ${reward.reskins}"
-msgstr ""
+msgstr "สกินทางเลือก: ${reward.reskins}"
 
 #. i18n: keyword: RewardSouvenirReskins
 msgid "Reskins: ${souvenir.reskins}"
-msgstr ""
+msgstr "สกินทางเลือก: ${souvenir.reskins}"
 
 #. i18n: keyword: RewardLinkResultName
 msgid "Reward name:"
-msgstr ""
+msgstr "ชื่อรางวัล:"
 
 #. i18n: keyword: RewardLinkClaimedOn
 msgid "Claimed on:"
-msgstr ""
+msgstr "รับเมื่อ:"
 
 #. i18n: keyword: RewardLinkResultTitle
 msgid "Reward Link"
-msgstr ""
+msgstr "ลิงก์รับรางวัล"
 
 #. i18n: keyword: RewardLinkClaimSuccess
 msgid "Reward Link Claimed!"
-msgstr ""
+msgstr "รับรางวัลจากลิงก์แล้ว!"
 
 #. i18n: keyword: RewardLinkAlreadyClaimed
 msgid "Reward Link Already Claimed!"
-msgstr ""
+msgstr "ลิงก์นี้ถูกรับรางวัลไปแล้ว!"
 
 #. i18n: keyword: RewardLinkResultDescriptionPoints
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
-msgstr ""
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้ มูลค่า <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b></p><p>ยอดคงเหลือของคุณจะอัปเดตทันที ดูการเปลี่ยนแปลงยอดในบัญชีได้ที่หน้าประวัติธุรกรรม</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionSpools
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
-msgstr ""
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้ มูลค่า <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b></p><p>คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป ดูการเปลี่ยนแปลงยอดในบัญชีได้ที่หน้าประวัติธุรกรรม</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionItem
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild for <b>{{.Data.ItemName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account inventory.</p>"
-msgstr ""
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลสำหรับ <b>{{.Data.ItemName}}</b></p><p>คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป ดูการเปลี่ยนแปลงในคลังไอเทมได้ที่หน้าประวัติธุรกรรม</p>"
 
 #. i18n: keyword: RewardLinkResultDescriptionDefault
 msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.</p><p>Please refer to the \"User Transactions\" page to understand how this operation affected your account.</p>"
-msgstr ""
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้</p><p>ดูว่ารายการนี้ส่งผลอย่างไรต่อบัญชีของคุณได้ที่หน้าประวัติธุรกรรม</p>"
 
 #. i18n: keyword: CreatorRewardLinkDescription
 msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>."
-msgstr ""
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์จากครีเอเตอร์ <b>{{.Data.RewardLink.AmbassadorName}}</b> สำหรับกิจกรรมแจกของรางวัล <b>{{.Data.RewardLink.GiveawayName}}</b>"
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
 msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
-msgstr ""
+msgstr "ลิงก์นี้จะหมดอายุในอีก <b>${expiryDays} วัน</b> (${expiryDate})"
 
 #. i18n: keyword: CreatorRewardLinkExpiryHours
 msgid "This link will expire in <b>${expiryHours} hours</b>."
-msgstr ""
+msgstr "ลิงก์นี้จะหมดอายุในอีก <b>${expiryHours} ชั่วโมง</b>"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
 msgid "You are currently logged in as <b>${profile.name}</b>."
-msgstr ""
+msgstr "ขณะนี้คุณเข้าสู่ระบบด้วยบัญชี <b>${profile.name}</b>"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation2
 msgid "If you would like to redeem this reward to a different account, please log in to that account first."
-msgstr ""
+msgstr "หากต้องการแลกรางวัลนี้เข้าบัญชีอื่น ให้เข้าสู่ระบบด้วยบัญชีนั้นก่อน"
 
 #. i18n: keyword: CreatorRewardLinkClaim
 msgid "Claim as <b>${profile.name}</b>"
-msgstr ""
+msgstr "รับรางวัลด้วยบัญชี <b>${profile.name}</b>"
 
 #. i18n: keyword: Claiming
 msgid "Claiming..."
-msgstr ""
+msgstr "กำลังรับรางวัล…"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccess
 msgid "You've successfully redeemed this creator link!"
-msgstr ""
+msgstr "แลกรางวัลจากลิงก์ครีเอเตอร์สำเร็จ!"
 
 #. i18n: keyword: CreatorRewardLinkRedeemBalanceWillUpdate
 msgid "Your balance will immediately update."
-msgstr ""
+msgstr "ยอดคงเหลือของคุณจะอัปเดตทันที"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessFindItIngame
 msgid "You will find this reward in-game next time you play."
-msgstr ""
+msgstr "คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessTransactionExplanation
 msgid "Please refer to the \"User Transactions\" page to understand how this operation affected your account."
-msgstr ""
+msgstr "ดูว่ารายการนี้ส่งผลอย่างไรต่อบัญชีของคุณได้ที่หน้าประวัติธุรกรรม"
 
 #. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
 msgid "An email has been sent to <b>${profile.email}</b> with your code."
-msgstr ""
+msgstr "เราส่งรหัสของคุณไปยังอีเมล <b>${profile.email}</b> แล้ว"
 
 #. i18n: keyword: E_INVALID_REFERRER
 msgid "Oops, it looks like this link has been accessed from the wrong location."
-msgstr ""
+msgstr "ดูเหมือนว่าลิงก์นี้ถูกเปิดจากตำแหน่งที่ไม่ถูกต้อง"
 
 #. i18n: keyword: E_TRANSACTION_REPLAY
 msgid "Whoa! It looks like you already clicked this link before. You can only redeem this reward once."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณเคยกดลิงก์นี้แล้ว คุณแลกรางวัลนี้ได้เพียงครั้งเดียว"
 
 #. i18n: keyword: GiftRedemptionTitle
 msgid "Gift Redemption"
-msgstr ""
+msgstr "แลกของขวัญ"
 
 #. i18n: keyword: GiftRedemptionDescription
 msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
@@ -1885,11 +1885,11 @@ msgstr ""
 
 #. i18n: keyword: GiftRedemptionGoToValidation
 msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
-msgstr ""
+msgstr "หากต้องการตรวจสอบรหัสโดยยังไม่แลก ให้ไปที่<a href='/account/validate-gift'>หน้าตรวจสอบรหัสของขวัญ</a>"
 
 #. i18n: keyword: GiftCodeLabel
 msgid "Enter Your Code"
-msgstr ""
+msgstr "ป้อนรหัสของคุณ"
 
 #. i18n: keyword: GiftRedemptionSuccess
 msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
@@ -1897,39 +1897,39 @@ msgstr ""
 
 #. i18n: keyword: GiftRedemptionAgainButton
 msgid "Click here to redeem another gift"
-msgstr ""
+msgstr "กดที่นี่เพื่อแลกของขวัญอีกชิ้น"
 
 #. i18n: keyword: ValidateGiftTitle
 msgid "Gift Code Validation"
-msgstr ""
+msgstr "ตรวจสอบรหัสของขวัญ"
 
 #. i18n: keyword: ValidateGiftDescription
 msgid "Use this page to check if your gift code is valid and has not been redeemed yet. This will NOT redeem the gift code. "
-msgstr ""
+msgstr "ใช้หน้านี้เพื่อตรวจสอบว่ารหัสของขวัญใช้ได้และยังไม่ถูกแลก การตรวจสอบจะไม่แลกรหัสของขวัญ "
 
 #. i18n: keyword: ValidateGiftSubmitButton
 msgid "Validate Code"
-msgstr ""
+msgstr "ตรวจสอบรหัส"
 
 #. i18n: keyword: ValidateGiftAgainButton
 msgid "Click here to validate another code"
-msgstr ""
+msgstr "กดที่นี่เพื่อตรวจสอบรหัสอื่น"
 
 #. i18n: keyword: ValidateGiftInvalid
 msgid "<b>\"{{ .Data.Code }}\"</b> is not a valid code."
-msgstr ""
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ไม่ถูกต้อง"
 
 #. i18n: keyword: ValidateGiftRedeemed
 msgid "<b>\"{{ .Data.Code }}\"</b> has already been redeemed."
-msgstr ""
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ถูกแลกไปแล้ว"
 
 #. i18n: keyword: ValidateGiftValid
 msgid "<b>\"{{ .Data.Code }}\"</b> is a valid code and has not been redeemed yet."
-msgstr ""
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ใช้ได้และยังไม่ถูกแลก"
 
 #. i18n: keyword: ViewTransactionsPage
 msgid "You can view all of your recent transactions <a href=\"/account/transactions\">here</a>."
-msgstr ""
+msgstr "คุณดูธุรกรรมล่าสุดทั้งหมดของคุณได้<a href=\"/account/transactions\">ที่นี่</a>"
 
 #. i18n: keyword: LP_STEAM_Username
 msgid "Steam username"
@@ -1977,19 +1977,19 @@ msgstr ""
 
 #. i18n: keyword: E_INVALID_CODE
 msgid "Item key or gift code is invalid."
-msgstr ""
+msgstr "คีย์ไอเทมหรือรหัสของขวัญไม่ถูกต้อง"
 
 #. i18n: keyword: E_ALREADY_USED
 msgid "Item key or gift code has already been used."
-msgstr ""
+msgstr "คีย์ไอเทมหรือรหัสของขวัญถูกใช้ไปแล้ว"
 
 #. i18n: keyword: E_INVALID_PLATFORM
 msgid "The token used to redeem the gift code does not support the gaming platform you selected."
-msgstr ""
+msgstr "โทเคนที่ใช้แลกรหัสของขวัญไม่รองรับแพลตฟอร์มเกมที่คุณเลือก"
 
 #. i18n: keyword: E_INVALID_TOKENTYPE
 msgid "The token used to redeem the gift code has a different purpose."
-msgstr ""
+msgstr "โทเคนที่ใช้แลกรหัสของขวัญนี้มีไว้สำหรับการใช้งานประเภทอื่น"
 
 #. i18n: keyword: Facebook
 msgid "Facebook"
@@ -2206,27 +2206,27 @@ msgstr ""
 
 #. i18n: keyword: E_REWARD_REPLAYED
 msgid "This reward has already been claimed, your balances have been updated!"
-msgstr ""
+msgstr "รางวัลนี้ถูกรับไปแล้ว ยอดคงเหลือของคุณได้รับการอัปเดตแล้ว!"
 
 #. i18n: keyword: E_REWARD_LINK_INVALID
 msgid "This link doesn't exist. Please check that you have copied it correctly."
-msgstr ""
+msgstr "ไม่พบลิงก์นี้ กรุณาตรวจสอบว่าคัดลอกลิงก์มาถูกต้อง"
 
 #. i18n: keyword: E_REWARD_LINK_EXPIRED
 msgid "Sorry, this link has expired."
-msgstr ""
+msgstr "ขออภัย ลิงก์นี้หมดอายุแล้ว"
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED
 msgid "Sorry, this link was already claimed."
-msgstr ""
+msgstr "ขออภัย มีผู้รับรางวัลจากลิงก์นี้ไปแล้ว"
 
 #. i18n: keyword: E_REWARD_LINK_CLAIMED_BY_YOU
 msgid "Whoa! It looks like you already clicked this link before. You can only redeem it once."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณเคยกดลิงก์นี้แล้ว คุณใช้ลิงก์นี้แลกรางวัลได้เพียงครั้งเดียว"
 
 #. i18n: keyword: E_REWARD_LINK_REDEEM_FAIL
 msgid "You've claimed this link but we ran into an error while trying to give you the reward. Please try this link again in a few seconds."
-msgstr ""
+msgstr "คุณกดรับรางวัลจากลิงก์นี้แล้ว แต่เกิดข้อผิดพลาดระหว่างมอบรางวัล กรุณารอสักครู่แล้วเปิดลิงก์นี้อีกครั้ง"
 
 #. i18n: keyword: E_INTERNAL_SERVER_ERROR
 msgid "Internal server error, try again in a few seconds."
@@ -2686,11 +2686,11 @@ msgstr ""
 
 #. i18n: keyword: E_DOUBLE_ROLLBACK
 msgid "This transaction has already been rolled back."
-msgstr ""
+msgstr "รายการนี้ถูกย้อนแล้ว"
 
 #. i18n: keyword: E_UNSUPPORTED_FOR_ROLLBACK
 msgid "This transaction cannot be rolled back."
-msgstr ""
+msgstr "ย้อนรายการนี้ไม่ได้"
 
 #. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
 msgid "You currently do not meet the requirements for application to the Creator Program."
@@ -2738,11 +2738,11 @@ msgstr ""
 
 #. i18n: keyword: UserTransactions
 msgid "User Transactions"
-msgstr ""
+msgstr "ประวัติธุรกรรม"
 
 #. i18n: keyword: UserTransactionsDescription
 msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
-msgstr ""
+msgstr "ด้านล่างแสดงธุรกรรมของบัญชีคุณในช่วงหนึ่งปีที่ผ่านมา โดยเริ่มจากรายการล่าสุด<br>เวลาที่แสดงเป็น UTC ไม่ใช่เวลาท้องถิ่นของคุณ"
 
 #. i18n: keyword: PlatformName
 msgid "Platform Name"
@@ -2754,19 +2754,19 @@ msgstr ""
 
 #. i18n: keyword: AllTransactions
 msgid "All Transactions"
-msgstr ""
+msgstr "ธุรกรรมทั้งหมด"
 
 #. i18n: keyword: ThereAreNoTransactions
 msgid "There are no transactions."
-msgstr ""
+msgstr "ไม่มีธุรกรรม"
 
 #. i18n: keyword: TransactionRollback
 msgid "Rollback"
-msgstr ""
+msgstr "ย้อนรายการ"
 
 #. i18n: keyword: TransactionTraded
 msgid "Traded:"
-msgstr ""
+msgstr "แลกไป:"
 
 #. i18n: keyword: GiftingEventWeek
 msgid "Week"
@@ -2778,175 +2778,175 @@ msgstr ""
 
 #. i18n: keyword: CurrentBalanceForSpools
 msgid "Current Spools Balance"
-msgstr ""
+msgstr "ยอด Spools คงเหลือ"
 
 #. i18n: keyword: CurrentBalanceForPoints
 msgid "Current Points Balance"
-msgstr ""
+msgstr "ยอดคะแนนคงเหลือ"
 
 #. i18n: keyword: NewBalance
 msgid "New Balance:"
-msgstr ""
+msgstr "ยอดคงเหลือใหม่:"
 
 #. i18n: keyword: TXN_NOT_SUPPORTED
 msgid "Transaction Not Supported"
-msgstr ""
+msgstr "ไม่รองรับธุรกรรมนี้"
 
 #. i18n: keyword: TXN_CREATE_AN_ITEM
 msgid "Create An Item"
-msgstr ""
+msgstr "สร้างไอเทม"
 
 #. i18n: keyword: TXN_INVENTORY_MERGE
 msgid "Account Merge"
-msgstr ""
+msgstr "รวมบัญชี"
 
 #. i18n: keyword: TXN_LINK_FOR_SPOOLS
 msgid "Link For Spools"
-msgstr ""
+msgstr "รับ Spools ผ่านลิงก์"
 
 #. i18n: keyword: TXN_LINK_FOR_POINTS
 msgid "Link For Points"
-msgstr ""
+msgstr "รับคะแนนผ่านลิงก์"
 
 #. i18n: keyword: TXN_LINK_FOR_ITEM
 msgid "Link For Item"
-msgstr ""
+msgstr "รับไอเทมผ่านลิงก์"
 
 #. i18n: keyword: TXN_CREATOR_LINK
 msgid "Creator Link"
-msgstr ""
+msgstr "ลิงก์ครีเอเตอร์"
 
 #. i18n: keyword: TXN_QUEST_FOR_SPOOLS
 msgid "Quest For Spools"
-msgstr ""
+msgstr "รับ Spools จากภารกิจ"
 
 #. i18n: keyword: TXN_QUEST_FOR_POINTS
 msgid "Quest For Points"
-msgstr ""
+msgstr "รับคะแนนจากภารกิจ"
 
 #. i18n: keyword: TXN_QUEST_FOR_BOLTS
 msgid "Quest For Bolts"
-msgstr ""
+msgstr "รับ Bolts of Cloth จากภารกิจ"
 
 #. i18n: keyword: TXN_SPOOLS_FOR_ITEM
 msgid "Spools For Item"
-msgstr ""
+msgstr "ใช้ Spools แลกไอเทม"
 
 #. i18n: keyword: TXN_FILAMENT_FOR_ITEM
 msgid "Filament For Item"
-msgstr ""
+msgstr "ใช้ Filament แลกไอเทม"
 
 #. i18n: keyword: TXN_POINTS_FOR_ITEM
 msgid "Points For Item"
-msgstr ""
+msgstr "ใช้คะแนนแลกไอเทม"
 
 #. i18n: keyword: TXN_BOLTS_FOR_ITEM
 msgid "Bolts For Item"
-msgstr ""
+msgstr "ใช้ Bolts of Cloth แลกไอเทม"
 
 #. i18n: keyword: TXN_REFUND_PURCHASE
 msgid "Refund Purchase"
-msgstr ""
+msgstr "คืนเงินค่าซื้อ"
 
 #. i18n: keyword: TXN_MARKET_LIST_ITEM
 msgid "Market List Item"
-msgstr ""
+msgstr "ลงขายไอเทมในตลาด"
 
 #. i18n: keyword: TXN_MARKET_PURCHASE
 msgid "Market Purchase"
-msgstr ""
+msgstr "ซื้อจากตลาด"
 
 #. i18n: keyword: TXN_MARKET_ROLLBACK
 msgid "Market Rollback"
-msgstr ""
+msgstr "ย้อนรายการในตลาด"
 
 #. i18n: keyword: TXN_ITEM_TRADE_LOSE
 msgid "Item Trade Lose"
-msgstr ""
+msgstr "เสียไอเทมจากการแลกเปลี่ยน"
 
 #. i18n: keyword: TXN_ITEM_TRADE_GAIN
 msgid "Item Trade Gain"
-msgstr ""
+msgstr "ได้รับไอเทมจากการแลกเปลี่ยน"
 
 #. i18n: keyword: TXN_ITEM_FOR_SPOOLS
 msgid "Item For Spools"
-msgstr ""
+msgstr "ใช้ไอเทมแลก Spools"
 
 #. i18n: keyword: TXN_ITEM_FOR_FILAMENT
 msgid "Item For Filament"
-msgstr ""
+msgstr "ใช้ไอเทมแลก Filament"
 
 #. i18n: keyword: TXN_ITEM_FOR_POINTS
 msgid "Item For Points"
-msgstr ""
+msgstr "ใช้ไอเทมแลกคะแนน"
 
 #. i18n: keyword: TXN_TWITCH_ITEM_DROP
 msgid "Twitch Item Drop"
-msgstr ""
+msgstr "ไอเทมดรอปจาก Twitch"
 
 #. i18n: keyword: TXN_DOUYU_ITEM_DROP
 msgid "Douyu Item Drop"
-msgstr ""
+msgstr "ไอเทมดรอปจาก Douyu"
 
 #. i18n: keyword: TXN_BILIBILI_ITEM_DROP
 msgid "Bilibili Item Drop"
-msgstr ""
+msgstr "ไอเทมดรอปจาก Bilibili"
 
 #. i18n: keyword: TXN_DAILY_GIFT_ITEM
 msgid "Daily Gift Item"
-msgstr ""
+msgstr "ไอเทมของขวัญรายวัน"
 
 #. i18n: keyword: TXN_WEEKLY_GIFT_ITEM
 msgid "Weekly Gift Item"
-msgstr ""
+msgstr "ไอเทมของขวัญรายสัปดาห์"
 
 #. i18n: keyword: TXN_PURCHASEBOX_STEAM
 msgid "Shop Chest (Steam)"
-msgstr ""
+msgstr "หีบจากร้านค้า (Steam)"
 
 #. i18n: keyword: TXN_PURCHASEBOX_TENCENT
 msgid "Shop Chest (Tencent Games)"
-msgstr ""
+msgstr "หีบจากร้านค้า (Tencent Games)"
 
 #. i18n: keyword: TXN_PURCHASEBOX_CURRENCY
 msgid "Shop Chest (Currency)"
-msgstr ""
+msgstr "หีบจากร้านค้า (สกุลเงินในเกม)"
 
 #. i18n: keyword: TXN_PURCHASEBOX_STEAM_SKINDLC
 msgid "Shop Chest (Steam DLC)"
-msgstr ""
+msgstr "หีบจากร้านค้า (Steam DLC)"
 
 #. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
 msgid "Shop Chest (WeGame DLC)"
-msgstr ""
+msgstr "หีบจากร้านค้า (WeGame DLC)"
 
 #. i18n: keyword: TXN_CURRENCY_EXCHANGE
 msgid "Currency Exchange"
-msgstr ""
+msgstr "แลกเปลี่ยนสกุลเงิน"
 
 #. i18n: keyword: TXN_CONSUME_REDEEMABLE_CODE
 msgid "Consume Redeemable Code"
-msgstr ""
+msgstr "ใช้รหัสแลกรางวัล"
 
 #. i18n: keyword: TXN_SUPPORT_ISSUED_CURRENCY
 msgid "Klei Support Issued Currency"
-msgstr ""
+msgstr "สกุลเงินที่ฝ่ายช่วยเหลือ Klei มอบให้"
 
 #. i18n: keyword: TXN_SUPPORT_ISSUED_ITEM
 msgid "Klei Support Issued Item"
-msgstr ""
+msgstr "ไอเทมที่ฝ่ายช่วยเหลือ Klei มอบให้"
 
 #. i18n: keyword: TXN_LORE_INTERACTION
 msgid "Lore Interaction"
-msgstr ""
+msgstr "โต้ตอบกับเนื้อเรื่อง"
 
 #. i18n: keyword: TXN_TRADE_INN
 msgid "Trade Inn"
-msgstr ""
+msgstr "แลกไอเทมที่ Trade Inn"
 
 #. i18n: keyword: TXN_UNLOCK_ITEM
 msgid "Unlock Item"
-msgstr ""
+msgstr "ปลดล็อกไอเทม"
 
 #. i18n: keyword: Marketable
 msgid "Marketable"
@@ -2970,15 +2970,15 @@ msgstr ""
 
 #. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
 msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
-msgstr ""
+msgstr "Bolts of Cloth ไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
 
 #. i18n: keyword: E_INSUFFICIENT_SPOOLS_BALANCE
 msgid "Insufficient Spools Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Spools to proceed with this operation."
-msgstr ""
+msgstr "Spools ไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
 
 #. i18n: keyword: E_INSUFFICIENT_POINTS_BALANCE
 msgid "Insufficient Points Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Points to proceed with this operation."
-msgstr ""
+msgstr "คะแนนไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
 
 #. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
 msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
