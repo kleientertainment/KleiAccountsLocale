@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: klei-accounts\n"
 "Report-Msgid-Bugs-To: support@kleientertainment.com\n"
 "POT-Creation-Date: 2018-05-24 11:14-0700\n"
-"PO-Revision-Date: 2026-12-12 17:06+0000\n"
+"PO-Revision-Date: 2026-12-12 17:23+0000\n"
 "Last-Translator: ffe111\n"
 "Language-Team: Thai (https://accounts.klei.com/community-translations)\n"
 "Language: th\n"
@@ -1933,27 +1933,27 @@ msgstr "คุณดูธุรกรรมล่าสุดทั้งหม
 
 #. i18n: keyword: LP_STEAM_Username
 msgid "Steam username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ Steam"
 
 #. i18n: keyword: LP_EPIC_Username
 msgid "Epic Games username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ Epic Games"
 
 #. i18n: keyword: LP_XBL_Username
 msgid "Xbox Network username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ Xbox Network"
 
 #. i18n: keyword: LP_RAIL_Username
 msgid "WeGame username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ WeGame"
 
 #. i18n: keyword: LP_NINTENDO_Username
 msgid "Nintendo username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ Nintendo"
 
 #. i18n: keyword: LP_NETFLIX_Username
 msgid "Netflix username"
-msgstr ""
+msgstr "ชื่อผู้ใช้ Netflix"
 
 #. i18n: keyword: MergeFailedTitle
 msgid "Account Merging Failed"
@@ -2422,39 +2422,39 @@ msgstr "วันเกิดไม่ถูกต้อง กรุณาใ�
 
 #. i18n: keyword: E_TWITCH_NO_REFRESH_TOKEN
 msgid "Twitch refresh token is missing, please unlink and re-link your Twitch account and try again."
-msgstr ""
+msgstr "ไม่พบรีเฟรชโทเคนของ Twitch กรุณายกเลิกการเชื่อมโยงบัญชี Twitch แล้วเชื่อมโยงใหม่ก่อนลองอีกครั้ง"
 
 #. i18n: keyword: E_TWITCH_BAD_REQUEST
 msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
-msgstr ""
+msgstr "Twitch ปฏิเสธคำขอเชื่อมต่อบัญชี Klei ของคุณ โดยทั่วไปเกิดจากปัญหาชั่วคราวที่เซิร์ฟเวอร์ยืนยันตัวตนของ Twitch กรุณารอสักครู่แล้ว<a href='/account/twitch/link'>ลองอีกครั้ง</a>"
 
 #. i18n: keyword: E_TWITCH_DATA_CONFLICT
 msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
-msgstr ""
+msgstr "ดูเหมือนว่ารหัสในเกมของคุณเชื่อมต่อกับบัญชี Twitch อีกบัญชีอยู่แล้ว ให้เปิดเซสชันใหม่ในเบราว์เซอร์ (เช่น ใช้โหมดไม่ระบุตัวตนหรือโหมดส่วนตัว) แล้วเข้าสู่ระบบด้วยบัญชี Twitch อีกบัญชีนั้น ไปที่ “การตั้งค่า” แล้วเลือก “การเชื่อมต่อ” จากนั้นยกเลิกการเชื่อมต่อแอป “Klei Entertainment” สุดท้ายให้กลับมาที่หน้านี้แล้วลองเชื่อมต่อบัญชี Twitch อีกครั้ง"
 
 #. i18n: keyword: E_TWITCH_DELETED_SECRET
 msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
-msgstr ""
+msgstr "Twitch ตรวจสอบข้อมูลยืนยันตัวตนของแอปเราไม่ได้ โดยทั่วไปเกิดจากข้อผิดพลาดของบริการภายใน Twitch กรุณารอสักครู่แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_TWITCH_BLACKLISTED
 msgid "The option to link a Twitch account with your Klei account has been removed. If you think this is a mistake, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>please contact us</a>."
-msgstr ""
+msgstr "ตัวเลือกเชื่อมโยงบัญชี Twitch กับบัญชี Klei ของคุณถูกนำออกแล้ว หากคิดว่าเกิดข้อผิดพลาด กรุณา<a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>ติดต่อเรา</a>"
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Twitch อยู่แล้ว"
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Twitch แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Twitch ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
 
 #. i18n: keyword: E_TWITCH_INTERNAL_SERVER_ERROR
 msgid "Twitch servers are having problems processing this operation. Please wait a few minutes and try again."
-msgstr ""
+msgstr "เซิร์ฟเวอร์ Twitch มีปัญหาในการดำเนินการนี้ กรุณารอสักครู่แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
 msgid "Your Twitch account is already linked with a Klei User ID."
-msgstr ""
+msgstr "บัญชี Twitch ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
@@ -2482,115 +2482,115 @@ msgstr ""
 
 #. i18n: keyword: E_STEAM_FORBIDDEN
 msgid "Your account has been temporarily blocked by Steam."
-msgstr ""
+msgstr "Steam ระงับบัญชีของคุณชั่วคราว"
 
 #. i18n: keyword: E_STEAM_INTERNAL_SERVER_ERROR
 msgid "Steam servers are currently offline."
-msgstr ""
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ออฟไลน์"
 
 #. i18n: keyword: E_STEAM_INVALID_RETURN_TO
 msgid "Steam redirected you to the incorrect URL, we cannot validate your credentials here. Please clear your web browser cache and cookies, and try to login one more time. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
-msgstr ""
+msgstr "Steam พาคุณไปยัง URL ที่ไม่ถูกต้อง เราจึงตรวจสอบข้อมูลเข้าสู่ระบบในหน้านี้ไม่ได้ กรุณาล้างแคชและคุกกี้ของเบราว์เซอร์ แล้วลองเข้าสู่ระบบอีกครั้ง หากต้องการความช่วยเหลือเพิ่มเติม กรุณา<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>ติดต่อฝ่ายช่วยเหลือ</a>"
 
 #. i18n: keyword: E_STEAM_PLAYER_SUMMARY_FORBIDDEN
 msgid "Steam prevented us from showing your profile information."
-msgstr ""
+msgstr "Steam ไม่อนุญาตให้เราแสดงข้อมูลโปรไฟล์ของคุณ"
 
 #. i18n: keyword: E_STEAM_PLAYER_SUMMARY_TOO_MANY_REQUESTS
 msgid "We are unable to show your profile information because your computer is sending too many requests to Steam."
-msgstr ""
+msgstr "เราแสดงข้อมูลโปรไฟล์ไม่ได้ เนื่องจากคอมพิวเตอร์ของคุณส่งคำขอไปยัง Steam มากเกินไป"
 
 #. i18n: keyword: E_STEAM_PLAYER_SUMMARY_INTERNAL_SERVER_ERROR
 msgid "Steam servers are unavailable at the moment."
-msgstr ""
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ไม่พร้อมใช้งาน"
 
 #. i18n: keyword: E_STEAM_E502_L3
 msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
-msgstr ""
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ไม่พร้อมใช้งาน ปัญหานี้มักเกิดในหนึ่งถึงสองชั่วโมงแรกหลังเริ่มโปรโมชันลดราคาครั้งใหญ่ หากต้องการความช่วยเหลือเพิ่มเติม กรุณาติดต่อฝ่ายช่วยเหลือของ Steam"
 
 #. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
 msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณกำลังเปิดหน้านี้ผ่านเบราว์เซอร์ในเกมของ Steam ฟีเจอร์บางอย่างของเว็บไซต์อาจทำงานได้ไม่ดีนักในเบราว์เซอร์นี้ หากพบปัญหา กรุณาลองใช้เว็บเบราว์เซอร์ทั่วไปนอก Steam"
 
 #. i18n: keyword: E_OPENID_INVALID_MODE
 msgid "The previous website sent us invalid data. The OpenID “mode” parameter is invalid. Please start the login flow again."
-msgstr ""
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “mode” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
 
 #. i18n: keyword: E_OPENID_INVALID_RETURN_TO
 msgid "The previous website sent us invalid data. The OpenID “return_to” parameter is invalid. Please start the login flow again."
-msgstr ""
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “return_to” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
 
 #. i18n: keyword: E_OPENID_INVALID_NAMESPACE
 msgid "The previous website sent us invalid data. The OpenID “namespace” parameter is invalid. Please start the login flow again."
-msgstr ""
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “namespace” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
 
 #. i18n: keyword: E_OPENID_INVALID_SIGNATURE
 msgid "The previous website sent us invalid data. The signature of the verification request is invalid. Please start the login flow again."
-msgstr ""
+msgstr "ลายเซ็นของคำขอยืนยันตัวตนไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
 
 #. i18n: keyword: E_OPENID_ACCESS_DENIED
 msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
-msgstr ""
+msgstr "Steam ปฏิเสธการเข้าสู่ระบบของคุณ เซิร์ฟเวอร์ Steam อาจออฟไลน์ ซึ่งมักส่งผลต่อการสื่อสารระหว่าง Klei Entertainment กับ Steam กรุณารอสักครู่แล้วลองอีกครั้ง หากยังพบปัญหา คุณสามารถ<a href='https://support.klei.com/'>ติดต่อฝ่ายช่วยเหลือของเรา</a>ได้"
 
 #. i18n: keyword: E_STEAM_ID_IS_MISSING
 msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr ""
+msgstr "ไม่พบรหัส Steam ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
 
 #. i18n: keyword: E_STEAM_BROKEN_TICKET
 msgid "Steam ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr ""
+msgstr "ตั๋วยืนยันตัวตนของ Steam ไม่ถูกต้อง ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
 
 #. i18n: keyword: E_RAIL_ID_IS_MISSING
 msgid "Tencent Games identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr ""
+msgstr "ไม่พบรหัส Tencent Games ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
 
 #. i18n: keyword: E_RAIL_BROKEN_TICKET
 msgid "Tencent Games ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
-msgstr ""
+msgstr "ตั๋วยืนยันตัวตนของ Tencent Games ไม่ถูกต้อง ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
 
 #. i18n: keyword: E_RAIL_EXPIRED_TOKEN
 msgid "The access token has expired. Tencent is asking you to start the process again."
-msgstr ""
+msgstr "โทเคนการเข้าถึงหมดอายุแล้ว Tencent ขอให้คุณเริ่มขั้นตอนใหม่"
 
 #. i18n: keyword: E_RAIL_GATEWAY_TIMEOUT
 msgid "Tencent’s user authentication service is not available right now. Please <a href='/login'>try again</a> in a few minutes."
-msgstr ""
+msgstr "ขณะนี้บริการยืนยันตัวตนของ Tencent ไม่พร้อมใช้งาน กรุณารอสักครู่แล้ว<a href='/login'>ลองอีกครั้ง</a>"
 
 #. i18n: keyword: E_DOUYU_ALREADY_BINDED_TO_KU
 msgid "Your Douyu account is already linked with a Klei User ID."
-msgstr ""
+msgstr "บัญชี Douyu ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Douyu อยู่แล้ว"
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Douyu แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Douyu ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
 
 #. i18n: keyword: E_DOUYU_GATEWAY_TIMEOUT
 msgid "Douyu servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
-msgstr ""
+msgstr "ขณะนี้เซิร์ฟเวอร์ Douyu (ที่ใช้ Tengine) ไม่พร้อมใช้งาน กรุณารอสักครู่แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Discord อยู่แล้ว"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
-msgstr ""
+msgstr "บัญชี Bilibili ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Bilibili อยู่แล้ว"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Bilibili แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Bilibili ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
 
 #. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
 msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
-msgstr ""
+msgstr "ขณะนี้เซิร์ฟเวอร์ Bilibili (ที่ใช้ Tengine) ไม่พร้อมใช้งาน กรุณารอสักครู่แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_INVALID_CSRF_TOKEN
 msgid "The form has expired, please go back, reload the page, and try again."
@@ -2630,39 +2630,39 @@ msgstr "Klei ยังไม่ได้รับอนุญาตให้เ�
 
 #. i18n: keyword: E_TWITTER_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitter. If you believe the connection still exists, please <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>visit your Twitter profile</a> and disconnect the “Klei Accounts” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Twitter แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Twitter ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
 
 #. i18n: keyword: E_GOOGLE_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Google. If you believe the connection still exists, please <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>visit your Google profile</a> and disconnect the “Klei Accounts” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Google แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Google ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
 
 #. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
 msgid "This Google account has no YouTube channel associated with it."
-msgstr ""
+msgstr "บัญชี Google นี้ไม่มีช่อง YouTube ที่เชื่อมโยงอยู่"
 
 #. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
 msgid "This Google account does not have a Play Games profile associated with it."
-msgstr ""
+msgstr "บัญชี Google นี้ไม่มีโปรไฟล์ Play Games ที่เชื่อมโยงอยู่"
 
 #. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
-msgstr ""
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Facebook แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Facebook ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
 
 #. i18n: keyword: E_FACEBOOK_IS_UNAVAILABLE
 msgid "Facebook is unavailable right now. To process your request we need to pass some information to Facebook, but it seems their service is offline right now. Please wait a few minutes before trying again."
-msgstr ""
+msgstr "ขณะนี้ Facebook ไม่พร้อมใช้งาน เราต้องส่งข้อมูลบางอย่างให้ Facebook เพื่อดำเนินการตามคำขอของคุณ แต่ดูเหมือนว่าบริการจะออฟไลน์อยู่ กรุณารอสักครู่แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_FACEBOOK_OAUTH_EXCEPTION
 msgid "An unexpected error has occurred on Facebook. Please retry your request later."
-msgstr ""
+msgstr "เกิดข้อผิดพลาดที่ไม่คาดคิดบน Facebook กรุณาลองส่งคำขออีกครั้งภายหลัง"
 
 #. i18n: keyword: E_FACEBOOK_CHECKPOINT_BLOCK
 msgid "Facebook stopped the process because there is an error validating access token: The user is enrolled in a blocking, logged-in checkpoint."
-msgstr ""
+msgstr "Facebook หยุดขั้นตอนนี้เนื่องจากตรวจสอบโทเคนการเข้าถึงไม่สำเร็จ บัญชีที่เข้าสู่ระบบอยู่ถูกระงับการดำเนินการนี้จนกว่าจะผ่านการตรวจสอบความปลอดภัยเพิ่มเติมของ Facebook"
 
 #. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
 msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
-msgstr ""
+msgstr "โทเคนที่เราใช้สื่อสารกับ Epic Games หมดอายุแล้ว กรุณาเข้าสู่ระบบอีกครั้งเพื่อให้ระบบรับโทเคนใหม่"
 
 #. i18n: keyword: E_NOT_ENOUGH_CURRENCY
 msgid "You do not have enough points to claim this item."
