@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: klei-accounts\n"
 "Report-Msgid-Bugs-To: support@kleientertainment.com\n"
 "POT-Creation-Date: 2018-05-24 11:14-0700\n"
-"PO-Revision-Date: 2026-12-12 15:55+0000\n"
+"PO-Revision-Date: 2026-12-12 17:06+0000\n"
 "Last-Translator: ffe111\n"
 "Language-Team: Thai (https://accounts.klei.com/community-translations)\n"
 "Language: th\n"
@@ -1071,95 +1071,95 @@ msgstr "เราสามารถจัดทำรายงานข้อม
 
 #. i18n: keyword: CreatorProgram
 msgid "Klei Creator Program"
-msgstr ""
+msgstr "โครงการครีเอเตอร์ Klei"
 
 #. i18n: keyword: CreatorProgramInfoHeader
 msgid "Creator Program Info and Consent"
-msgstr ""
+msgstr "ข้อมูลโครงการครีเอเตอร์และการให้ความยินยอม"
 
 #. i18n: keyword: CreatorProgramInfoDescription
 msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
-msgstr ""
+msgstr "ขอบคุณที่สนใจโครงการครีเอเตอร์ Klei<p>โครงการนี้เป็นช่องทางให้เราได้ขอบคุณครีเอเตอร์ที่ให้การสนับสนุน โดยช่วยให้ครีเอเตอร์มีส่วนร่วมกับแฟน ๆ เมื่อสร้างคอนเทนต์เกี่ยวกับเกมของเรา</p><p>โครงการนี้เปิดรับครีเอเตอร์ไม่ว่าช่องจะมีผู้ติดตามมากหรือน้อย แต่เพื่อให้เป็นไปตามจุดประสงค์ของโครงการ เราขอให้ครีเอเตอร์เป็นที่รู้จักในชุมชนพอสมควรก่อนเข้าร่วม</p><p>หากต้องการทราบข้อมูลเพิ่มเติมเกี่ยวกับโครงการและสิทธิประโยชน์ โปรดอ่าน<a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>บทความของเราที่นี่</a></p>"
 
 #. i18n: keyword: CreatorProgramInfoConsent
 msgid "If you would like to apply, please confirm the following."
-msgstr ""
+msgstr "หากต้องการสมัคร โปรดยืนยันข้อความต่อไปนี้"
 
 #. i18n: keyword: CreatorProgramInfoConsentItem1
 msgid "You understand that benefits provided by the Creator Program are not guaranteed and may be discontinued at any time."
-msgstr ""
+msgstr "คุณเข้าใจว่าโครงการครีเอเตอร์ไม่รับประกันสิทธิประโยชน์ และอาจยุติการให้สิทธิประโยชน์ได้ทุกเมื่อ"
 
 #. i18n: keyword: CreatorProgramInfoConsentItem2
 msgid "You understand that participation in the Creator Program is not an endorsement nor does it constitute a business relationship with Klei Entertainment."
-msgstr ""
+msgstr "คุณเข้าใจว่าการเข้าร่วมโครงการครีเอเตอร์ไม่ได้หมายความว่า Klei Entertainment ให้การรับรองคุณ และไม่ก่อให้เกิดความสัมพันธ์ทางธุรกิจกับ Klei Entertainment"
 
 #. i18n: keyword: CreatorProgramInfoConsentItem3
 msgid "You understand that you are to remain a community member in good standing and while not bound by Klei’s Community Guidelines, you will act in good faith with other community members and Creators."
-msgstr ""
+msgstr "คุณเข้าใจว่าคุณต้องรักษาสถานะสมาชิกที่ดีในชุมชน และแม้จะไม่อยู่ภายใต้ข้อบังคับของแนวทางชุมชน Klei คุณจะปฏิบัติต่อสมาชิกชุมชนและครีเอเตอร์คนอื่น ๆ ด้วยความสุจริตใจ"
 
 #. i18n: keyword: CreatorProgramInfoConsentItem4
 msgid "Klei expects nothing in return as a member of the program. However, we do expect members to act in good faith and may remove benefits from the program if we believe the program is being misused or your behavior is harmful to the community."
-msgstr ""
+msgstr "Klei ไม่ได้คาดหวังสิ่งตอบแทนจากสมาชิกโครงการ แต่เราคาดหวังให้สมาชิกปฏิบัติด้วยความสุจริตใจ และอาจยกเลิกสิทธิประโยชน์หากเราเห็นว่ามีการใช้โครงการในทางที่ผิด หรือพฤติกรรมของคุณส่งผลเสียต่อชุมชน"
 
 #. i18n: keyword: CreatorProgramSignupInfo
 msgid "When you sign up, we will review your application. If approved, you will be added to our program and provided a link to the Creator Discord server where you can find additional information about the program."
-msgstr ""
+msgstr "เมื่อสมัครแล้ว เราจะตรวจสอบใบสมัครของคุณ หากได้รับอนุมัติ คุณจะได้เข้าร่วมโครงการและได้รับลิงก์เข้าเซิร์ฟเวอร์ Discord สำหรับครีเอเตอร์ ซึ่งมีข้อมูลเพิ่มเติมเกี่ยวกับโครงการ"
 
 #. i18n: keyword: CreatorProgramSignupAgree
 msgid "I understand and agree. I would like to sign-up."
-msgstr ""
+msgstr "ฉันเข้าใจและยอมรับ และต้องการสมัครเข้าร่วม"
 
 #. i18n: keyword: CreatorProgramApplyButton
 msgid "Apply"
-msgstr ""
+msgstr "สมัครเข้าร่วม"
 
 #. i18n: keyword: CreatorYouTubeContentCheck
 msgid "I mainly provide YouTube content"
-msgstr ""
+msgstr "ฉันสร้างคอนเทนต์บน YouTube เป็นหลัก"
 
 #. i18n: keyword: CreatorYouTubeInfo
 msgid "<p>Please provide the Channel ID of your YouTube channel below.<br>The instructions to find your YouTube Channel ID are <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">here.</a></p><p><b>The email address listed in your YouTube \"About\" page must be the same as the verified email address for your Klei Account.</b></p>"
-msgstr ""
+msgstr "<p>กรุณาระบุรหัสช่อง YouTube ของคุณด้านล่าง<br>ดูวิธีหารหัสช่อง YouTube ได้<a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">ที่นี่</a></p><p><b>อีเมลที่ระบุในหน้า “เกี่ยวกับ” ของช่อง YouTube ต้องตรงกับอีเมลที่ยืนยันแล้วของบัญชี Klei ของคุณ</b></p>"
 
 #. i18n: keyword: CreatorBilibiliVerificationStepsDesc
 msgid "Please follow the steps below to verify your Bilibili account:"
-msgstr ""
+msgstr "กรุณาทำตามขั้นตอนด้านล่างเพื่อยืนยันบัญชี Bilibili:"
 
 #. i18n: keyword: CreatorBilibiliVerificationStep1
 msgid "Provide a link to your Bilibili profile"
-msgstr ""
+msgstr "ระบุลิงก์ไปยังโปรไฟล์ Bilibili ของคุณ"
 
 #. i18n: keyword: CreatorBilibiliVerificationStep2
 msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
-msgstr ""
+msgstr "ใส่รหัสต่อไปนี้ในคำอธิบายโปรไฟล์ Bilibili ของคุณ: <b>${verificationCode}</b> (นำรหัสออกได้เมื่อใบสมัครได้รับอนุมัติแล้ว)"
 
 #. i18n: keyword: CreatorDouyuVerificationStepsDesc
 msgid "Please follow the steps below to verify your Douyu account:"
-msgstr ""
+msgstr "กรุณาทำตามขั้นตอนด้านล่างเพื่อยืนยันบัญชี Douyu:"
 
 #. i18n: keyword: CreatorDouyuVerificationStep1
 msgid "Provide a link to your Douyu profile"
-msgstr ""
+msgstr "ระบุลิงก์ไปยังโปรไฟล์ Douyu ของคุณ"
 
 #. i18n: keyword: CreatorDouyuVerificationStep2
 msgid "Put the following code in the description of your Douyu profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
-msgstr ""
+msgstr "ใส่รหัสต่อไปนี้ในคำอธิบายโปรไฟล์ Douyu ของคุณ: <b>${verificationCode}</b> (นำรหัสออกได้เมื่อใบสมัครได้รับอนุมัติแล้ว)"
 
 #. i18n: keyword: ChannelID
 msgid "Channel ID"
-msgstr ""
+msgstr "รหัสช่อง"
 
 #. i18n: keyword: Limit
 msgid "Limit"
-msgstr ""
+msgstr "จำนวนสูงสุด"
 
 #. i18n: keyword: Available
 msgid "Available"
-msgstr ""
+msgstr "ที่มีอยู่"
 
 #. i18n: keyword: MoreInfo
 msgid "More Info"
-msgstr ""
+msgstr "ข้อมูลเพิ่มเติม"
 
 #. i18n: keyword: E_EXPORT_DATA_RECENTLY_USED
 msgid "It appears that you already downloaded your data less than 24 hours ago.<br><br>Please wait until tomorrow to download another copy of your data.<br><br>We appreciate your patience."
@@ -1175,7 +1175,7 @@ msgstr ""
 
 #. i18n: keyword: CreatorHubTitle
 msgid "Creator Hub"
-msgstr ""
+msgstr "ศูนย์ครีเอเตอร์"
 
 #. i18n: keyword: CreatorRewardRedeem
 #. i18n: keyword: RewardItemReedem
@@ -1184,75 +1184,75 @@ msgstr "แลก"
 
 #. i18n: keyword: CreatorCreateRewardLinks
 msgid "Create links"
-msgstr ""
+msgstr "สร้างลิงก์หลายรายการ"
 
 #. i18n: keyword: CreatorCreateRewardLinksSingular
 msgid "Create link"
-msgstr ""
+msgstr "สร้างลิงก์"
 
 #. i18n: keyword: CreatorCreatorName
 msgid "Your Creator Name"
-msgstr ""
+msgstr "ชื่อครีเอเตอร์ของคุณ"
 
 #. i18n: keyword: CreatorGiveawayName
 msgid "Giveaway Name"
-msgstr ""
+msgstr "ชื่อกิจกรรมแจกของรางวัล"
 
 #. i18n: keyword: CreatorRewardLinkSingle
 msgid "Single link"
-msgstr ""
+msgstr "ลิงก์เดียว"
 
 #. i18n: keyword: CreatorRewardLinkMultiple
 msgid "Multiple links"
-msgstr ""
+msgstr "หลายลิงก์"
 
 #. i18n: keyword: CreatorRewardLinkSingleExplanation
 msgid "Create a single link that can be redeemed by multiple people."
-msgstr ""
+msgstr "สร้างลิงก์เดียวที่หลายคนสามารถใช้แลกรางวัลได้"
 
 #. i18n: keyword: CreatorRewardLinkMultipleExplanation
 msgid "Create multiple links that can each be redeemed by one person."
-msgstr ""
+msgstr "สร้างหลายลิงก์ โดยแต่ละลิงก์ใช้แลกรางวัลได้เพียงคนเดียว"
 
 #. i18n: keyword: CreatorRewardLinkSinglePreview
 msgid "The link will look like this:"
-msgstr ""
+msgstr "ตัวอย่างลิงก์:"
 
 #. i18n: keyword: CreatorRewardLinkMultiplePreview
 msgid "The links will look like this:"
-msgstr ""
+msgstr "ตัวอย่างลิงก์แต่ละรายการ:"
 
 #. i18n: keyword: CreatorNbLinks
 msgid "Number of links"
-msgstr ""
+msgstr "จำนวนลิงก์"
 
 #. i18n: keyword: CreatorNbRedeems
 msgid "Max number of redemptions"
-msgstr ""
+msgstr "จำนวนครั้งที่แลกได้สูงสุด"
 
 #. i18n: keyword: CreatorExpiresAfterDays
 msgid "Note: Links expire after ${ambassadorInfo.rewardLinkMaxExpiryDays} days if unclaimed (${expiryDate()})."
-msgstr ""
+msgstr "หมายเหตุ: ลิงก์ที่ยังไม่มีผู้รับรางวัลจะหมดอายุหลังผ่านไป ${ambassadorInfo.rewardLinkMaxExpiryDays} วัน (${expiryDate()})"
 
 #. i18n: keyword: CreatorPointsGlossary
 msgid "Creator Points are used to redeem skins and codes"
-msgstr ""
+msgstr "ใช้คะแนนครีเอเตอร์แลกสกินและรหัสได้"
 
 #. i18n: keyword: CreatorPoints
 msgid "Creator Points"
-msgstr ""
+msgstr "คะแนนครีเอเตอร์"
 
 #. i18n: keyword: CreatorPointsEarn
 msgid "Earn: ${ambassadorInfo.earnAmount} creator points / ${ambassadorInfo.earnInterval}"
-msgstr ""
+msgstr "ได้รับ ${ambassadorInfo.earnAmount} คะแนนครีเอเตอร์ต่อ ${ambassadorInfo.earnInterval}"
 
 #. i18n: keyword: CreatorTiersGlossary
 msgid "Higher Creator Tiers get you more points"
-msgstr ""
+msgstr "ยิ่งระดับครีเอเตอร์สูง ยิ่งได้รับคะแนนมากขึ้น"
 
 #. i18n: keyword: CreatorTier
 msgid "Creator Tier"
-msgstr ""
+msgstr "ระดับครีเอเตอร์"
 
 #. i18n: keyword: CreatorRewardCost
 #. i18n: keyword: RewardItemCost
@@ -1261,47 +1261,47 @@ msgstr "ค่าใช้จ่าย"
 
 #. i18n: keyword: CreatorProgramShortDescription
 msgid "As a content creator, you can apply for the Klei Creator program here."
-msgstr ""
+msgstr "หากคุณเป็นครีเอเตอร์ สามารถสมัครเข้าร่วมโครงการครีเอเตอร์ Klei ได้ที่นี่"
 
 #. i18n: keyword: CreatorProgramDescription
 msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
-msgstr ""
+msgstr "เชื่อมโยงบัญชีจากบริการอื่นอย่างน้อยหนึ่งบัญชีด้านล่าง หากช่องของคุณผ่านเกณฑ์ คุณจะสมัครเข้าร่วมโครงการครีเอเตอร์ Klei ได้ หลังส่งใบสมัครแล้ว โปรดรอให้เราตรวจสอบ"
 
 #. i18n: keyword: CreatorProgramPleaseConnectAccount
 msgid "Please connect at least one external account."
-msgstr ""
+msgstr "กรุณาเชื่อมต่อบัญชีจากบริการอื่นอย่างน้อยหนึ่งบัญชี"
 
 #. i18n: keyword: CreatorProgramRequirementsNotMet
 msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
-msgstr ""
+msgstr "ขณะนี้คุณยังไม่ผ่านเกณฑ์การสมัคร กรุณาเชื่อมโยงบัญชีเพิ่มเติมหรือลองใหม่ภายหลัง"
 
 #. i18n: keyword: CreatorProgramRequirementsMet
 msgid "You qualify for the Creator Program!"
-msgstr ""
+msgstr "คุณมีคุณสมบัติครบสำหรับสมัครเข้าร่วมโครงการครีเอเตอร์!"
 
 #. i18n: keyword: CreatorProgramTellUsAboutYourself
 msgid "Please tell us a bit about yourself:"
-msgstr ""
+msgstr "กรุณาแนะนำตัวสั้น ๆ:"
 
 #. i18n: keyword: CreatorProgramApplySuccess
 msgid "Your application was submitted! It will be reviewed soon."
-msgstr ""
+msgstr "ส่งใบสมัครแล้ว! เราจะตรวจสอบใบสมัครในเร็ว ๆ นี้"
 
 #. i18n: keyword: CreatorProgramApproved
 msgid "Your application has been approved and you're now a Klei Creator!"
-msgstr ""
+msgstr "ใบสมัครได้รับอนุมัติแล้ว ตอนนี้คุณเป็นครีเอเตอร์ Klei แล้ว!"
 
 #. i18n: keyword: CreatorProgramRejected
 msgid "Your last application has been denied. You can try again in <b>{{ .Data.CooldownDays }} days</b>."
-msgstr ""
+msgstr "ใบสมัครครั้งล่าสุดไม่ได้รับอนุมัติ คุณสามารถสมัครใหม่ได้ในอีก <b>{{ .Data.CooldownDays }} วัน</b>"
 
 #. i18n: keyword: CreatorProgramPending
 msgid "You have already submitted an application, it is currently being reviewed."
-msgstr ""
+msgstr "คุณส่งใบสมัครแล้ว ขณะนี้เรากำลังตรวจสอบ"
 
 #. i18n: keyword: CreatorRewardLinksCreated
 msgid "Your newly created links are available below!<br>They have also been sent by email to <b>{{ .Data.Email }}</b>."
-msgstr ""
+msgstr "ลิงก์ที่คุณเพิ่งสร้างแสดงอยู่ด้านล่าง!<br>เราได้ส่งลิงก์ไปยังอีเมล <b>{{ .Data.Email }}</b> แล้วด้วย"
 
 #. i18n: keyword: CopyToClipboard
 msgid "Copy to clipboard"
@@ -2666,23 +2666,23 @@ msgstr ""
 
 #. i18n: keyword: E_NOT_ENOUGH_CURRENCY
 msgid "You do not have enough points to claim this item."
-msgstr ""
+msgstr "คุณมีคะแนนไม่พอสำหรับรับไอเทมนี้"
 
 #. i18n: keyword: E_ALREADY_CLAIMED
 msgid "You already have claimed this reward."
-msgstr ""
+msgstr "คุณรับรางวัลนี้ไปแล้ว"
 
 #. i18n: keyword: E_LINK_ALREADY_EXISTS
 msgid "This link already exists, please try a different giveaway name."
-msgstr ""
+msgstr "ลิงก์นี้มีอยู่แล้ว กรุณาใช้ชื่อกิจกรรมแจกของรางวัลอื่น"
 
 #. i18n: keyword: E_UNKNOWN_LINK
 msgid "The link you have used is not valid. Please check the source of this link and try again."
-msgstr ""
+msgstr "ลิงก์ที่ใช้ไม่ถูกต้อง กรุณาตรวจสอบที่มาของลิงก์แล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_EXPIRED_LINK
 msgid "We're sorry but this reward is no longer active. Please follow us on social media and subscribe to our mailing list to get new rewards as we publish them."
-msgstr ""
+msgstr "ขออภัย รางวัลนี้หมดเขตแล้ว ติดตามเราทางโซเชียลมีเดียและสมัครรับจดหมายข่าวเพื่อไม่พลาดรางวัลใหม่เมื่อเปิดให้รับ"
 
 #. i18n: keyword: E_DOUBLE_ROLLBACK
 msgid "This transaction has already been rolled back."
@@ -2694,23 +2694,23 @@ msgstr "ย้อนรายการนี้ไม่ได้"
 
 #. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
 msgid "You currently do not meet the requirements for application to the Creator Program."
-msgstr ""
+msgstr "ขณะนี้คุณยังไม่ผ่านเกณฑ์การสมัครเข้าร่วมโครงการครีเอเตอร์"
 
 #. i18n: keyword: E_CREATOR_INVALID_SELF_DESCRIPTION
 msgid "The self description field was either empty or exceeded the max character count."
-msgstr ""
+msgstr "ยังไม่ได้กรอกข้อความแนะนำตัว หรือข้อความยาวเกินจำนวนอักขระที่กำหนด"
 
 #. i18n: keyword: E_INVALID_YOUTUBE_CHANNELID
 msgid "Invalid YouTube channel ID"
-msgstr ""
+msgstr "รหัสช่อง YouTube ไม่ถูกต้อง"
 
 #. i18n: keyword: E_INVALID_QUANTITY
 msgid "The quantity entered is invalid"
-msgstr ""
+msgstr "จำนวนที่ระบุไม่ถูกต้อง"
 
 #. i18n: keyword: E_INVALID_PARAMETER
 msgid "Invalid parameter"
-msgstr ""
+msgstr "พารามิเตอร์ไม่ถูกต้อง"
 
 #. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
@@ -3118,44 +3118,44 @@ msgstr ""
 
 #. i18n: keyword: E_CREATOR_ALREADY_REFERRED
 msgid "You have already submitted a recommendation for this creator."
-msgstr ""
+msgstr "คุณส่งคำแนะนำสำหรับครีเอเตอร์คนนี้แล้ว"
 
 #. i18n: keyword: E_CREATOR_REFERRAL_LIMIT_REACHED
 msgid "You have reached your recommendation limit. Please try again later."
-msgstr ""
+msgstr "คุณส่งคำแนะนำครบจำนวนที่กำหนดแล้ว กรุณาลองใหม่ภายหลัง"
 
 #. i18n: keyword: RecommendCreatorLimitTitle
 msgid "Creator Recommendation Limit Reached"
-msgstr ""
+msgstr "คุณส่งคำแนะนำครีเอเตอร์ครบจำนวนแล้ว"
 
 #. i18n: keyword: RecommendCreatorLimitDescription
 msgid "You have reached your recommendation limit. You can submit a new recommendation in <b>{{ .Data.CooldownDays }} day(s)</b>."
-msgstr ""
+msgstr "คุณส่งคำแนะนำครบจำนวนที่กำหนดแล้ว คุณจะส่งคำแนะนำใหม่ได้ในอีก <b>{{ .Data.CooldownDays }} วัน</b>"
 
 #. i18n: keyword: BackToCreatorPage
 msgid "Back To Creator Page"
-msgstr ""
+msgstr "กลับไปหน้าครีเอเตอร์"
 
 #. i18n: keyword: RecommendCreatorBtn
 msgid "Recommend"
-msgstr ""
+msgstr "แนะนำ"
 
 #. i18n: keyword: RecommendCreatorTitle
 msgid "Recommend A Creator"
-msgstr ""
+msgstr "แนะนำครีเอเตอร์"
 
 #. i18n: keyword: RecommendCreatorSuccessTitle
 msgid "Creator Recommendation Submitted"
-msgstr ""
+msgstr "ส่งคำแนะนำครีเอเตอร์แล้ว"
 
 #. i18n: keyword: RecommendCreatorSuccessDescription
 msgid "You have successfully submitted your recommendation for <b>{{ .Data.ReferredCreator }}</b>!"
-msgstr ""
+msgstr "ส่งคำแนะนำสำหรับ <b>{{ .Data.ReferredCreator }}</b> เรียบร้อยแล้ว!"
 
 #. i18n: keyword: RecommendCreatorDescription
 msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
-msgstr ""
+msgstr "แนะนำครีเอเตอร์ที่คุณคิดว่าเหมาะกับโครงการ <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(ดูรายละเอียด)</a>"
 
 #. i18n: keyword: RecommendCreatorShortDesc
 msgid "Recommend a creator"
-msgstr ""
+msgstr "แนะนำครีเอเตอร์"
