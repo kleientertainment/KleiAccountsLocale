@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: klei-accounts\n"
 "Report-Msgid-Bugs-To: support@kleientertainment.com\n"
 "POT-Creation-Date: 2018-05-24 11:14-0700\n"
-"PO-Revision-Date: 2026-12-12 17:23+0000\n"
+"PO-Revision-Date: 2026-12-12 18:17+0000\n"
 "Last-Translator: ffe111\n"
 "Language-Team: Thai (https://accounts.klei.com/community-translations)\n"
 "Language: th\n"
@@ -1163,15 +1163,15 @@ msgstr "ข้อมูลเพิ่มเติม"
 
 #. i18n: keyword: E_EXPORT_DATA_RECENTLY_USED
 msgid "It appears that you already downloaded your data less than 24 hours ago.<br><br>Please wait until tomorrow to download another copy of your data.<br><br>We appreciate your patience."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณเพิ่งดาวน์โหลดข้อมูลไปเมื่อไม่ถึง 24 ชั่วโมงก่อน<br><br>กรุณารอถึงพรุ่งนี้จึงจะดาวน์โหลดสำเนาข้อมูลอีกครั้งได้<br><br>ขอบคุณที่รอ"
 
 #. i18n: keyword: DownloadData
 msgid "Download Data"
-msgstr ""
+msgstr "ดาวน์โหลดข้อมูล"
 
 #. i18n: keyword: DownloadingData
 msgid "Downloading Data..."
-msgstr ""
+msgstr "กำลังดาวน์โหลดข้อมูล…"
 
 #. i18n: keyword: CreatorHubTitle
 msgid "Creator Hub"
@@ -1469,7 +1469,7 @@ msgstr "ตั้งค่าเซิร์ฟเวอร์"
 
 #. i18n: keyword: ConfigureServerDescription
 msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
-msgstr ""
+msgstr "ใช้แบบฟอร์มด้านล่างเพื่อตั้งค่าเซิร์ฟเวอร์เกม คุณอาจต้องเรียกใช้สคริปต์เพิ่มเติมตามระบบปฏิบัติการที่ใช้ โปรดทำตามคำแนะนำสำหรับระบบของคุณ: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>"
 
 #. i18n: keyword: ConfigureServerToken
 msgid "Server Token"
@@ -1657,15 +1657,15 @@ msgstr "คะแนน Klei"
 
 #. i18n: keyword: RewardSpools
 msgid "Spools"
-msgstr ""
+msgstr "Spools"
 
 #. i18n: keyword: RewardBolts
 msgid "Bolts of Cloth"
-msgstr ""
+msgstr "Bolts of Cloth"
 
 #. i18n: keyword: RewardFilament
 msgid "Filament"
-msgstr ""
+msgstr "Filament"
 
 #. i18n: keyword: RewardPointsGlossary
 msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
@@ -1693,15 +1693,15 @@ msgstr "คะแนน"
 
 #. i18n: keyword: RewardBoltsAbbreviation
 msgid "bolts"
-msgstr ""
+msgstr "bolts"
 
 #. i18n: keyword: RewardSpoolsAbbreviation
 msgid "spools"
-msgstr ""
+msgstr "spools"
 
 #. i18n: keyword: RewardFilamentAbbreviation
 msgid "filament"
-msgstr ""
+msgstr "filament"
 
 #. i18n: keyword: RewardPointsMinutes
 msgid "min"
@@ -1881,7 +1881,7 @@ msgstr "แลกของขวัญ"
 
 #. i18n: keyword: GiftRedemptionDescription
 msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
-msgstr ""
+msgstr "สวัสดี! ดูเหมือนว่าคุณมีคีย์ไอเทมหรือรหัสของขวัญ ต้องการแลกเลยไหม? กรอกรหัสในแบบฟอร์มด้านล่าง แล้วเราจะส่งไอเทมให้เร็วกว่าที่คุณกะพริบตาเสียอีก <em>&mdash;เว้นแต่คุณจะกะพริบตาเร็วมาก ถ้าอย่างนั้นก็หลับตาสักสองสามมิลลิวินาทีนะ&mdash;</em>"
 
 #. i18n: keyword: GiftRedemptionGoToValidation
 msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
@@ -1893,7 +1893,7 @@ msgstr "ป้อนรหัสของคุณ"
 
 #. i18n: keyword: GiftRedemptionSuccess
 msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
-msgstr ""
+msgstr "ยินดีด้วย! แลกรหัสของขวัญ <b>{{ .Data.Code }}</b> สำเร็จแล้ว</p><p>ระยะเวลาจัดส่งอาจคลาดเคลื่อนเพราะประตูมิติเวลาแปรปรวน Klei ไม่รับผิดชอบต่อความบอบช้ำทางใจจากการรอคอย ของขวัญอาจทำให้อยากเอาไปอวด ดีใจเกินคาด และ/หรือเล่นเกมได้สนุกยิ่งขึ้น"
 
 #. i18n: keyword: GiftRedemptionAgainButton
 msgid "Click here to redeem another gift"
@@ -1993,23 +1993,23 @@ msgstr "โทเคนที่ใช้แลกรหัสของขวั
 
 #. i18n: keyword: Facebook
 msgid "Facebook"
-msgstr ""
+msgstr "Facebook"
 
 #. i18n: keyword: Instagram
 msgid "Instagram"
-msgstr ""
+msgstr "Instagram"
 
 #. i18n: keyword: Twitch
 msgid "Twitch"
-msgstr ""
+msgstr "Twitch"
 
 #. i18n: keyword: Douyu
 msgid "Douyu"
-msgstr ""
+msgstr "Douyu"
 
 #. i18n: keyword: Bilibili
 msgid "Bilibili"
-msgstr ""
+msgstr "Bilibili"
 
 #. i18n: keyword: SupportTitle
 msgid "Submit a Support Request"
@@ -2158,7 +2158,7 @@ msgstr "ขอบคุณที่สมัครบัญชี! ติดต�
 
 #. i18n: keyword: KleiEntertainment
 msgid "Klei Entertainment"
-msgstr ""
+msgstr "Klei Entertainment"
 
 #. i18n: keyword: ErrorURLMalformed
 msgid "The URL you used to arrive here is malformed and missing required parameters."
@@ -2458,27 +2458,27 @@ msgstr "บัญชี Twitch ของคุณเชื่อมโยงก�
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
-msgstr ""
+msgstr "เกมนี้ยังไม่รองรับการเพิ่มเซิร์ฟเวอร์"
 
 #. i18n: keyword: E_ALREADY_JOINED_BETA
 msgid "Your account is already registered for this beta."
-msgstr ""
+msgstr "บัญชีของคุณสมัครทดสอบเบต้ารอบนี้แล้ว"
 
 #. i18n: keyword: E_NOT_ACTIVE_BETA
 msgid "The beta is not active anymore."
-msgstr ""
+msgstr "การทดสอบเบต้ารอบนี้สิ้นสุดแล้ว"
 
 #. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
 msgid "You must own the base game to participate in this test."
-msgstr ""
+msgstr "คุณต้องเป็นเจ้าของเกมหลักก่อนจึงจะเข้าร่วมการทดสอบได้"
 
 #. i18n: keyword: E_CANNOT_PARSE_FORM
 msgid "Your computer sent incorrect data to the server."
-msgstr ""
+msgstr "ข้อมูลที่คอมพิวเตอร์ของคุณส่งไปยังเซิร์ฟเวอร์ไม่ถูกต้อง"
 
 #. i18n: keyword: E_CONTEXT_CANCELED
 msgid "The operation was interrupted. Please try again."
-msgstr ""
+msgstr "การดำเนินการถูกขัดจังหวะ กรุณาลองอีกครั้ง"
 
 #. i18n: keyword: E_STEAM_FORBIDDEN
 msgid "Your account has been temporarily blocked by Steam."
@@ -2714,27 +2714,27 @@ msgstr "พารามิเตอร์ไม่ถูกต้อง"
 
 #. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
-msgstr ""
+msgstr "คุณมีโทเคนเซิร์ฟเวอร์ครบจำนวนสูงสุดแล้ว หากต้องการเพิ่ม ให้ลบโทเคนเดิมบางรายการก่อน"
 
 #. i18n: keyword: GameDropsEarned
 msgid "${dropInfo.GameName} drops earned"
-msgstr ""
+msgstr "ดรอปที่ได้รับจาก ${dropInfo.GameName}"
 
 #. i18n: keyword: KleiWeekDropsTitle
 msgid "Klei Week ${currentWeek} Drops"
-msgstr ""
+msgstr "ดรอป Klei Week สัปดาห์ที่ ${currentWeek}"
 
 #. i18n: keyword: KleiWeekEndsIn
 msgid "Ends in ${weekCountdown}"
-msgstr ""
+msgstr "สิ้นสุดในอีก ${weekCountdown}"
 
 #. i18n: keyword: KleiWeekEnded
 msgid "Week ended"
-msgstr ""
+msgstr "สัปดาห์นี้สิ้นสุดแล้ว"
 
 #. i18n: keyword: DropsDescription
 msgid "Earn the currently available drops by playing the respective games throughout the drop period."
-msgstr ""
+msgstr "เล่นเกมที่ร่วมรายการในช่วงกิจกรรมเพื่อรับดรอปที่เปิดให้รับในขณะนี้"
 
 #. i18n: keyword: UserTransactions
 msgid "User Transactions"
@@ -2746,11 +2746,11 @@ msgstr "ด้านล่างแสดงธุรกรรมของบั
 
 #. i18n: keyword: PlatformName
 msgid "Platform Name"
-msgstr ""
+msgstr "ชื่อแพลตฟอร์ม"
 
 #. i18n: keyword: FilterBy
 msgid "Filter by"
-msgstr ""
+msgstr "กรองตาม"
 
 #. i18n: keyword: AllTransactions
 msgid "All Transactions"
@@ -2770,11 +2770,11 @@ msgstr "แลกไป:"
 
 #. i18n: keyword: GiftingEventWeek
 msgid "Week"
-msgstr ""
+msgstr "สัปดาห์"
 
 #. i18n: keyword: GiftingEventGift
 msgid "Gift"
-msgstr ""
+msgstr "ของขวัญ"
 
 #. i18n: keyword: CurrentBalanceForSpools
 msgid "Current Spools Balance"
@@ -2950,23 +2950,23 @@ msgstr "ปลดล็อกไอเทม"
 
 #. i18n: keyword: Marketable
 msgid "Marketable"
-msgstr ""
+msgstr "ขายในตลาดได้"
 
 #. i18n: keyword: Tradeable
 msgid "Tradeable"
-msgstr ""
+msgstr "แลกเปลี่ยนได้"
 
 #. i18n: keyword: MismatchedKuTitle
 msgid "Mismatched User IDs"
-msgstr ""
+msgstr "รหัสผู้ใช้ไม่ตรงกัน"
 
 #. i18n: keyword: LoginToAnotherAccount
 msgid "Login to another account"
-msgstr ""
+msgstr "เข้าสู่ระบบด้วยบัญชีอื่น"
 
 #. i18n: keyword: MismatchedKuDescription
 msgid "You are currently logged in as <b>{{ .Data.CurrentKU }}</b> but you are trying to access a link for user ID <b>{{ .Data.ExpectedKU }}</b>. Would you like to continue on your current account or login to another account?"
-msgstr ""
+msgstr "ขณะนี้คุณเข้าสู่ระบบด้วยบัญชี <b>{{ .Data.CurrentKU }}</b> แต่ลิงก์ที่กำลังเปิดเป็นของผู้ใช้รหัส <b>{{ .Data.ExpectedKU }}</b> ต้องการใช้บัญชีปัจจุบันต่อหรือเข้าสู่ระบบด้วยบัญชีอื่น?"
 
 #. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
 msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
@@ -2982,139 +2982,139 @@ msgstr "คะแนนไม่พอ กรุณาตรวจสอบย�
 
 #. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
 msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
-msgstr ""
+msgstr "ไม่รองรับไฟล์ที่เลือก กรุณาเลือกไฟล์ JPEG, GIF หรือ PNG"
 
 #. i18n: keyword: E_INVALID_SELECTED_FILE_SIZE
 msgid "The file you selected is too big. Please reduce the size to proceed with the upload."
-msgstr ""
+msgstr "ไฟล์ที่เลือกมีขนาดใหญ่เกินไป กรุณาลดขนาดไฟล์ก่อนอัปโหลดต่อ"
 
 #. i18n: keyword: E_FILE_SIZE_ZERO
 msgid "The file you selected has a size of zero bytes. Please try again with a different file."
-msgstr ""
+msgstr "ไฟล์ที่เลือกมีขนาด 0 ไบต์ กรุณาลองอีกครั้งด้วยไฟล์อื่น"
 
 #. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_RULES
 msgid "Unfortunately, you can not participate in the event if you do not agree with the event rules."
-msgstr ""
+msgstr "คุณเข้าร่วมกิจกรรมไม่ได้หากไม่ยอมรับกติกา"
 
 #. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_SHARE
 msgid "Unfortunately, you can not participate in the event if you do not agree to share your image."
-msgstr ""
+msgstr "คุณเข้าร่วมกิจกรรมไม่ได้หากไม่ยินยอมให้เผยแพร่ภาพของคุณ"
 
 #. i18n: keyword: E_FANART_EVENT_USER_ALREADY_PARTICIPATED
 msgid "An administrator has already approved one of your submissions."
-msgstr ""
+msgstr "ผู้ดูแลอนุมัติผลงานของคุณไปแล้วหนึ่งรายการ"
 
 #. i18n: keyword: E_FANART_EVENT_REACHED_USER_SUBMISSIONS_LIMIT
 msgid "Thanks for the submission. Unfortunately, you seem to have reached the limit for this event. Please wait until the other requests are approved or rejected before attempting to send another one."
-msgstr ""
+msgstr "ขอบคุณที่ส่งผลงาน ดูเหมือนว่าคุณส่งครบจำนวนที่กิจกรรมกำหนดแล้ว กรุณารอให้ผลงานที่ส่งไว้ได้รับการอนุมัติหรือถูกปฏิเสธก่อนลองส่งเพิ่ม"
 
 #. i18n: keyword: E_FANART_EVENT_OPTIONAL_MESSAGE_IS_TOO_LONG
 msgid "Thanks for the submission and the message. Unfortunately, we need to enforce a limit of eighty (80) characters. Please try one more time with a shorter message."
-msgstr ""
+msgstr "ขอบคุณที่ส่งผลงานและข้อความ เราจำกัดความยาวไว้ที่แปดสิบ (80) อักขระ กรุณาย่อข้อความแล้วลองอีกครั้ง"
 
 #. i18n: keyword: E_FANART_EVENT_USER_BANNED
 msgid "Your previous submission has been banned and you are not allowed to make another submission."
-msgstr ""
+msgstr "ผลงานก่อนหน้าของคุณถูกแบน และคุณไม่สามารถส่งผลงานใหม่ได้"
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
-msgstr ""
+msgstr "<li>ปีนี้ไม่มีรางวัลสำหรับผลงานที่ส่งเข้าร่วม</li><li><strong>คุณต้องมีอายุอย่างน้อย 18 ปี</strong> หรือได้รับอนุญาตจากผู้ปกครองก่อนส่งผลงาน</li><li>ภาพ<strong>ต้องเป็นผลงานของคุณเอง</strong> และถ่ายขึ้นเพื่อส่งกิจกรรมนี้</li><li><strong>รูปถ่ายต้องมีป้ายที่<em>เขียนด้วยมือ</em>ว่า “Klei {{ .Data.EventTitle }}” อยู่ในภาพ</strong></li><li>จะมาขอขนมเฉย ๆ ไม่ได้นะ! คุณต้องตั้งใจทำชุดหรือภาพให้น่าสนใจหรือน่าขำ</li><li>ถ้าไม่อยากลงรูปชุดแต่งกายก็ไม่เป็นไร ส่งอย่างอื่นที่เกี่ยวกับ {{ .Data.EventTitle }} และ<strong>เป็นไปตามกติกาข้ออื่น ๆ</strong>ได้ เช่น ชุดในเกม แฟนอาร์ต <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">ฟักทองแกะสลัก</a> หรือฉากชวนขนลุก</li><li><strong>ภาพทั้งหมดต้องอยู่ในระดับ PG (แนะนำให้มีผู้ปกครองให้คำแนะนำ)</strong> ภาพที่ไม่เหมาะสมจะถูกลบและตัดสิทธิ์จากกิจกรรม</li><li>ชุดแต่งกายไม่จำเป็นต้องเกี่ยวกับ Klei หรือเกมของ Klei แต่เรายินดีถ้าเป็นธีมดังกล่าว!</li><li>เช่นเดียวกับกิจกรรมชุมชนอื่น ๆ กติกาอาจเปลี่ยนแปลงได้</li><li>ผลงานที่เข้าร่วมจะเผยแพร่<a href=\"https://trickortreat.klei.com/View\">ที่นี่</a>ในวันถัดไป</li>"
 
 #. i18n: keyword: FanartEventConfirmResubmission
 msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
-msgstr ""
+msgstr "คุณส่งภาพไปแล้ว แน่ใจหรือไม่ว่าต้องการส่งภาพนี้แทนผลงานเดิม?"
 
 #. i18n: keyword: FanartEventStatusSubmissionID
 msgid "Submission ID:"
-msgstr ""
+msgstr "รหัสผลงาน:"
 
 #. i18n: keyword: FanartEventSubmissionSuccess
 msgid "Your picture has been recorded!"
-msgstr ""
+msgstr "บันทึกภาพของคุณแล้ว!"
 
 #. i18n: keyword: FanartEventStatusSubmissionStatus
 msgid "Submission status:"
-msgstr ""
+msgstr "สถานะผลงาน:"
 
 #. i18n: keyword: FanartEventStatusNoSubmission
 msgid "You have not submitted an image yet"
-msgstr ""
+msgstr "คุณยังไม่ได้ส่งภาพ"
 
 #. i18n: keyword: FanartEventStatusKleiMessage
 msgid "Message from Klei:"
-msgstr ""
+msgstr "ข้อความจาก Klei:"
 
 #. i18n: keyword: FanartEventCheckStatus
 msgid "Already made a submission? Check the status of your submission <a href=\"https://accounts.klei.com/account/fanartevent/status\">here</a>"
-msgstr ""
+msgstr "ส่งผลงานแล้วใช่ไหม? ตรวจสอบสถานะได้<a href=\"https://accounts.klei.com/account/fanartevent/status\">ที่นี่</a>"
 
 #. i18n: keyword: FanartEventRulesLabel
 msgid "Event Rules:"
-msgstr ""
+msgstr "กติกากิจกรรม:"
 
 #. i18n: keyword: FanartEventAgreeToRules
 msgid "I agree to abide by the event rules."
-msgstr ""
+msgstr "ฉันตกลงที่จะปฏิบัติตามกติกากิจกรรม"
 
 #. i18n: keyword: FanartEventShareLabel
 msgid "Share Image?"
-msgstr ""
+msgstr "เผยแพร่ภาพหรือไม่?"
 
 #. i18n: keyword: FanartEventShareImage
 msgid "I agree to share my image and message publicly on the event page."
-msgstr ""
+msgstr "ฉันยินยอมให้เผยแพร่ภาพและข้อความของฉันต่อสาธารณะบนหน้ากิจกรรม"
 
 #. i18n: keyword: FanartEventMessageLabel
 msgid "Message"
-msgstr ""
+msgstr "ข้อความ"
 
 #. i18n: keyword: FanartEventStatusApproved
 msgid "Approved"
-msgstr ""
+msgstr "อนุมัติแล้ว"
 
 #. i18n: keyword: FanartEventStatusRejected
 msgid "Rejected"
-msgstr ""
+msgstr "ไม่อนุมัติ"
 
 #. i18n: keyword: FanartEventStatusUnderReview
 msgid "Under review"
-msgstr ""
+msgstr "กำลังตรวจสอบ"
 
 #. i18n: keyword: FanartEventStatusBanned
 msgid "Banned"
-msgstr ""
+msgstr "ถูกแบน"
 
 #. i18n: keyword: ReviewEULATitle
 msgid "Review End-User License Agreement and Terms of Service"
-msgstr ""
+msgstr "ทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการ"
 
 #. i18n: keyword: ReviewEULADescription
 msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
-msgstr ""
+msgstr "สวัสดี <code>{{.Data.KU}}</code><br><br>บัญชีของคุณถูกแบนเนื่องจากละเมิดข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้หรือข้อกำหนดการให้บริการ<br><br>โปรดอ่านอย่างละเอียดและพิจารณาให้รอบคอบว่าต้องการมีส่วนร่วมในชุมชนและเล่นเกมของเราต่อหรือไม่"
 
 #. i18n: keyword: ReviewEULAWarning
 msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
-msgstr ""
+msgstr "หากละเมิดข้อกำหนดการให้บริการอีก บัญชีของคุณอาจถูกจำกัดเพิ่มเติม เช่น ถูกจำกัดการเข้าถึงบริการออนไลน์ชั่วคราวหรือถาวร"
 
 #. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
 msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณยังไม่ได้ทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการเลย กรุณาเปิดแต่ละลิงก์ อ่านข้อมูล และทำเครื่องหมายในช่องหากพิจารณาแล้วว่ายอมรับข้อกำหนดการให้บริการ"
 
 #. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
 msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
-msgstr ""
+msgstr "ดูเหมือนว่าคุณยังทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการไม่ครบ กรุณากลับไปหน้าก่อนหน้า อ่านข้อมูล และทำเครื่องหมายในช่องหากพิจารณาแล้วว่ายอมรับข้อกำหนดการให้บริการ"
 
 #. i18n: keyword: E_USER_IS_NOT_BANNED
 msgid "Your account is not banned."
-msgstr ""
+msgstr "บัญชีของคุณไม่ได้ถูกแบน"
 
 #. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
 msgid "The ban in your account is not reversible."
-msgstr ""
+msgstr "ไม่สามารถยกเลิกการแบนบัญชีของคุณได้"
 
 #. i18n: keyword: E_INVALID_GOTO_URL
 msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
-msgstr ""
+msgstr "ดูเหมือนว่าลิงก์ที่คุณกดจะใช้ไม่ได้ คุณอาจต้องยืนยันตัวตนอีกครั้ง"
 
 #. i18n: keyword: E_CREATOR_ALREADY_REFERRED
 msgid "You have already submitted a recommendation for this creator."
