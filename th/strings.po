@@ -1,0 +1,3161 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: klei-accounts\n"
+"Report-Msgid-Bugs-To: support@kleientertainment.com\n"
+"POT-Creation-Date: 2018-05-24 11:14-0700\n"
+"PO-Revision-Date: 2026-12-12 18:17+0000\n"
+"Last-Translator: ffe111\n"
+"Language-Team: Thai (https://accounts.klei.com/community-translations)\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. i18n: keyword: Email
+msgid "Email"
+msgstr "อีเมล"
+
+#. i18n: keyword: Loading
+msgid "Loading…"
+msgstr "กำลังโหลด…"
+
+#. i18n: keyword: Search
+msgid "Search"
+msgstr "ค้นหา"
+
+#. i18n: keyword: Select
+msgid "Select"
+msgstr "เลือก"
+
+#. i18n: keyword: SaveChanges
+msgid "Save Changes"
+msgstr "บันทึกการเปลี่ยนแปลง"
+
+#. i18n: keyword: SavingChanges
+msgid "Saving Changes…"
+msgstr "กำลังบันทึกการเปลี่ยนแปลง…"
+
+#. i18n: keyword: Expiration
+msgid "Expiration"
+msgstr "วันหมดอายุ"
+
+#. i18n: keyword: Redirecting
+msgid "Redirecting…"
+msgstr "กำลังเปลี่ยนเส้นทาง…"
+
+#. i18n: keyword: GoToPreviousPage
+msgid "Go Back"
+msgstr "กลับหน้าก่อนหน้า"
+
+#. i18n: keyword: Copyright
+msgid "&copy; All Rights Reserved Klei Entertainment"
+msgstr "&copy; สงวนลิขสิทธิ์โดย Klei Entertainment"
+
+#. i18n: keyword: Rewards
+msgid "Rewards"
+msgstr "รางวัล"
+
+#. i18n: keyword: Transactions
+msgid "Transactions"
+msgstr "ประวัติธุรกรรม"
+
+#. i18n: keyword: Settings
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+#. i18n: keyword: Games
+msgid "Games"
+msgstr "เกม"
+
+#. i18n: keyword: About
+msgid "About"
+msgstr "เกี่ยวกับเรา"
+
+#. i18n: keyword: Careers
+msgid "Careers"
+msgstr "ร่วมงานกับเรา"
+
+#. i18n: keyword: Forums
+msgid "Forums"
+msgstr "ฟอรัม"
+
+#. i18n: keyword: Contact
+msgid "Contact"
+msgstr "ติดต่อเรา"
+
+#. i18n: keyword: Store
+msgid "Store"
+msgstr "ร้านค้า"
+
+#. i18n: keyword: Privacy
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+#. i18n: keyword: YouTubePolicy
+msgid "YouTube &amp; Mod Policy"
+msgstr "นโยบาย YouTube &amp; ม็อด"
+
+#. i18n: keyword: Betas
+msgid "Betas"
+msgstr "การทดสอบเบต้า"
+
+#. i18n: keyword: Language
+msgid "Language"
+msgstr "ภาษา"
+
+#. i18n: keyword: Support
+msgid "Support"
+msgstr "ฝ่ายช่วยเหลือ"
+
+#. i18n: keyword: VisitYourProfile
+msgid "Visit your Profile"
+msgstr "ดูโปรไฟล์ของคุณ"
+
+#. i18n: keyword: January
+msgid "January"
+msgstr "มกราคม"
+
+#. i18n: keyword: February
+msgid "February"
+msgstr "กุมภาพันธ์"
+
+#. i18n: keyword: March
+msgid "March"
+msgstr "มีนาคม"
+
+#. i18n: keyword: April
+msgid "April"
+msgstr "เมษายน"
+
+#. i18n: keyword: May
+msgid "May"
+msgstr "พฤษภาคม"
+
+#. i18n: keyword: June
+msgid "June"
+msgstr "มิถุนายน"
+
+#. i18n: keyword: July
+msgid "July"
+msgstr "กรกฎาคม"
+
+#. i18n: keyword: August
+msgid "August"
+msgstr "สิงหาคม"
+
+#. i18n: keyword: September
+msgid "September"
+msgstr "กันยายน"
+
+#. i18n: keyword: October
+msgid "October"
+msgstr "ตุลาคม"
+
+#. i18n: keyword: November
+msgid "November"
+msgstr "พฤศจิกายน"
+
+#. i18n: keyword: December
+msgid "December"
+msgstr "ธันวาคม"
+
+#. i18n: keyword: Activate
+msgid "Activate"
+msgstr "เปิดใช้งาน"
+
+#. i18n: keyword: SignupBackButton
+msgid "Back"
+msgstr "ย้อนกลับ"
+
+#. i18n: keyword: Activating
+msgid "Activating..."
+msgstr "กำลังเปิดใช้งาน…"
+
+#. i18n: keyword: SignupTitle
+#. i18n: keyword: LoginTitle
+msgid "Klei Account Log In"
+msgstr "เข้าสู่ระบบบัญชี Klei"
+
+#. i18n: keyword: SignupDescription
+msgid "If you already have an account you'd like to link, log in with it. If not, start your new account with the sign up button."
+msgstr "หากมีบัญชีที่ต้องการเชื่อมโยงอยู่แล้ว ให้เข้าสู่ระบบด้วยบัญชีนั้น หากยังไม่มี ให้กดปุ่มสมัครบัญชีใหม่"
+
+#. i18n: keyword: SignupLoginButton
+msgid "Link existing account"
+msgstr "เชื่อมโยงบัญชีที่มีอยู่"
+
+#. i18n: keyword: SignupButton
+msgid "Sign up for new account"
+msgstr "สมัครบัญชีใหม่"
+
+#. i18n: keyword: ActivateAccountTitle
+msgid "Klei Account Sign Up"
+msgstr "สมัครบัญชี Klei"
+
+#. i18n: keyword: ActivateAccountDescription
+msgid "Your Klei account was successfully created!<br>Please complete the form to activate it and see account info."
+msgstr "สร้างบัญชี Klei เรียบร้อยแล้ว!<br>กรุณากรอกแบบฟอร์มให้ครบเพื่อเปิดใช้งานและดูข้อมูลบัญชีของคุณ"
+
+#. i18n: keyword: ActivateAccountLinkInfo
+msgid "If you want to link another Klei account later, you can do so in your account Settings."
+msgstr "หากต้องการเชื่อมโยงกับบัญชี Klei อื่นในภายหลัง คุณสามารถทำได้ในการตั้งค่าบัญชี"
+
+#. i18n: keyword: Birthdate
+msgid "Date of birth"
+msgstr "วันเกิด"
+
+#. i18n: keyword: NewsletterConsent
+msgid "I wish to sign-up for our newsletter"
+msgstr "ฉันต้องการสมัครรับจดหมายข่าว"
+
+#. i18n: keyword: EULA
+msgid "I agree to the <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">EULA</a>"
+msgstr "ฉันยอมรับ<a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">ข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้ (EULA)</a>"
+
+#. i18n: keyword: MustAcceptEULA
+msgid "EULA Must Be Accepted to Register. Please read our EULA and check the confirmation box to proceed."
+msgstr "คุณต้องยอมรับ EULA ก่อนสมัคร กรุณาอ่านข้อตกลงและทำเครื่องหมายในช่องยืนยันเพื่อดำเนินการต่อ"
+
+#. i18n: keyword: PrivacyPolicy
+msgid "By submitting this form, you are agreeing to our <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>."
+msgstr "เมื่อส่งแบบฟอร์มนี้ ถือว่าคุณยอมรับ<a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">นโยบายความเป็นส่วนตัว</a>ของเรา"
+
+#. i18n: keyword: SteamAccount
+msgid "Steam Account"
+msgstr "บัญชี Steam"
+
+#. i18n: keyword: VerifyEmail
+msgid "Verify Email"
+msgstr "ยืนยันอีเมล"
+
+#. i18n: keyword: VerificationEmailSuccessTitle
+msgid "Verification Email Sent"
+msgstr "ส่งอีเมลยืนยันแล้ว"
+
+#. i18n: keyword: VerificationEmailSuccessDescription
+msgid "We’ve sent a verification email to your email address. To complete your registration, please click the link contained in the email. Emails are usually sent instantly. If you have not received the email after an hour, first check your spam folder."
+msgstr "เราส่งอีเมลยืนยันไปยังที่อยู่อีเมลของคุณแล้ว กรุณากดลิงก์ในอีเมลเพื่อสมัครให้เสร็จสมบูรณ์ โดยปกติอีเมลจะส่งถึงทันที หากผ่านไปหนึ่งชั่วโมงแล้วยังไม่ได้รับ ให้ตรวจดูโฟลเดอร์สแปมก่อน"
+
+#. i18n: keyword: VerificationEmailFailureTitle
+msgid "Invalid Verification"
+msgstr "ลิงก์ยืนยันไม่ถูกต้อง"
+
+#. i18n: keyword: VerificationEmailFailureDescription
+msgid "Oops, it looks like the link you used to get here was invalid."
+msgstr "ดูเหมือนว่าลิงก์ที่ใช้เปิดหน้านี้จะไม่ถูกต้อง"
+
+#. i18n: keyword: E_EMAIL_IS_NOT_VERIFIED
+msgid "Please verify your email address to continue."
+msgstr "กรุณายืนยันอีเมลของคุณเพื่อดำเนินการต่อ"
+
+#. i18n: keyword: E_EMAIL_VERIFIED
+msgid "Your email has already been verified."
+msgstr "อีเมลของคุณได้รับการยืนยันแล้ว"
+
+#. i18n: keyword: EmailStatusNotVerified
+msgid "Not Verified"
+msgstr "ยังไม่ยืนยัน"
+
+#. i18n: keyword: EmailStatusVerified
+msgid "Verified"
+msgstr "ยืนยันแล้ว"
+
+#. i18n: keyword: RegistrationComplete
+msgid "Successful Verification"
+msgstr "ยืนยันอีเมลสำเร็จ"
+
+#. i18n: keyword: RegistrationCompleteDescription
+msgid "Thanks for verifying your email.</p><p>You’re good to go! You can now return to your game and play online. If you have suggestions, feedback or need support during the beta, head over to the Klei community forum."
+msgstr "ขอบคุณที่ยืนยันอีเมลของคุณ</p><p>เรียบร้อยแล้ว! ตอนนี้คุณกลับเข้าเกมเพื่อเล่นออนไลน์ได้ หากมีข้อเสนอแนะ ความคิดเห็น หรือต้องการความช่วยเหลือระหว่างช่วงเบต้า แวะมาที่ฟอรัมชุมชน Klei ได้เลย"
+
+#. i18n: keyword: VisitCommunityForum
+msgid "Visit Klei Community Forum"
+msgstr "ไปที่ฟอรัมชุมชน Klei"
+
+#. i18n: keyword: Login
+msgid "Login"
+msgstr "เข้าสู่ระบบ"
+
+#. i18n: keyword: Logout
+msgid "Logout"
+msgstr "ออกจากระบบ"
+
+#. i18n: keyword: LoginDescription
+msgid "Log into your Klei account to see all your Klei games, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
+msgstr "เข้าสู่ระบบบัญชี Klei เพื่อดูเกม Klei ทั้งหมดที่คุณมี สมัครทดสอบเบต้า และเข้าถึงเนื้อหาพิเศษ</p><p>เลือกแพลตฟอร์มเพื่อเข้าสู่ระบบ:"
+
+#. i18n: keyword: LinkLoginDescription
+msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
+msgstr "เชื่อมโยงกับบัญชี Klei ที่มีอยู่เพื่อใช้ไอเทม Curios ร่วมกันระหว่างสองบัญชี หากเชื่อมโยงผิด คุณสามารถยกเลิกการเชื่อมโยงได้ภายหลัง</p><p>เลือกแพลตฟอร์มเพื่อเข้าสู่ระบบ:"
+
+#. i18n: keyword: LoginDSTMobile
+msgid "Don't Starve Together mobile accounts:"
+msgstr "บัญชี Don't Starve Together บนมือถือ:"
+
+#. i18n: keyword: LoginDSTMobileiOS
+msgid "Launch in iOS<br>to open account"
+msgstr "เปิดเกมบน iOS<br>เพื่อเข้าถึงบัญชี"
+
+#. i18n: keyword: LoginDSTMobileNoniOS
+msgid "To log into your iOS Don't Starve Together account, open the game and tap the Account button."
+msgstr "บน iOS ให้เปิดเกม Don't Starve Together แล้วแตะปุ่ม Account เพื่อเข้าสู่ระบบ"
+
+#. i18n: keyword: Subscribe
+msgid "Subscribe"
+msgstr "สมัครรับข่าวสาร"
+
+#. i18n: keyword: Subscribing
+msgid "Subscribing..."
+msgstr "กำลังสมัครรับข่าวสาร…"
+
+#. i18n: keyword: SubscribeContent
+msgid "Get the latest major news and updates for {{.GameName}}. We do not send a lot of email, but when we do we try to make it count! Easily unsubscribe at any time from the bottom of any email we do send. For the latest news you can also follow us on Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> and visit our official <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
+msgstr "รับข่าวสารและอัปเดตสำคัญล่าสุดของ {{.GameName}} เราไม่ส่งอีเมลบ่อย แต่ทุกฉบับคัดมาเฉพาะเรื่องที่น่าสนใจ คุณยกเลิกการสมัครรับข่าวสารได้ทุกเมื่อจากลิงก์ท้ายอีเมลของเรา หากต้องการติดตามข่าวล่าสุด ให้ติดตาม <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> บน Twitter และเข้าไปที่ฟอรัมทางการของ <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a> ได้เลย!"
+
+#. i18n: keyword: SubscribeComplete
+msgid "Subscription is complete"
+msgstr "สมัครรับข่าวสารเรียบร้อยแล้ว"
+
+#. i18n: keyword: SubscribeCompleteDescription
+msgid "Your email subscription has been processed. If this is the first time you subscribe to one of our newsletters, you will receive a confirmation email."
+msgstr "ดำเนินการสมัครรับข่าวสารทางอีเมลเรียบร้อยแล้ว หากนี่เป็นครั้งแรกที่คุณสมัครรับจดหมายข่าวของเรา คุณจะได้รับอีเมลยืนยัน"
+
+#. i18n: keyword: UserInfo
+msgid "User Info"
+msgstr "ข้อมูลผู้ใช้"
+
+#. i18n: keyword: UsefulLinks
+msgid "Useful Links"
+msgstr "ลิงก์ที่เป็นประโยชน์"
+
+#. i18n: keyword: KleiUserID
+msgid "Klei User ID"
+msgstr "รหัสผู้ใช้ Klei"
+
+#. i18n: keyword: FirstSeen
+msgid "First Seen"
+msgstr "พบครั้งแรก"
+
+#. i18n: keyword: Change
+msgid "Change"
+msgstr "เปลี่ยน"
+
+#. i18n: keyword: KleiCommunity
+msgid "Klei Community"
+msgstr "ชุมชน Klei"
+
+#. i18n: keyword: OpenForums
+msgid "Open Forums"
+msgstr "เปิดฟอรัม"
+
+#. i18n: keyword: Newsletter
+msgid "Newsletter"
+msgstr "จดหมายข่าว"
+
+#. i18n: keyword: EditSubscriptions
+msgid "Edit Subscriptions"
+msgstr "แก้ไขการสมัครรับข่าวสาร"
+
+#. i18n: keyword: LearnMore
+msgid "Learn More"
+msgstr "ดูข้อมูลเพิ่มเติม"
+
+#. i18n: keyword: UnsubscribeFromEmails
+msgid "Unsubscribe from emails"
+msgstr "ยกเลิกการรับอีเมล"
+
+#. i18n: keyword: SignupForABeta
+msgid "Sign up for a Beta"
+msgstr "สมัครทดสอบเบต้า"
+
+#. i18n: keyword: DownloadPersonalData
+msgid "Download Personal Data"
+msgstr "ดาวน์โหลดข้อมูลส่วนบุคคล"
+
+#. i18n: keyword: GamePlayerID
+msgid "Player ID"
+msgstr "รหัสผู้เล่น"
+
+#. i18n: keyword: UserNotFound
+msgid "user not found"
+msgstr "ไม่พบผู้ใช้"
+
+#. i18n: keyword: ConnectedAccounts
+msgid "Connected Accounts"
+msgstr "บัญชีที่เชื่อมต่อแล้ว"
+
+#. i18n: keyword: ConnectAccountButton
+msgid "Connect Account"
+msgstr "เชื่อมต่อบัญชี"
+
+#. i18n: keyword: AddedOn
+msgid "Added On"
+msgstr "วันที่เพิ่ม"
+
+#. i18n: keyword: ChangeEmail
+msgid "Change Email"
+msgstr "เปลี่ยนอีเมล"
+
+#. i18n: keyword: ChangeEmailDescription
+msgid "This is the email associated with this account. It is what we use for important system alerts and account support."
+msgstr "นี่คือที่อยู่อีเมลที่ผูกกับบัญชีนี้ เราใช้สำหรับส่งการแจ้งเตือนสำคัญจากระบบและติดต่อเรื่องบัญชี"
+
+#. i18n: keyword: ChangeEmailInProgress
+msgid "We have sent a verification code to your new email address to authorize the change."
+msgstr "เราส่งรหัสยืนยันไปยังที่อยู่อีเมลใหม่ของคุณแล้ว เพื่อยืนยันการเปลี่ยนอีเมล"
+
+#. i18n: keyword: Profile
+msgid "Profile"
+msgstr "โปรไฟล์"
+
+#. i18n: keyword: Birthday
+msgid "Birthday"
+msgstr "วันเกิด"
+
+#. i18n: keyword: Month
+msgid "Month"
+msgstr "เดือน"
+
+#. i18n: keyword: Year
+msgid "Year"
+msgstr "ปี"
+
+#. i18n: keyword: ChangeBirthday
+msgid "Change Birthday"
+msgstr "เปลี่ยนวันเกิด"
+
+#. i18n: keyword: ChangeBirthdayDescription
+msgid "To comply with ESRB and PEGI communication standards, we are required to know your age to ensure we are sending only age appropriate content."
+msgstr "เพื่อให้เป็นไปตามมาตรฐานการสื่อสารของ ESRB และ PEGI เราจำเป็นต้องทราบอายุของคุณเพื่อส่งเฉพาะเนื้อหาที่เหมาะสมกับวัย"
+
+#. i18n: keyword: ChangeBirthdayDone
+msgid "Birthday successfully changed!"
+msgstr "เปลี่ยนวันเกิดเรียบร้อยแล้ว!"
+
+#. i18n: keyword: Inventory
+msgid "Inventory"
+msgstr "คลังไอเทม"
+
+#. i18n: keyword: HideSteamInventory
+msgid "Hide Steam Inventory"
+msgstr "ซ่อนคลังไอเทม Steam"
+
+#. i18n: keyword: HideSteamInventoryDescription
+msgid "Checking the boxes below will hide the items associated to your Klei games from Steam. You still own your items and will be able to see them in the games. If you want to make the inventory visible again, simply uncheck the boxes and save your changes."
+msgstr "การทำเครื่องหมายในช่องด้านล่างจะซ่อนไอเทมของเกม Klei ไม่ให้แสดงใน Steam คุณยังเป็นเจ้าของไอเทมและดูไอเทมเหล่านี้ในเกมได้ตามเดิม หากต้องการให้คลังไอเทมแสดงอีกครั้ง ให้เอาเครื่องหมายออกแล้วบันทึกการเปลี่ยนแปลง"
+
+#. i18n: keyword: InventoryHasBeenHidden
+msgid "Inventory has been hidden"
+msgstr "ซ่อนคลังไอเทมแล้ว"
+
+#. i18n: keyword: MarketingOptions
+msgid "Marketing Options"
+msgstr "การตั้งค่าอีเมลการตลาด"
+
+#. i18n: keyword: MarketingRequiresBirthday
+msgid "To edit marketing options, please set your birthday (in Profile)"
+msgstr "หากต้องการแก้ไขการตั้งค่าอีเมลการตลาด กรุณาระบุวันเกิดในโปรไฟล์"
+
+#. i18n: keyword: MarketingOptionsDescription
+msgid "Use these options to configure your newsletter subscription. Remember, you can unsubscribe at any time."
+msgstr "ใช้ตัวเลือกเหล่านี้เพื่อกำหนดการรับจดหมายข่าว คุณยกเลิกการสมัครรับข่าวสารได้ทุกเมื่อ"
+
+#. i18n: keyword: MarketingOptionsUnsubscribe
+msgid "I do not want to receive marketing emails"
+msgstr "ฉันไม่ต้องการรับอีเมลการตลาด"
+
+#. i18n: keyword: MarketingOptionsSubscribe
+msgid "I want to receive marketing emails (game news, special events, beta invites, sales, etc.)"
+msgstr "ฉันต้องการรับอีเมลการตลาด (ข่าวเกม กิจกรรมพิเศษ คำเชิญทดสอบเบต้า โปรโมชัน ฯลฯ)"
+
+#. i18n: keyword: MarketingOptionsDetails
+msgid "For more detailed information about each game, please select the boxes below:"
+msgstr "หากต้องการข้อมูลเพิ่มเติมเกี่ยวกับเกมใด ให้ทำเครื่องหมายในช่องของเกมนั้นด้านล่าง:"
+
+#. i18n: keyword: MarketingOptionsPending
+msgid "We have sent you an email to confirm your subscription to our mailing list."
+msgstr "เราส่งอีเมลให้คุณยืนยันการสมัครรับจดหมายข่าวแล้ว"
+
+#. i18n: keyword: MarketingOptionsArchived
+msgid "Your newsletter subscription has been archived due to recent changes in your account. We archive newsletter subscriptions when you request deletion of your Klei account or when you make repetitive changes in your marketing options. You can try to subscribe one more time. If this does not work, please contact support."
+msgstr "การสมัครรับจดหมายข่าวของคุณถูกเก็บเข้าคลังเนื่องจากมีการเปลี่ยนแปลงบัญชีเมื่อเร็ว ๆ นี้ เราจะเก็บรายการสมัครเข้าคลังเมื่อคุณขอลบบัญชี Klei หรือเปลี่ยนการตั้งค่าอีเมลการตลาดซ้ำ ๆ คุณลองสมัครใหม่ได้อีกครั้ง หากยังไม่สำเร็จ กรุณาติดต่อฝ่ายช่วยเหลือ"
+
+#. i18n: keyword: E_MARKETING_API_SERVICE_IS_OFFLINE
+msgid "The third-party service we use to manage your newsletter subscription is having problems processing our requests. Please try again later."
+msgstr "บริการภายนอกที่เราใช้จัดการจดหมายข่าวมีปัญหาในการประมวลผลคำขอ กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: LinkDiscordTitle
+msgid "Link Discord Account"
+msgstr "เชื่อมโยงบัญชี Discord"
+
+#. i18n: keyword: LinkDiscordDescription
+msgid "This will link your Discord Account to your Klei Account."
+msgstr "การดำเนินการนี้จะเชื่อมโยงบัญชี Discord กับบัญชี Klei ของคุณ"
+
+#. i18n: keyword: UnlinkDiscordTitle
+msgid "Unlink Discord Account"
+msgstr "ยกเลิกการเชื่อมโยงบัญชี Discord"
+
+#. i18n: keyword: ConnectAccountsTitle
+msgid "Connect Accounts"
+msgstr "เชื่อมต่อบัญชี"
+
+#. i18n: keyword: ConnectAccountsDescription
+msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
+msgstr "เชื่อมต่อบัญชี Klei กับบริการอื่น เช่น Twitch, Bilibili, Douyu และ Discord"
+
+#. i18n: keyword: MergeAccountTitle
+msgid "Merge An Account"
+msgstr "รวมบัญชี"
+
+#. i18n: keyword: MergeAccountInstructionsDescription
+msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are merging your own accounts and not someone else's, as the account merge process cannot be reversed."
+msgstr "หากใช้คอมพิวเตอร์สาธารณะหรือใช้เครื่องร่วมกับผู้อื่น แนะนำให้ใช้ “หน้าต่างไม่ระบุตัวตน” (หรือโหมดเทียบเท่า) ของเบราว์เซอร์ เพื่อให้แน่ใจว่าบัญชีที่กำลังรวมเป็นของคุณเอง เพราะการรวมบัญชีไม่สามารถย้อนกลับได้"
+
+#. i18n: keyword: MergeAccountInstructionsContinue
+#. i18n: keyword: LinkAccountInstructionsContinue
+msgid "Continue"
+msgstr "ดำเนินการต่อ"
+
+#. i18n: keyword: CurrentAccount
+msgid "Current Account"
+msgstr "บัญชีปัจจุบัน"
+
+#. i18n: keyword: ProviderConnectedTitle
+msgid "Connected"
+msgstr "เชื่อมต่อแล้ว"
+
+#. i18n: keyword: ProviderLinkedTitle
+msgid "Linked"
+msgstr "เชื่อมโยงแล้ว"
+
+#. i18n: keyword: ProviderLinkedID
+msgid "ID:"
+msgstr "รหัส:"
+
+#. i18n: keyword: ProviderNotLinked
+msgid "Not linked"
+msgstr "ยังไม่ได้เชื่อมโยง"
+
+#. i18n: keyword: LinkUnlinkAccountDescription
+msgid "Link your Klei Accounts from different platforms together or unlink an account."
+msgstr "เชื่อมโยงบัญชี Klei จากต่างแพลตฟอร์มเข้าด้วยกัน หรือยกเลิกการเชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountDescription
+msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
+msgstr "ขั้นตอนนี้จะ<b>เชื่อมโยง</b>บัญชี Klei จากต่างแพลตฟอร์มเข้าด้วยกัน เพื่อให้คุณใช้ไอเทมจากแพลตฟอร์มอื่นได้<b>ตราบใดที่บัญชียังเชื่อมโยงกันอยู่</b>"
+
+#. i18n: keyword: LinkAccountDescription2
+msgid "You can only link a single account per platform  (one Steam account, one Epic account, etc) and <b>you should only do this with accounts that you own</b>. These entitlements will not be transferred to linked accounts but rather you will be given a <b>read-only</b> copy which cannot be turned into spool or otherwise modified. You will be able to reverse this procedure if you make a mistake but to avoid abuse you must wait 30 days before trying again."
+msgstr "คุณเชื่อมโยงได้เพียงหนึ่งบัญชีต่อแพลตฟอร์ม (เช่น Steam หนึ่งบัญชี และ Epic หนึ่งบัญชี) และ<b>ควรเชื่อมโยงเฉพาะบัญชีที่คุณเป็นเจ้าของ</b> สิทธิ์ในไอเทมจะไม่ถูกโอนไปยังบัญชีที่เชื่อมโยง แต่คุณจะได้รับสำเนาแบบ<b>อ่านอย่างเดียว</b> ซึ่งนำไปแปลงเป็น Spools หรือแก้ไขไม่ได้ หากเชื่อมโยงผิด คุณสามารถย้อนการดำเนินการนี้ได้ แต่ต้องรอ 30 วันก่อนลองอีกครั้งเพื่อป้องกันการใช้งานในทางที่ผิด"
+
+#. i18n: keyword: LinkAccountCurrencyWarning
+msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
+msgstr "สกุลเงินทั้งหมด (Bolts of Cloth, คะแนน Klei และ Spools) <b>จะไม่ถูกใช้ร่วมกันหรือโอนไปยังบัญชีที่เชื่อมโยง</b> และจะอยู่ในบัญชีเดิม"
+
+#. i18n: keyword: LinkAccountButton
+msgid "Link Account"
+msgstr "เชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountLinking
+msgid "Linking..."
+msgstr "กำลังเชื่อมโยง…"
+
+#. i18n: keyword: MergeAccountDescription
+msgid "This process will allow one Klei account to be associated to multiple platforms. This is intended for when you have accounts on multiple platforms and want them all to be linked to a single Klei account."
+msgstr "ขั้นตอนนี้จะทำให้บัญชี Klei หนึ่งบัญชีใช้ได้กับหลายแพลตฟอร์ม มีไว้สำหรับผู้ที่มีบัญชีในหลายแพลตฟอร์มและต้องการรวมไว้ในบัญชี Klei เดียว"
+
+#. i18n: keyword: MergeAccountSelectDescription
+msgid "Please select the account you wish to keep. <b>You will lose your in-game progress on the other account.</b>"
+msgstr "กรุณาเลือกบัญชีที่ต้องการเก็บไว้ <b>คุณจะสูญเสียความคืบหน้าในเกมของอีกบัญชี</b>"
+
+#. i18n: keyword: MergeAutoMergeInto
+msgid "User <b>${userProfileA.data.KU}</b> will be merged into <b>${userProfileB.data.KU}</b>"
+msgstr "บัญชีผู้ใช้ <b>${userProfileA.data.KU}</b> จะถูกรวมเข้ากับ <b>${userProfileB.data.KU}</b>"
+
+#. i18n: keyword: MergeAutoNoEmail
+msgid "Email not linked"
+msgstr "ยังไม่ได้ผูกอีเมล"
+
+#. i18n: keyword: MergeAccountConsent
+msgid "Please click each checkbox to confirm that you have read and understand the following."
+msgstr "กรุณาทำเครื่องหมายทุกช่องเพื่อยืนยันว่าได้อ่านและเข้าใจข้อความต่อไปนี้"
+
+#. i18n: keyword: MergeAccountOptions
+msgid "Consent questions"
+msgstr "คำถามเพื่อขอความยินยอม"
+
+#. i18n: keyword: LinkConsent
+msgid "Consent"
+msgstr "ความยินยอม"
+
+#. i18n: keyword: ConfirmOperation
+msgid "Confirm"
+msgstr "ยืนยัน"
+
+#. i18n: keyword: MergeAccountConfirmation
+msgid "Please type in “merge accounts” but in UPPERCASE letters, to confirm:"
+msgstr "กรุณาพิมพ์ “MERGE ACCOUNTS” ด้วยตัวพิมพ์ใหญ่ทั้งหมดเพื่อยืนยัน:"
+
+#. i18n: keyword: MergeAccountButton
+msgid "I understand the consequences, merge these accounts"
+msgstr "ฉันเข้าใจผลที่จะเกิดขึ้น ให้รวมบัญชีเหล่านี้"
+
+#. i18n: keyword: MergeAccountSuccessTitle
+msgid "Successful Account Merge"
+msgstr "รวมบัญชีสำเร็จ"
+
+#. i18n: keyword: MergeAccountSuccessDescription
+msgid "The account merge operation was a success.</p><p>We have cleared your session to allow you to login with the new account.</p><p>If you have merged Epic and Steam and you have Griftlands on either platform, it will be granted on the other platform as well.</p><p>Remember you need to <strong>start the game at least once</strong> for us to be able to detect it."
+msgstr "รวมบัญชีเรียบร้อยแล้ว</p><p>เราสิ้นสุดเซสชันเดิมเพื่อให้คุณเข้าสู่ระบบด้วยบัญชีใหม่ได้</p><p>หากคุณรวมบัญชี Epic กับ Steam และมี Griftlands อยู่บนแพลตฟอร์มใดแพลตฟอร์มหนึ่ง คุณจะได้รับเกมนี้บนอีกแพลตฟอร์มด้วย</p><p>อย่าลืม<strong>เปิดเกมอย่างน้อยหนึ่งครั้ง</strong>เพื่อให้ระบบตรวจพบเกม"
+
+#. i18n: keyword: MergeAccountSuccessShortDescription
+msgid "The account merge operation was a success!"
+msgstr "รวมบัญชีเรียบร้อยแล้ว!"
+
+#. i18n: keyword: MergeAccountKeepThis
+msgid "Keep this account"
+msgstr "เก็บบัญชีนี้ไว้"
+
+#. i18n: keyword: MergeAccountMergeThis
+msgid "Merge this account"
+msgstr "รวมบัญชีนี้"
+
+#. i18n: keyword: MergeAccountCheckProfile
+msgid "Please double check this is the correct gaming account to merge."
+msgstr "กรุณาตรวจสอบอีกครั้งว่านี่คือบัญชีเกมที่ต้องการรวม"
+
+#. i18n: keyword: MergeAccountCheckProfileSelected
+msgid "Make sure this is the account you want to keep."
+msgstr "ตรวจสอบให้แน่ใจว่านี่คือบัญชีที่ต้องการเก็บไว้"
+
+#. i18n: keyword: MergeAccountCheckProfileUnselected
+msgid "You'll lose all your in-game progress in this account."
+msgstr "คุณจะสูญเสียความคืบหน้าในเกมทั้งหมดของบัญชีนี้"
+
+#. i18n: keyword: MergeAccountMerging
+msgid "Merging…"
+msgstr "กำลังรวมบัญชี…"
+
+#. i18n: keyword: MergeAccountDoNotLeave
+msgid "Please do not leave this page"
+msgstr "กรุณาอย่าออกจากหน้านี้"
+
+#. i18n: keyword: MergeAccountConsentQuestion1
+msgid "DO NOT use this if you do not own both accounts. Both accounts will be considered a single person and will not be able to play multiplayer games at the same time."
+msgstr "ห้ามใช้ขั้นตอนนี้หากคุณไม่ได้เป็นเจ้าของทั้งสองบัญชี ระบบจะถือว่าทั้งสองบัญชีเป็นของผู้เล่นคนเดียวกันและจะไม่สามารถใช้เล่นเกมแบบหลายผู้เล่นพร้อมกันได้"
+
+#. i18n: keyword: MergeAccountConsentQuestion2
+msgid "This process is permanent and cannot be reverted or changed."
+msgstr "การดำเนินการนี้มีผลถาวร ไม่สามารถย้อนกลับหรือเปลี่ยนแปลงได้"
+
+#. i18n: keyword: MergeAccountConsentQuestion3
+msgid "Once a platform is linked to a Klei Account it cannot be unlinked."
+msgstr "เมื่อเชื่อมโยงแพลตฟอร์มกับบัญชี Klei แล้ว จะไม่สามารถยกเลิกการเชื่อมโยงได้"
+
+#. i18n: keyword: MergeInProgressTitle
+msgid "Merge In Progress"
+msgstr "กำลังรวมบัญชี"
+
+#. i18n: keyword: MergeInProgressDescription
+msgid "You have been logged out because an interruption occurred while account merging was in progress. Please log in again to try to continue merging."
+msgstr "คุณออกจากระบบเนื่องจากเกิดการขัดจังหวะระหว่างรวมบัญชี กรุณาเข้าสู่ระบบอีกครั้งเพื่อพยายามรวมบัญชีต่อ"
+
+#. i18n: keyword: ContinueMergeTitle
+msgid "Continue Merge"
+msgstr "รวมบัญชีต่อ"
+
+#. i18n: keyword: ContinueMergeDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>, you will not be able to log in until the merge has been completed.<br>Please click the button below to continue merging."
+msgstr "ระบบกำลังรวมบัญชี <b>{{ .Data.SourceKU }}</b> เข้ากับ <b>{{ .Data.DestinationKU }}</b> คุณจะเข้าสู่ระบบไม่ได้จนกว่าจะรวมบัญชีเสร็จ<br>กรุณากดปุ่มด้านล่างเพื่อรวมบัญชีต่อ"
+
+#. i18n: keyword: ContinueMergeShortDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>.<br>Please click the button below to continue merging."
+msgstr "ระบบกำลังรวมบัญชี <b>{{ .Data.SourceKU }}</b> เข้ากับ <b>{{ .Data.DestinationKU }}</b><br>กรุณากดปุ่มด้านล่างเพื่อรวมบัญชีต่อ"
+
+#. i18n: keyword: ContinueMergeButton
+msgid "Continue Merging"
+msgstr "รวมบัญชีต่อ"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_NOT_SUPPORTED
+msgid "Unfortunately, the gaming platform you are trying to merge does not have the capabilities to execute this operation yet."
+msgstr "แพลตฟอร์มเกมที่คุณต้องการรวมบัญชียังไม่รองรับการดำเนินการนี้"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_INVALID_CONSENT
+msgid "Invalid user consent, you need to read the account merge instructions very carefully."
+msgstr "การยืนยันความยินยอมไม่ถูกต้อง กรุณาอ่านคำแนะนำในการรวมบัญชีอย่างละเอียด"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_MISSING_DATA
+msgid "It is impossible to merge your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the two accounts you are going to merge are correct."
+msgstr "ยังรวมบัญชีไม่ได้เนื่องจากข้อมูลบางส่วนขาดหายไป กรุณาออกจากระบบแล้วเริ่มใหม่ ตรวจสอบว่าเบราว์เซอร์ยอมรับคุกกี้และบัญชีทั้งสองเป็นบัญชีที่ต้องการรวมจริง"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_BANNED
+msgid "We cannot merge your accounts because one of them is banned."
+msgstr "รวมบัญชีไม่ได้เนื่องจากบัญชีหนึ่งถูกแบน"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PASSWORD_RESET
+msgid "It appears your password was reset some time ago but you never finished the verification process."
+msgstr "ดูเหมือนว่าคุณรีเซ็ตรหัสผ่านไปก่อนหน้านี้ แต่ยังยืนยันไม่เสร็จ"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_MARKED_FOR_DELETION
+msgid "We cannot merge your accounts because one of them is marked for deletion."
+msgstr "รวมบัญชีไม่ได้เนื่องจากบัญชีหนึ่งอยู่ระหว่างรอการลบ"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_NOTHING_TO_MERGE
+msgid "There is nothing to merge for this account."
+msgstr "บัญชีนี้ไม่มีข้อมูลให้รวม"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.EpicID
+msgid "You already merged your Epic Games account."
+msgstr "คุณรวมบัญชี Epic Games ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.SteamID
+msgid "You already merged your Steam account."
+msgstr "คุณรวมบัญชี Steam ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
+msgid "You already merged your Xbox Network account."
+msgstr "คุณรวมบัญชี Xbox Network ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
+msgid "You already merged your Nintendo account."
+msgstr "คุณรวมบัญชี Nintendo ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
+msgid "You already merged your WeGame account."
+msgstr "คุณรวมบัญชี WeGame ไว้แล้ว"
+
+#. i18n: keyword: LinkUnlinkAccountTitle
+msgid "Link or Unlink An Account"
+msgstr "เชื่อมโยงหรือยกเลิกการเชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountTitle
+msgid "Link An Account"
+msgstr "เชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountInstructionsDescription
+msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are linking your own accounts and not someone else's."
+msgstr "หากใช้คอมพิวเตอร์สาธารณะหรือใช้เครื่องร่วมกับผู้อื่น แนะนำให้เปิดหน้าต่างไม่ระบุตัวตนของเบราว์เซอร์ (หรือโหมดเทียบเท่า) เพื่อให้แน่ใจว่าบัญชีที่กำลังเชื่อมโยงเป็นของคุณเอง"
+
+#. i18n: keyword: LinkAccountSuccessTitle
+msgid "Successful Account Link"
+msgstr "เชื่อมโยงบัญชีสำเร็จ"
+
+#. i18n: keyword: LinkAccountSuccessDescription
+#. i18n: keyword: LinkAccountSuccessShortDescription
+msgid "The account link operation was a success!"
+msgstr "เชื่อมโยงบัญชีเรียบร้อยแล้ว!"
+
+#. i18n: keyword: LinkAccountFailedTitle
+msgid "Account Linking Failed"
+msgstr "เชื่อมโยงบัญชีไม่สำเร็จ"
+
+#. i18n: keyword: LinkAccountFailedErrorDescription
+msgid "An error has occured while linking the following accounts:"
+msgstr "เกิดข้อผิดพลาดระหว่างเชื่อมโยงบัญชีต่อไปนี้:"
+
+#. i18n: keyword: LinkAccountFailedDescription
+#. i18n: keyword: UnlinkAccountFailedDescription
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
+msgstr "คุณออกจากระบบแล้ว กรุณาเข้าสู่ระบบแล้วลองอีกครั้ง หรือ<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>ติดต่อฝ่ายช่วยเหลือ</a>เพื่อขอความช่วยเหลือเพิ่มเติม"
+
+#. i18n: keyword: UnlinkAccountsTitle
+msgid "Unlink Accounts"
+msgstr "ยกเลิกการเชื่อมโยงบัญชี"
+
+#. i18n: keyword: UnlinkAccountsDesc
+msgid "Are you sure you want to unlink <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> from:"
+msgstr "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการเชื่อมโยง <b>{{ .Data.KUToUnlink }} ({{ .Data.AuthProvidersToUnlink }})</b> ออกจากบัญชีต่อไปนี้:"
+
+#. i18n: keyword: UnlinkAccountsWarning
+msgid "If you continue, you will not be able to link a {{ .Data.AuthProvidersToUnlink }} account to this account again for 30 days."
+msgstr "หากดำเนินการต่อ คุณจะไม่สามารถเชื่อมโยงบัญชี {{ .Data.AuthProvidersToUnlink }} กับบัญชีนี้ได้อีกเป็นเวลา 30 วัน"
+
+#. i18n: keyword: UnlinkAccountsContinue
+msgid "Continue To Unlink"
+msgstr "ดำเนินการยกเลิกการเชื่อมโยง"
+
+#. i18n: keyword: UnlinkAccountSuccessTitle
+msgid "Successful Account Unlink"
+msgstr "ยกเลิกการเชื่อมโยงบัญชีสำเร็จ"
+
+#. i18n: keyword: UnlinkAccountSuccessDesc
+msgid "You have successfully unlinked your accounts!"
+msgstr "ยกเลิกการเชื่อมโยงบัญชีเรียบร้อยแล้ว!"
+
+#. i18n: keyword: UnlinkAccountFailedTitle
+msgid "Account Unlinking Failed"
+msgstr "ยกเลิกการเชื่อมโยงบัญชีไม่สำเร็จ"
+
+#. i18n: keyword: UnlinkAccountFailedErrorDescription
+msgid "An error has occured while unlinking your accounts."
+msgstr "เกิดข้อผิดพลาดระหว่างยกเลิกการเชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountWarningsTitle
+msgid "Warning"
+msgstr "คำเตือน"
+
+#. i18n: keyword: LinkAccountWarningsSubtitle
+msgid "You need to fix these issues"
+msgstr "คุณต้องแก้ไขปัญหาเหล่านี้"
+
+#. i18n: keyword: LinkAccountFixWarnings
+msgid "Fix Warnings"
+msgstr "แก้ไขปัญหา"
+
+#. i18n: keyword: LinkAccountWarningsList
+msgid "The following error(s) occured while trying to link accounts:"
+msgstr "เกิดข้อผิดพลาดต่อไปนี้ขณะพยายามเชื่อมโยงบัญชี:"
+
+#. i18n: keyword: LinkAccountDate
+msgid "Account creation date"
+msgstr "วันที่สร้างบัญชี"
+
+#. i18n: keyword: LinkAccountEmail
+msgid "Klei Account email"
+msgstr "อีเมลบัญชี Klei"
+
+#. i18n: keyword: LinkAccountReadyButton
+msgid "Link accounts"
+msgstr "เชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkAccountConfirmation
+msgid "Please type in \"link accounts\" but in UPPERCASE letters, to confirm:"
+msgstr "กรุณาพิมพ์ “LINK ACCOUNTS” ด้วยตัวพิมพ์ใหญ่ทั้งหมดเพื่อยืนยัน:"
+
+#. i18n: keyword: LinkUnlinkInProgressTitle
+msgid "Account Link or Unlink In Progress"
+msgstr "กำลังเชื่อมโยงหรือยกเลิกการเชื่อมโยงบัญชี"
+
+#. i18n: keyword: LinkUnlinkInProgressDescription
+msgid "You have been logged out because an interruption occurred while account linking or unlinking was in progress. Please log in again to try to continue the process."
+msgstr "ระบบนำคุณออกจากระบบเนื่องจากเกิดการขัดจังหวะระหว่างเชื่อมโยงหรือยกเลิกการเชื่อมโยงบัญชี กรุณาเข้าสู่ระบบอีกครั้งเพื่อลองดำเนินการต่อ"
+
+#. i18n: keyword: LinkAccountCooldownDesc
+msgid "You have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "คุณเพิ่งยกเลิกการเชื่อมโยงบัญชี {{ .Data.PlatformName }} คุณลองเชื่อมโยงอีกครั้งได้ในอีก <b>{{ .Data.CooldownDays }} วัน</b>"
+
+#. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
+msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
+msgstr "แพลตฟอร์มเกมที่คุณต้องการเชื่อมโยงบัญชียังไม่รองรับการดำเนินการนี้"
+
+#. i18n: keyword: E_ACCOUNT_LINK_MISSING_DATA
+msgid "It is impossible to link your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the accounts you are going to link are correct."
+msgstr "ยังเชื่อมโยงบัญชีไม่ได้เนื่องจากข้อมูลบางส่วนขาดหายไป กรุณาออกจากระบบแล้วเริ่มใหม่ ตรวจสอบว่าเบราว์เซอร์ยอมรับคุกกี้และบัญชีที่กำลังเชื่อมโยงเป็นบัญชีที่ถูกต้อง"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_EMAIL_NOT_VALIDATED
+msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
+msgstr "กรุณายืนยันที่อยู่อีเมลในบัญชี Klei ทั้งสองบัญชี แล้วเริ่มขั้นตอนอีกครั้ง"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.EpicID
+msgid "You already linked your Epic Games account."
+msgstr "คุณเชื่อมโยงบัญชี Epic Games ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.SteamID
+msgid "You already linked your Steam account."
+msgstr "คุณเชื่อมโยงบัญชี Steam ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
+msgid "You already linked your Xbox Network account."
+msgstr "คุณเชื่อมโยงบัญชี Xbox Network ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
+msgid "You already linked your Nintendo account."
+msgstr "คุณเชื่อมโยงบัญชี Nintendo ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.RailID
+msgid "You already linked your WeGame account."
+msgstr "คุณเชื่อมโยงบัญชี WeGame ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.PSNID
+msgid "You already linked your account for PlayStation®."
+msgstr "คุณเชื่อมโยงบัญชี PlayStation® ไว้แล้ว"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_DIFFERENT_EMAIL
+msgid "Please update your *Klei* accounts to use the same email address and start the process again."
+msgstr "กรุณาตั้งให้บัญชี *Klei* ของคุณใช้ที่อยู่อีเมลเดียวกัน แล้วเริ่มขั้นตอนอีกครั้ง"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_IN_PROGRESS
+msgid "Your account is currently in the process of a linking or unlinking operation. Please log out and log back in to complete the process."
+msgstr "บัญชีของคุณอยู่ระหว่างการเชื่อมโยงหรือยกเลิกการเชื่อมโยง กรุณาออกจากระบบแล้วเข้าสู่ระบบใหม่เพื่อดำเนินการให้เสร็จ"
+
+#. i18n: keyword: E_ACCOUNT_LINK_WARNING_COOLDOWN
+msgid "You have recently unlinked this gaming platform. Please wait before linking again."
+msgstr "คุณเพิ่งยกเลิกการเชื่อมโยงบัญชีจากแพลตฟอร์มเกมนี้ กรุณารอก่อนเชื่อมโยงอีกครั้ง"
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_KU_NOT_LINKED
+msgid "The account you are trying to unlink is not linked to your current account."
+msgstr "บัญชีที่คุณพยายามยกเลิกการเชื่อมโยงไม่ได้เชื่อมโยงกับบัญชีปัจจุบันของคุณ"
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_UNLINK_IN_PROGRESS
+msgid "Your account is currently in the process of an unlinking operation. Please log out and log back in to complete the process."
+msgstr "บัญชีของคุณอยู่ระหว่างการยกเลิกการเชื่อมโยง กรุณาออกจากระบบแล้วเข้าสู่ระบบใหม่เพื่อดำเนินการให้เสร็จ"
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_LINK_IN_PROGRESS
+msgid "Your account is currently in the process of a linking operation. Please log out and log back in to complete the process."
+msgstr "บัญชีของคุณอยู่ระหว่างการเชื่อมโยง กรุณาออกจากระบบแล้วเข้าสู่ระบบใหม่เพื่อดำเนินการให้เสร็จ"
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_UNLINK_IN_PROGRESS
+msgid "The account you are trying to unlink is currently in the process of an unlinking operation. Please log in to that account to complete the process."
+msgstr "บัญชีที่คุณพยายามยกเลิกการเชื่อมโยงกำลังอยู่ระหว่างการยกเลิกการเชื่อมโยง กรุณาเข้าสู่ระบบด้วยบัญชีนั้นเพื่อดำเนินการให้เสร็จ"
+
+#. i18n: keyword: E_ACCOUNT_UNLINK_OTHER_USER_LINK_IN_PROGRESS
+msgid "The account you are trying to unlink is currently in the process of a linking operation. Please log in to that account to complete the process."
+msgstr "บัญชีที่คุณพยายามยกเลิกการเชื่อมโยงกำลังอยู่ระหว่างการเชื่อมโยง กรุณาเข้าสู่ระบบด้วยบัญชีนั้นเพื่อดำเนินการให้เสร็จ"
+
+#. i18n: keyword: OwnershipDescription
+msgid "Use this page to get access to the games you already own in a different gaming platform."
+msgstr "ใช้หน้านี้เพื่อเข้าเล่นเกมที่คุณเป็นเจ้าของบนแพลตฟอร์มเกมอื่นอยู่แล้ว"
+
+#. i18n: keyword: OwnershipTableDescription
+msgid "The table below shows you the ownership status of your games in different gaming platforms."
+msgstr "ตารางด้านล่างแสดงสถานะการเป็นเจ้าของเกมของคุณบนแต่ละแพลตฟอร์ม"
+
+#. i18n: keyword: OwnershipGrantingText
+msgid "Game granting is in progress. This operation may take several minutes, in the meantime you can visit the game ownership page for updates. We appreciate your patience and hope you enjoy playing the game with your friends."
+msgstr "กำลังมอบสิทธิ์เข้าเล่นเกม ขั้นตอนนี้อาจใช้เวลาหลายนาที ระหว่างนี้คุณตรวจสอบสถานะล่าสุดได้ที่หน้าสิทธิ์การเป็นเจ้าของเกม ขอบคุณที่รอ และขอให้สนุกกับการเล่นเกมกับเพื่อน ๆ"
+
+#. i18n: keyword: OwnershipPageButton
+msgid "Visit Game Ownership Page"
+msgstr "ดูหน้าสิทธิ์การเป็นเจ้าของเกม"
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_BOUGHT
+msgid "Purchased"
+msgstr "ซื้อแล้ว"
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_GRANTED
+msgid "Granted by Klei"
+msgstr "ได้รับสิทธิ์จาก Klei"
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANTING
+msgid "Granting..."
+msgstr "กำลังมอบสิทธิ์…"
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANT_AVAILABLE
+msgid "Available for free"
+msgstr "รับได้ฟรี"
+
+#. i18n: keyword: OWNERSHIP_STATUS_TEMPORARY
+msgid "Temporarily allowed"
+msgstr "ได้รับสิทธิ์ชั่วคราว"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNOWNED
+msgid "Not owned"
+msgstr "ไม่ได้เป็นเจ้าของ"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_TEMPORARY
+msgid "Temporary error, please retry later"
+msgstr "เกิดข้อผิดพลาดชั่วคราว กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_PERMANENT
+msgid "Unknown Status"
+msgstr "ไม่ทราบสถานะ"
+
+#. i18n: keyword: DeleteAccount
+msgid "Delete Account"
+msgstr "ลบบัญชี"
+
+#. i18n: keyword: UnlinkThis
+msgid "Unlink"
+msgstr "ยกเลิกการเชื่อมโยง"
+
+#. i18n: keyword: DisconnectThis
+msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
+msgstr "ยกเลิกการเชื่อมต่อ {{ .Data.ConnectedAccount.PlatformName }}"
+
+#. i18n: keyword: UnlinkThisQuestion
+msgid "Are you sure you want to unlink your"
+msgstr "แน่ใจหรือไม่ว่าต้องการยกเลิกการเชื่อมโยงกับบัญชี"
+
+#. i18n: keyword: DisconnectThisQuestion
+msgid "Are you sure you want to disconnect your {{ .Data.ConnectedAccount.PlatformName }}?"
+msgstr "แน่ใจหรือไม่ว่าต้องการยกเลิกการเชื่อมต่อบัญชี {{ .Data.ConnectedAccount.PlatformName }} ของคุณ?"
+
+#. i18n: keyword: DisconnectAccount
+msgid "Disconnect Account"
+msgstr "ยกเลิกการเชื่อมต่อบัญชี"
+
+#. i18n: keyword: DeleteAccountDescription
+msgid "Once you delete your account, there is no going back. Please be certain."
+msgstr "เมื่อลบบัญชีแล้วจะย้อนกลับไม่ได้ โปรดตรวจสอบให้แน่ใจก่อนดำเนินการ"
+
+#. i18n: keyword: DeleteAccountAreYouSure
+msgid "Are you absolutely sure?"
+msgstr "คุณแน่ใจจริง ๆ หรือไม่?"
+
+#. i18n: keyword: MustReadAllWarnings
+msgid "Unexpected bad things will happen if you don’t read this!"
+msgstr "โปรดอ่านคำเตือนทั้งหมดเพื่อไม่ให้เกิดผลที่คุณไม่คาดคิด!"
+
+#. i18n: keyword: DeleteAccountExplanation
+msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account (${platformID}) will be banned for 30 days, and all records will be destroyed forever including progress, items and entitlements.</strong>"
+msgstr "เมื่อคุณส่งคำขอ ระบบจะดำเนินการลบ<b>บัญชี Klei</b> และข้อมูลระบุตัวบุคคลทั้งหมดที่เกี่ยวข้องกับบัญชีของคุณออกจากระบบของเราอย่างถาวร ยกเว้นข้อมูลธุรกรรมทางการเงินและข้อมูลเกี่ยวกับการใช้งานในทางที่ผิด</p><p><b>โปรดทราบ: ไม่สามารถย้อนกลับการดำเนินการนี้ได้ ข้อมูลทั้งหมดจะถูกลบจนหมดและไม่สามารถกู้คืนได้</b></p><p><strong>คุณจะเล่นเกมที่ต้องใช้บัญชี Klei ไม่ได้อีก (Don’t Starve Together และ Hot Lava) บัญชี {{.PlatformName}} (${platformID}) จะถูกแบน 30 วัน และข้อมูลทั้งหมดจะถูกลบถาวร รวมถึงความคืบหน้า ไอเทม และสิทธิ์ที่ได้รับ</strong>"
+
+#. i18n: keyword: DeleteAccountOptions
+msgid "Check the boxes to confirm you understand what is going to happen:"
+msgstr "ทำเครื่องหมายในช่องเพื่อยืนยันว่าคุณเข้าใจผลที่จะเกิดขึ้น:"
+
+#. i18n: keyword: DeleteAccountOptionsProgress
+msgid "Delete my progress in Klei games"
+msgstr "ลบความคืบหน้าของฉันในเกมของ Klei"
+
+#. i18n: keyword: DeleteAccountOptionsInventory
+msgid "Delete all the items in my game inventory"
+msgstr "ลบไอเทมทั้งหมดในคลังไอเทมในเกมของฉัน"
+
+#. i18n: keyword: DeleteAccountOptionsPurchases
+msgid "Delete items from my Steam inventory, including purchased items"
+msgstr "ลบไอเทมจากคลัง Steam ของฉัน รวมถึงไอเทมที่ซื้อมา"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayDST
+msgid "I do not want to play Don’t Starve Together anymore"
+msgstr "ฉันไม่ต้องการเล่น Don’t Starve Together อีกต่อไป"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayHL
+msgid "I do not want to play Hot Lava anymore"
+msgstr "ฉันไม่ต้องการเล่น Hot Lava อีกต่อไป"
+
+#. i18n: keyword: DeleteAccountOptionsBanAccount
+msgid "Ban my {{.PlatformName}} account from playing Klei games for a MINIMUM of 30 days"
+msgstr "แบนบัญชี {{.PlatformName}} ของฉันไม่ให้เล่นเกมของ Klei อย่างน้อย 30 วัน"
+
+#. i18n: keyword: DeleteAccountOptionsUnlink
+msgid "Unlink this account from my {{.LinkedAccounts}} account(s)."
+msgstr "ยกเลิกการเชื่อมโยงบัญชีนี้กับบัญชี {{.LinkedAccounts}} ของฉัน"
+
+#. i18n: keyword: DeleteAccountConfirm
+msgid "Confirm Deletion"
+msgstr "ยืนยันการลบ"
+
+#. i18n: keyword: DeleteAccountConfirmation
+msgid "Please type in “delete my account” but in UPPERCASE letters, to confirm:"
+msgstr "กรุณาพิมพ์ “DELETE MY ACCOUNT” ด้วยตัวพิมพ์ใหญ่ทั้งหมดเพื่อยืนยัน:"
+
+#. i18n: keyword: DeleteAccountReason
+msgid "Please explain the reason for the account deletion:"
+msgstr "กรุณาระบุสาเหตุที่ต้องการลบบัญชี:"
+
+#. i18n: keyword: DeleteAccountButton
+msgid "I understand the consequences, delete this account"
+msgstr "ฉันเข้าใจผลที่จะเกิดขึ้น ให้ลบบัญชีนี้"
+
+#. i18n: keyword: VerifyAccountDeletionTitle
+msgid "Verify Account Deletion"
+msgstr "ยืนยันการลบบัญชี"
+
+#. i18n: keyword: VerifyAccountDeletionDescription
+msgid "We emailed you a verification code to confirm the deletion of your account, please copy the code, and paste it into the form below.</p><p>If you didn’t receive the verification code, click “Cancel”, make sure your email is correct, and start the process again.</p><p>If you didn’t request the deletion of your account, then someone else with access to your {{.PlatformName}} account did it on your behalf. Click “Cancel” to stop the process entirely, and then change the password of your {{.PlatformName}} account to prevent this from happening again."
+msgstr "เราส่งรหัสยืนยันการลบบัญชีทางอีเมลแล้ว กรุณาคัดลอกรหัสแล้ววางลงในแบบฟอร์มด้านล่าง</p><p>หากไม่ได้รับรหัสยืนยัน ให้กด “ยกเลิก” ตรวจสอบว่าที่อยู่อีเมลถูกต้อง แล้วเริ่มดำเนินการใหม่</p><p>หากคุณไม่ได้ขอลบบัญชี แสดงว่ามีผู้อื่นที่เข้าถึงบัญชี {{.PlatformName}} ของคุณส่งคำขอแทน ให้กด “ยกเลิก” เพื่อหยุดขั้นตอนทั้งหมด แล้วเปลี่ยนรหัสผ่านบัญชี {{.PlatformName}} เพื่อป้องกันไม่ให้เกิดเหตุการณ์นี้ซ้ำ"
+
+#. i18n: keyword: VerifyAccountDeletionCode
+msgid "Verification Code"
+msgstr "รหัสยืนยัน"
+
+#. i18n: keyword: VerifyAccountDeletionProceed
+msgid "Proceed"
+msgstr "ดำเนินการต่อ"
+
+#. i18n: keyword: CancelOperation
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#. i18n: keyword: ExportData
+msgid "Export Data"
+msgstr "ส่งออกข้อมูล"
+
+#. i18n: keyword: ExportDataShortDescription
+msgid "We can arrange for a report of your account details as controlled by Klei."
+msgstr "เราสามารถจัดทำรายงานข้อมูลบัญชีของคุณส่วนที่อยู่ภายใต้การดูแลของ Klei ได้"
+
+#. i18n: keyword: CreatorProgram
+msgid "Klei Creator Program"
+msgstr "โครงการครีเอเตอร์ Klei"
+
+#. i18n: keyword: CreatorProgramInfoHeader
+msgid "Creator Program Info and Consent"
+msgstr "ข้อมูลโครงการครีเอเตอร์และการให้ความยินยอม"
+
+#. i18n: keyword: CreatorProgramInfoDescription
+msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
+msgstr "ขอบคุณที่สนใจโครงการครีเอเตอร์ Klei<p>โครงการนี้เป็นช่องทางให้เราได้ขอบคุณครีเอเตอร์ที่ให้การสนับสนุน โดยช่วยให้ครีเอเตอร์มีส่วนร่วมกับแฟน ๆ เมื่อสร้างคอนเทนต์เกี่ยวกับเกมของเรา</p><p>โครงการนี้เปิดรับครีเอเตอร์ไม่ว่าช่องจะมีผู้ติดตามมากหรือน้อย แต่เพื่อให้เป็นไปตามจุดประสงค์ของโครงการ เราขอให้ครีเอเตอร์เป็นที่รู้จักในชุมชนพอสมควรก่อนเข้าร่วม</p><p>หากต้องการทราบข้อมูลเพิ่มเติมเกี่ยวกับโครงการและสิทธิประโยชน์ โปรดอ่าน<a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>บทความของเราที่นี่</a></p>"
+
+#. i18n: keyword: CreatorProgramInfoConsent
+msgid "If you would like to apply, please confirm the following."
+msgstr "หากต้องการสมัคร โปรดยืนยันข้อความต่อไปนี้"
+
+#. i18n: keyword: CreatorProgramInfoConsentItem1
+msgid "You understand that benefits provided by the Creator Program are not guaranteed and may be discontinued at any time."
+msgstr "คุณเข้าใจว่าโครงการครีเอเตอร์ไม่รับประกันสิทธิประโยชน์ และอาจยุติการให้สิทธิประโยชน์ได้ทุกเมื่อ"
+
+#. i18n: keyword: CreatorProgramInfoConsentItem2
+msgid "You understand that participation in the Creator Program is not an endorsement nor does it constitute a business relationship with Klei Entertainment."
+msgstr "คุณเข้าใจว่าการเข้าร่วมโครงการครีเอเตอร์ไม่ได้หมายความว่า Klei Entertainment ให้การรับรองคุณ และไม่ก่อให้เกิดความสัมพันธ์ทางธุรกิจกับ Klei Entertainment"
+
+#. i18n: keyword: CreatorProgramInfoConsentItem3
+msgid "You understand that you are to remain a community member in good standing and while not bound by Klei’s Community Guidelines, you will act in good faith with other community members and Creators."
+msgstr "คุณเข้าใจว่าคุณต้องรักษาสถานะสมาชิกที่ดีในชุมชน และแม้จะไม่อยู่ภายใต้ข้อบังคับของแนวทางชุมชน Klei คุณจะปฏิบัติต่อสมาชิกชุมชนและครีเอเตอร์คนอื่น ๆ ด้วยความสุจริตใจ"
+
+#. i18n: keyword: CreatorProgramInfoConsentItem4
+msgid "Klei expects nothing in return as a member of the program. However, we do expect members to act in good faith and may remove benefits from the program if we believe the program is being misused or your behavior is harmful to the community."
+msgstr "Klei ไม่ได้คาดหวังสิ่งตอบแทนจากสมาชิกโครงการ แต่เราคาดหวังให้สมาชิกปฏิบัติด้วยความสุจริตใจ และอาจยกเลิกสิทธิประโยชน์หากเราเห็นว่ามีการใช้โครงการในทางที่ผิด หรือพฤติกรรมของคุณส่งผลเสียต่อชุมชน"
+
+#. i18n: keyword: CreatorProgramSignupInfo
+msgid "When you sign up, we will review your application. If approved, you will be added to our program and provided a link to the Creator Discord server where you can find additional information about the program."
+msgstr "เมื่อสมัครแล้ว เราจะตรวจสอบใบสมัครของคุณ หากได้รับอนุมัติ คุณจะได้เข้าร่วมโครงการและได้รับลิงก์เข้าเซิร์ฟเวอร์ Discord สำหรับครีเอเตอร์ ซึ่งมีข้อมูลเพิ่มเติมเกี่ยวกับโครงการ"
+
+#. i18n: keyword: CreatorProgramSignupAgree
+msgid "I understand and agree. I would like to sign-up."
+msgstr "ฉันเข้าใจและยอมรับ และต้องการสมัครเข้าร่วม"
+
+#. i18n: keyword: CreatorProgramApplyButton
+msgid "Apply"
+msgstr "สมัครเข้าร่วม"
+
+#. i18n: keyword: CreatorYouTubeContentCheck
+msgid "I mainly provide YouTube content"
+msgstr "ฉันสร้างคอนเทนต์บน YouTube เป็นหลัก"
+
+#. i18n: keyword: CreatorYouTubeInfo
+msgid "<p>Please provide the Channel ID of your YouTube channel below.<br>The instructions to find your YouTube Channel ID are <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">here.</a></p><p><b>The email address listed in your YouTube \"About\" page must be the same as the verified email address for your Klei Account.</b></p>"
+msgstr "<p>กรุณาระบุรหัสช่อง YouTube ของคุณด้านล่าง<br>ดูวิธีหารหัสช่อง YouTube ได้<a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">ที่นี่</a></p><p><b>อีเมลที่ระบุในหน้า “เกี่ยวกับ” ของช่อง YouTube ต้องตรงกับอีเมลที่ยืนยันแล้วของบัญชี Klei ของคุณ</b></p>"
+
+#. i18n: keyword: CreatorBilibiliVerificationStepsDesc
+msgid "Please follow the steps below to verify your Bilibili account:"
+msgstr "กรุณาทำตามขั้นตอนด้านล่างเพื่อยืนยันบัญชี Bilibili:"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep1
+msgid "Provide a link to your Bilibili profile"
+msgstr "ระบุลิงก์ไปยังโปรไฟล์ Bilibili ของคุณ"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep2
+msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "ใส่รหัสต่อไปนี้ในคำอธิบายโปรไฟล์ Bilibili ของคุณ: <b>${verificationCode}</b> (นำรหัสออกได้เมื่อใบสมัครได้รับอนุมัติแล้ว)"
+
+#. i18n: keyword: CreatorDouyuVerificationStepsDesc
+msgid "Please follow the steps below to verify your Douyu account:"
+msgstr "กรุณาทำตามขั้นตอนด้านล่างเพื่อยืนยันบัญชี Douyu:"
+
+#. i18n: keyword: CreatorDouyuVerificationStep1
+msgid "Provide a link to your Douyu profile"
+msgstr "ระบุลิงก์ไปยังโปรไฟล์ Douyu ของคุณ"
+
+#. i18n: keyword: CreatorDouyuVerificationStep2
+msgid "Put the following code in the description of your Douyu profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "ใส่รหัสต่อไปนี้ในคำอธิบายโปรไฟล์ Douyu ของคุณ: <b>${verificationCode}</b> (นำรหัสออกได้เมื่อใบสมัครได้รับอนุมัติแล้ว)"
+
+#. i18n: keyword: ChannelID
+msgid "Channel ID"
+msgstr "รหัสช่อง"
+
+#. i18n: keyword: Limit
+msgid "Limit"
+msgstr "จำนวนสูงสุด"
+
+#. i18n: keyword: Available
+msgid "Available"
+msgstr "ที่มีอยู่"
+
+#. i18n: keyword: MoreInfo
+msgid "More Info"
+msgstr "ข้อมูลเพิ่มเติม"
+
+#. i18n: keyword: E_EXPORT_DATA_RECENTLY_USED
+msgid "It appears that you already downloaded your data less than 24 hours ago.<br><br>Please wait until tomorrow to download another copy of your data.<br><br>We appreciate your patience."
+msgstr "ดูเหมือนว่าคุณเพิ่งดาวน์โหลดข้อมูลไปเมื่อไม่ถึง 24 ชั่วโมงก่อน<br><br>กรุณารอถึงพรุ่งนี้จึงจะดาวน์โหลดสำเนาข้อมูลอีกครั้งได้<br><br>ขอบคุณที่รอ"
+
+#. i18n: keyword: DownloadData
+msgid "Download Data"
+msgstr "ดาวน์โหลดข้อมูล"
+
+#. i18n: keyword: DownloadingData
+msgid "Downloading Data..."
+msgstr "กำลังดาวน์โหลดข้อมูล…"
+
+#. i18n: keyword: CreatorHubTitle
+msgid "Creator Hub"
+msgstr "ศูนย์ครีเอเตอร์"
+
+#. i18n: keyword: CreatorRewardRedeem
+#. i18n: keyword: RewardItemReedem
+msgid "Redeem"
+msgstr "แลก"
+
+#. i18n: keyword: CreatorCreateRewardLinks
+msgid "Create links"
+msgstr "สร้างลิงก์หลายรายการ"
+
+#. i18n: keyword: CreatorCreateRewardLinksSingular
+msgid "Create link"
+msgstr "สร้างลิงก์"
+
+#. i18n: keyword: CreatorCreatorName
+msgid "Your Creator Name"
+msgstr "ชื่อครีเอเตอร์ของคุณ"
+
+#. i18n: keyword: CreatorGiveawayName
+msgid "Giveaway Name"
+msgstr "ชื่อกิจกรรมแจกของรางวัล"
+
+#. i18n: keyword: CreatorRewardLinkSingle
+msgid "Single link"
+msgstr "ลิงก์เดียว"
+
+#. i18n: keyword: CreatorRewardLinkMultiple
+msgid "Multiple links"
+msgstr "หลายลิงก์"
+
+#. i18n: keyword: CreatorRewardLinkSingleExplanation
+msgid "Create a single link that can be redeemed by multiple people."
+msgstr "สร้างลิงก์เดียวที่หลายคนสามารถใช้แลกรางวัลได้"
+
+#. i18n: keyword: CreatorRewardLinkMultipleExplanation
+msgid "Create multiple links that can each be redeemed by one person."
+msgstr "สร้างหลายลิงก์ โดยแต่ละลิงก์ใช้แลกรางวัลได้เพียงคนเดียว"
+
+#. i18n: keyword: CreatorRewardLinkSinglePreview
+msgid "The link will look like this:"
+msgstr "ตัวอย่างลิงก์:"
+
+#. i18n: keyword: CreatorRewardLinkMultiplePreview
+msgid "The links will look like this:"
+msgstr "ตัวอย่างลิงก์แต่ละรายการ:"
+
+#. i18n: keyword: CreatorNbLinks
+msgid "Number of links"
+msgstr "จำนวนลิงก์"
+
+#. i18n: keyword: CreatorNbRedeems
+msgid "Max number of redemptions"
+msgstr "จำนวนครั้งที่แลกได้สูงสุด"
+
+#. i18n: keyword: CreatorExpiresAfterDays
+msgid "Note: Links expire after ${ambassadorInfo.rewardLinkMaxExpiryDays} days if unclaimed (${expiryDate()})."
+msgstr "หมายเหตุ: ลิงก์ที่ยังไม่มีผู้รับรางวัลจะหมดอายุหลังผ่านไป ${ambassadorInfo.rewardLinkMaxExpiryDays} วัน (${expiryDate()})"
+
+#. i18n: keyword: CreatorPointsGlossary
+msgid "Creator Points are used to redeem skins and codes"
+msgstr "ใช้คะแนนครีเอเตอร์แลกสกินและรหัสได้"
+
+#. i18n: keyword: CreatorPoints
+msgid "Creator Points"
+msgstr "คะแนนครีเอเตอร์"
+
+#. i18n: keyword: CreatorPointsEarn
+msgid "Earn: ${ambassadorInfo.earnAmount} creator points / ${ambassadorInfo.earnInterval}"
+msgstr "ได้รับ ${ambassadorInfo.earnAmount} คะแนนครีเอเตอร์ต่อ ${ambassadorInfo.earnInterval}"
+
+#. i18n: keyword: CreatorTiersGlossary
+msgid "Higher Creator Tiers get you more points"
+msgstr "ยิ่งระดับครีเอเตอร์สูง ยิ่งได้รับคะแนนมากขึ้น"
+
+#. i18n: keyword: CreatorTier
+msgid "Creator Tier"
+msgstr "ระดับครีเอเตอร์"
+
+#. i18n: keyword: CreatorRewardCost
+#. i18n: keyword: RewardItemCost
+msgid "Cost"
+msgstr "ค่าใช้จ่าย"
+
+#. i18n: keyword: CreatorProgramShortDescription
+msgid "As a content creator, you can apply for the Klei Creator program here."
+msgstr "หากคุณเป็นครีเอเตอร์ สามารถสมัครเข้าร่วมโครงการครีเอเตอร์ Klei ได้ที่นี่"
+
+#. i18n: keyword: CreatorProgramDescription
+msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
+msgstr "เชื่อมโยงบัญชีจากบริการอื่นอย่างน้อยหนึ่งบัญชีด้านล่าง หากช่องของคุณผ่านเกณฑ์ คุณจะสมัครเข้าร่วมโครงการครีเอเตอร์ Klei ได้ หลังส่งใบสมัครแล้ว โปรดรอให้เราตรวจสอบ"
+
+#. i18n: keyword: CreatorProgramPleaseConnectAccount
+msgid "Please connect at least one external account."
+msgstr "กรุณาเชื่อมต่อบัญชีจากบริการอื่นอย่างน้อยหนึ่งบัญชี"
+
+#. i18n: keyword: CreatorProgramRequirementsNotMet
+msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
+msgstr "ขณะนี้คุณยังไม่ผ่านเกณฑ์การสมัคร กรุณาเชื่อมโยงบัญชีเพิ่มเติมหรือลองใหม่ภายหลัง"
+
+#. i18n: keyword: CreatorProgramRequirementsMet
+msgid "You qualify for the Creator Program!"
+msgstr "คุณมีคุณสมบัติครบสำหรับสมัครเข้าร่วมโครงการครีเอเตอร์!"
+
+#. i18n: keyword: CreatorProgramTellUsAboutYourself
+msgid "Please tell us a bit about yourself:"
+msgstr "กรุณาแนะนำตัวสั้น ๆ:"
+
+#. i18n: keyword: CreatorProgramApplySuccess
+msgid "Your application was submitted! It will be reviewed soon."
+msgstr "ส่งใบสมัครแล้ว! เราจะตรวจสอบใบสมัครในเร็ว ๆ นี้"
+
+#. i18n: keyword: CreatorProgramApproved
+msgid "Your application has been approved and you're now a Klei Creator!"
+msgstr "ใบสมัครได้รับอนุมัติแล้ว ตอนนี้คุณเป็นครีเอเตอร์ Klei แล้ว!"
+
+#. i18n: keyword: CreatorProgramRejected
+msgid "Your last application has been denied. You can try again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "ใบสมัครครั้งล่าสุดไม่ได้รับอนุมัติ คุณสามารถสมัครใหม่ได้ในอีก <b>{{ .Data.CooldownDays }} วัน</b>"
+
+#. i18n: keyword: CreatorProgramPending
+msgid "You have already submitted an application, it is currently being reviewed."
+msgstr "คุณส่งใบสมัครแล้ว ขณะนี้เรากำลังตรวจสอบ"
+
+#. i18n: keyword: CreatorRewardLinksCreated
+msgid "Your newly created links are available below!<br>They have also been sent by email to <b>{{ .Data.Email }}</b>."
+msgstr "ลิงก์ที่คุณเพิ่งสร้างแสดงอยู่ด้านล่าง!<br>เราได้ส่งลิงก์ไปยังอีเมล <b>{{ .Data.Email }}</b> แล้วด้วย"
+
+#. i18n: keyword: CopyToClipboard
+msgid "Copy to clipboard"
+msgstr "คัดลอกไปยังคลิปบอร์ด"
+
+#. i18n: keyword: CopiedToClipboard
+msgid "Copied!"
+msgstr "คัดลอกแล้ว!"
+
+#. i18n: keyword: AccountConnectedTitle
+msgid "Account Connected"
+msgstr "เชื่อมต่อบัญชีแล้ว"
+
+#. i18n: keyword: AccountLinkedTitle
+msgid "Account Linked"
+msgstr "เชื่อมโยงบัญชีแล้ว"
+
+#. i18n: keyword: MyGames
+msgid "My Games"
+msgstr "เกมของฉัน"
+
+#. i18n: keyword: OtherGames
+msgid "Other Games"
+msgstr "เกมอื่น ๆ"
+
+#. i18n: keyword: AvailableOn
+msgid "Available on all these platforms:"
+msgstr "เล่นได้บนแพลตฟอร์มต่อไปนี้:"
+
+#. i18n: keyword: GoToWebsite
+msgid "Go to Website"
+msgstr "ไปที่เว็บไซต์"
+
+#. i18n: keyword: GetDRMFreeGames
+msgid "Get DRM-free Games"
+msgstr "รับเกมแบบไม่มี DRM"
+
+#. i18n: keyword: DRMFreeGameKey
+msgid "DRM Game Key"
+msgstr "คีย์เกมแบบ DRM"
+
+#. i18n: keyword: DRMFreeDownload
+msgid "DRM-Free Download"
+msgstr "ดาวน์โหลดแบบไม่มี DRM"
+
+#. i18n: keyword: DRMFreeDownloadDescription
+msgid "You can get a DRM-free download of this game. More information <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>here</a>."
+msgstr "คุณสามารถดาวน์โหลดเกมนี้ในเวอร์ชันที่ไม่มี DRM ดูข้อมูลเพิ่มเติมได้<a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>ที่นี่</a>"
+
+#. i18n: keyword: E_DRM_KEYS_NO_GAMES
+msgid "Error: You do not seem to own any elegible games."
+msgstr "เกิดข้อผิดพลาด: ดูเหมือนว่าคุณไม่มีเกมที่เข้าเงื่อนไข"
+
+#. i18n: keyword: DontStarveTogetherServers
+msgid "Game Servers"
+msgstr "เซิร์ฟเวอร์เกม"
+
+#. i18n: keyword: ItemsInventory
+msgid "Items Inventory"
+msgstr "คลังไอเทม"
+
+#. i18n: keyword: ItemSingle
+msgid "item"
+msgstr "ไอเทม"
+
+#. i18n: keyword: ItemsMultiple
+msgid "items"
+msgstr "ไอเทม"
+
+#. i18n: keyword: ItemsInventorySearchTips
+msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
+msgstr "<b>เคล็ดลับการค้นหา:</b> พิมพ์คำค้นตั้งแต่หนึ่งคำขึ้นไปเพื่อหาไอเทมในคลังของเกม เช่น หากต้องการหา <b>Wilson Red Hat</b> ให้พิมพ์ <b>Wilson</b>, <b>Hat</b> หรือ <b>Wilson Hat</b> ลำดับคำมีผลต่อการค้นหา หากพิมพ์ “Hat Wilson” จะไม่พบผลลัพธ์เพราะลำดับคำไม่ตรงกัน <b>กด Enter (Return)</b> เพื่อค้นหา หากต้องการล้างตัวกรอง ให้ลบคำค้นแล้วกด Enter อีกครั้ง"
+
+#. i18n: keyword: LinkedPlatformAccount
+msgid "Linked ${quantityData.platformStr} account"
+msgstr "บัญชี ${quantityData.platformStr} ที่เชื่อมโยงไว้"
+
+#. i18n: keyword: RemoveDuplicateItems
+msgid "Remove Duplicates"
+msgstr "ลบไอเทมซ้ำ"
+
+#. i18n: keyword: RemoveDuplicateItemsConfirmation
+msgid "Are you sure you want to remove all duplicates of this item and only keep one?"
+msgstr "ต้องการลบไอเทมชิ้นนี้ที่ซ้ำกันทั้งหมดและเก็บไว้เพียงชิ้นเดียวใช่ไหม?"
+
+#. i18n: keyword: RemoveDuplicateItemsQuantityToRemove
+msgid "Quantity to remove: "
+msgstr "จำนวนที่จะลบ: "
+
+#. i18n: keyword: RemoveDuplicateItemsToReceive
+msgid "You'll receive: "
+msgstr "คุณจะได้รับ: "
+
+#. i18n: keyword: RemoveDuplicateItemsReceiveNothing
+msgid "Nothing"
+msgstr "ไม่ได้รับอะไร"
+
+#. i18n: keyword: RemoveDuplicateItemsSuccess
+msgid "Duplicates Removed!"
+msgstr "ลบไอเทมซ้ำแล้ว!"
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_INVENTORY
+msgid "The game you selected does not have items."
+msgstr "เกมที่เลือกไม่มีไอเทม"
+
+#. i18n: keyword: PlayerInfo
+msgid "Player Info"
+msgstr "ข้อมูลผู้เล่น"
+
+#. i18n: keyword: EnteredARGs
+msgid "Entered ARGs"
+msgstr "ARG ที่เข้าร่วม"
+
+#. i18n: keyword: ParticipatedEvents
+msgid "Participated Events"
+msgstr "กิจกรรมที่เข้าร่วม"
+
+#. i18n: keyword: Download
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+#. i18n: keyword: GetKey
+msgid "Get Key"
+msgstr "รับคีย์"
+
+#. i18n: keyword: Servers
+msgid "Servers"
+msgstr "เซิร์ฟเวอร์"
+
+#. i18n: keyword: ServerNameDescription
+msgid "Adding a server here gives you an access token that allows you to run your own dedicated game instance."
+msgstr "เมื่อเพิ่มเซิร์ฟเวอร์ที่นี่ คุณจะได้รับโทเคนสำหรับเปิดเซิร์ฟเวอร์เกมแบบเฉพาะของคุณเอง"
+
+#. i18n: keyword: NoServersDescription
+msgid "There are no servers associated to this game for your account."
+msgstr "บัญชีของคุณยังไม่มีเซิร์ฟเวอร์สำหรับเกมนี้"
+
+#. i18n: keyword: AddNewServer
+msgid "Add New Server"
+msgstr "เพิ่มเซิร์ฟเวอร์ใหม่"
+
+#. i18n: keyword: AddingServer
+msgid "Adding Server…"
+msgstr "กำลังเพิ่มเซิร์ฟเวอร์…"
+
+#. i18n: keyword: GameServerWasGenerated
+msgid "The server was successfully created."
+msgstr "สร้างเซิร์ฟเวอร์สำเร็จ"
+
+#. i18n: keyword: DeleteGameServer
+msgid "Delete Game Server"
+msgstr "ลบเซิร์ฟเวอร์เกม"
+
+#. i18n: keyword: DeleteGameServerConfirmation
+msgid "Are you sure you want to delete this server:"
+msgstr "แน่ใจหรือไม่ว่าต้องการลบเซิร์ฟเวอร์นี้:"
+
+#. i18n: keyword: RemoveServer
+msgid "Delete"
+msgstr "ลบ"
+
+#. i18n: keyword: ConfigureServerTitle
+msgid "Configure Server"
+msgstr "ตั้งค่าเซิร์ฟเวอร์"
+
+#. i18n: keyword: ConfigureServerDescription
+msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
+msgstr "ใช้แบบฟอร์มด้านล่างเพื่อตั้งค่าเซิร์ฟเวอร์เกม คุณอาจต้องเรียกใช้สคริปต์เพิ่มเติมตามระบบปฏิบัติการที่ใช้ โปรดทำตามคำแนะนำสำหรับระบบของคุณ: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>"
+
+#. i18n: keyword: ConfigureServerToken
+msgid "Server Token"
+msgstr "โทเคนเซิร์ฟเวอร์"
+
+#. i18n: keyword: ConfigureServerGameMode
+msgid "Game Mode"
+msgstr "โหมดเกม"
+
+#. i18n: keyword: ConfigureServerSurvival
+#. i18n: keyword: ConfigureServerPlaystyleSurvival
+msgid "Survival"
+msgstr "เอาชีวิตรอด"
+
+#. i18n: keyword: ConfigureServerWilderness
+#. i18n: keyword: ConfigureServerPlaystyleWilderness
+msgid "Wilderness"
+msgstr "แดนรกร้าง"
+
+#. i18n: keyword: ConfigureServerEndless
+#. i18n: keyword: ConfigureServerPlaystyleEndless
+msgid "Endless"
+msgstr "ไม่สิ้นสุด"
+
+#. i18n: keyword: ConfigureServerMaximumPlayers
+msgid "Maximum Players"
+msgstr "จำนวนผู้เล่นสูงสุด"
+
+#. i18n: keyword: ConfigureServerPlaystyle
+msgid "Server Playstyle"
+msgstr "รูปแบบการเล่นของเซิร์ฟเวอร์"
+
+#. i18n: keyword: ConfigureServerPlaystyleRelaxed
+msgid "Relaxed"
+msgstr "เล่นสบาย ๆ"
+
+#. i18n: keyword: ConfigureServerPlaystyleLightsOut
+msgid "Lights Out"
+msgstr "มืดสนิท"
+
+#. i18n: keyword: ConfigureServerClusterName
+msgid "Cluster Name"
+msgstr "ชื่อคลัสเตอร์"
+
+#. i18n: keyword: ConfigureServerClusterDescription
+msgid "Cluster Description"
+msgstr "คำอธิบายคลัสเตอร์"
+
+#. i18n: keyword: ConfigureServerClusterPassword
+msgid "Cluster Password"
+msgstr "รหัสผ่านคลัสเตอร์"
+
+#. i18n: keyword: ItemsInventoryTitle
+msgid "Your Items Inventory"
+msgstr "คลังไอเทมของคุณ"
+
+#. i18n: keyword: ItemsDialogRarity
+msgid "Rarity:"
+msgstr "ความหายาก:"
+
+#. i18n: keyword: ItemsDialogRedeemed
+msgid "Redeemed:"
+msgstr "แลกเมื่อ:"
+
+#. i18n: keyword: ItemsFilterRarity
+msgid "Rarity"
+msgstr "ความหายาก"
+
+#. i18n: keyword: RollbackDialogConfirmation
+msgid "Are you sure you want to rollback this transaction?"
+msgstr "แน่ใจหรือไม่ว่าต้องการย้อนรายการนี้?"
+
+#. i18n: keyword: RollbackDialogNotEnoughCurrency
+msgid "You don't have enough currency for this rollback! You need another"
+msgstr "สกุลเงินไม่พอสำหรับย้อนรายการนี้! คุณต้องมีเพิ่มอีก"
+
+#. i18n: keyword: TransactionWillGain
+msgid "You will gain"
+msgstr "คุณจะได้รับ"
+
+#. i18n: keyword: TransactionWillLose
+msgid "You will lose"
+msgstr "คุณจะเสีย"
+
+#. i18n: keyword: DownloadSettings
+msgid "Download Settings"
+msgstr "ดาวน์โหลดการตั้งค่า"
+
+#. i18n: keyword: UpcomingBetasTitle
+msgid "Testing of Upcoming Projects"
+msgstr "ทดสอบโปรเจกต์ที่กำลังจะมาถึง"
+
+#. i18n: keyword: UpcomingBetasDescription
+msgid "You can register for testing alpha and beta projects in which you are interested. You will receive an email if you are accepted into one."
+msgstr "คุณสามารถสมัครทดสอบโปรเจกต์ระยะอัลฟ่าหรือเบต้าที่สนใจ หากได้รับเลือก เราจะแจ้งให้ทราบทางอีเมล"
+
+#. i18n: keyword: BetaStatus
+msgid "Status:"
+msgstr "สถานะ:"
+
+#. i18n: keyword: BetaStartDate
+msgid "Start:"
+msgstr "เริ่ม:"
+
+#. i18n: keyword: BetaRegister
+msgid "Register"
+msgstr "สมัคร"
+
+#. i18n: keyword: BetaRegistered
+msgid "Registered. We will notify you if you have been selected to participate in this test."
+msgstr "สมัครแล้ว หากได้รับเลือกให้เข้าร่วมการทดสอบ เราจะแจ้งให้ทราบ"
+
+#. i18n: keyword: BetaAccepted
+msgid "Accepted"
+msgstr "ได้รับเลือกแล้ว"
+
+#. i18n: keyword: BetaRegistrationEnded
+msgid "Registration has ended"
+msgstr "ปิดรับสมัครแล้ว"
+
+#. i18n: keyword: CommunityTranslations
+msgid "Translations"
+msgstr "การแปลโดยชุมชน"
+
+#. i18n: keyword: CommunityTranslationDisclaimer
+msgid "<a href='/community-translations'>This is an unofficial translation.</a>"
+msgstr "<a href='/community-translations'>นี่เป็นคำแปลที่ไม่เป็นทางการ</a>"
+
+#. i18n: keyword: CommunityTranslationsDescription
+msgid "If you would like to add a new language or make corrections to the existing text <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>please visit the following link</a> and read the instructions of how to contribute to the translations of the website."
+msgstr "หากต้องการเพิ่มภาษาใหม่หรือแก้ไขข้อความที่มีอยู่ <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>เปิดลิงก์นี้</a>เพื่ออ่านวิธีร่วมแปลเว็บไซต์"
+
+#. i18n: keyword: RewardTitle
+msgid "Drops & Rewards (Beta)"
+msgstr "ดรอปและรางวัล (เบต้า)"
+
+#. i18n: keyword: RewardDescription
+msgid "Keep up to date and earn in-game rewards. We'll be adding new rewards from time to time, so check back often to see what's new! Use points to redeem items listed in the page below. Spools are useful inside the games."
+msgstr "ติดตามข่าวสารและรับรางวัลในเกม เราจะเพิ่มรางวัลใหม่เป็นระยะ แวะกลับมาดูได้ว่ามีอะไรใหม่บ้าง! คุณใช้คะแนนแลกไอเทมที่แสดงด้านล่างได้ ส่วน Spools ใช้ภายในเกม"
+
+#. i18n: keyword: RewardLabel
+msgid "Reward"
+msgstr "รางวัล"
+
+#. i18n: keyword: GiftCodeRedeemTitle
+msgid "Redeem a Gift Code"
+msgstr "แลกรหัสของขวัญ"
+
+#. i18n: keyword: GiftCodeRedeemDesc
+msgid "If you have an item key or gift code, you can redeem it below."
+msgstr "หากมีคีย์ไอเทมหรือรหัสของขวัญ คุณสามารถแลกรหัสได้ด้านล่าง"
+
+#. i18n: keyword: GiftCodeRedeemButton
+#. i18n: keyword: GiftRedemptionSubmitButton
+msgid "Redeem Code"
+msgstr "แลกรหัส"
+
+#. i18n: keyword: RewardClaimButton
+msgid "Claim Reward"
+msgstr "รับรางวัล"
+
+#. i18n: keyword: RewardWasLinked
+msgid "Successfully Linked!"
+msgstr "เชื่อมโยงสำเร็จ!"
+
+#. i18n: keyword: RewardWasClaimed
+msgid "Successfully Claimed!"
+msgstr "รับรางวัลสำเร็จ!"
+
+#. i18n: keyword: RewardWasRedeemed
+msgid "Successfully Redeemed!"
+msgstr "แลกสำเร็จ!"
+
+#. i18n: keyword: PlayerOwnsAnotherItemRarity
+msgid "You already own a different rarity version of this item, are you sure you would like to redeem points for it? Please, visit the <a href='/account/game/inventory?game=DST'>game inventory</a> page for more information."
+msgstr "คุณมีไอเทมชิ้นนี้ในระดับความหายากอื่นอยู่แล้ว แน่ใจหรือไม่ว่าต้องการใช้คะแนนแลก? ดูข้อมูลเพิ่มเติมได้ที่หน้า<a href='/account/game/inventory?game=DST'>คลังไอเทมในเกม</a>"
+
+#. i18n: keyword: RewardAlternative
+msgid "Alternative"
+msgstr "ทางเลือก"
+
+#. i18n: keyword: RewardPoints
+msgid "Klei Points"
+msgstr "คะแนน Klei"
+
+#. i18n: keyword: RewardSpools
+msgid "Spools"
+msgstr "Spools"
+
+#. i18n: keyword: RewardBolts
+msgid "Bolts of Cloth"
+msgstr "Bolts of Cloth"
+
+#. i18n: keyword: RewardFilament
+msgid "Filament"
+msgstr "Filament"
+
+#. i18n: keyword: RewardPointsGlossary
+msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
+msgstr "<b>คะแนน Klei</b><br>ใช้คะแนน Klei แลกรางวัลในเกมจากหน้ารางวัล Klei"
+
+#. i18n: keyword: RewardSpoolsGlossary
+msgid "<b>Spools</b><br>Spools are used to weave items in the Curio Cabinet in-game."
+msgstr "<b>Spools</b><br>ใช้ Spools ทอไอเทมใน Curio Cabinet ภายในเกม"
+
+#. i18n: keyword: RewardBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(Account for PlayStation® and XBox only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>Bolts of Cloth</b><br>(เฉพาะบัญชีสำหรับ PlayStation® และ Xbox) สกุลเงินในเกมที่ใช้ซื้อสกินและชุดไอเทมจากร้านค้าในเกม"
+
+#. i18n: keyword: RewardNintendoBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(Nintendo Switch Only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>Bolts of Cloth</b><br>(เฉพาะ Nintendo Switch) สกุลเงินในเกมที่ใช้ซื้อสกินและชุดไอเทมจากร้านค้าในเกม"
+
+#. i18n: keyword: RewardFilamentGlossary
+msgid "<b>Filament</b> is used to print items in the Supply Closet in-game."
+msgstr "ใช้ <b>Filament</b> พิมพ์ไอเทมใน Supply Closet ภายในเกม"
+
+#. i18n: keyword: RewardPointsAbbreviation
+msgid "pts"
+msgstr "คะแนน"
+
+#. i18n: keyword: RewardBoltsAbbreviation
+msgid "bolts"
+msgstr "bolts"
+
+#. i18n: keyword: RewardSpoolsAbbreviation
+msgid "spools"
+msgstr "spools"
+
+#. i18n: keyword: RewardFilamentAbbreviation
+msgid "filament"
+msgstr "filament"
+
+#. i18n: keyword: RewardPointsMinutes
+msgid "min"
+msgstr "นาที"
+
+#. i18n: keyword: RewardBalance
+msgid "Current Balance"
+msgstr "ยอดคงเหลือปัจจุบัน"
+
+#. i18n: keyword: RewardNameTwitch
+msgid "Watch “Don’t Starve Together” on Twitch"
+msgstr "ชม “Don’t Starve Together” บน Twitch"
+
+#. i18n: keyword: RewardNameDouyu
+msgid "Watch “Don’t Starve Together” on DouYu"
+msgstr "ชม “Don’t Starve Together” บน DouYu"
+
+#. i18n: keyword: RewardNameBilibili
+msgid "Watch “Don’t Starve Together” on Bilibili"
+msgstr "ชม “Don’t Starve Together” บน Bilibili"
+
+#. i18n: keyword: RewardNameYoutube
+msgid "Follow us on YouTube"
+msgstr "ติดตามเราบน YouTube"
+
+#. i18n: keyword: RewardNameTwitter
+msgid "Follow us on Twitter"
+msgstr "ติดตามเราบน Twitter"
+
+#. i18n: keyword: RewardNameFacebook
+msgid "Follow us on Facebook"
+msgstr "ติดตามเราบน Facebook"
+
+#. i18n: keyword: RewardNameWechat
+msgid "Follow us on WeChat"
+msgstr "ติดตามเราบน WeChat"
+
+#. i18n: keyword: RewardNameInstagram
+msgid "Follow us on Instagram"
+msgstr "ติดตามเราบน Instagram"
+
+#. i18n: keyword: RewardNameNewsletter
+msgid "Subscribe to our newsletter"
+msgstr "สมัครรับจดหมายข่าวของเรา"
+
+#. i18n: keyword: RewardNameMerge
+msgid "Merge Klei Accounts"
+msgstr "รวมบัญชี Klei"
+
+#. i18n: keyword: RewardNameRedeemableCode
+msgid "Redeemable Code"
+msgstr "รหัสสำหรับแลกรางวัล"
+
+#. i18n: keyword: RewardMessageFacebook
+msgid "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>Follow us on Facebook</a> to claim this reward."
+msgstr "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>ติดตามเราบน Facebook</a>เพื่อรับรางวัลนี้"
+
+#. i18n: keyword: RewardMessageInstagram
+msgid "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>Follow us on Instagram</a> to claim this reward."
+msgstr "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>ติดตามเราบน Instagram</a>เพื่อรับรางวัลนี้"
+
+#. i18n: keyword: RewardMessageNewsletter
+msgid "<a href='/account/settings#marketing-options' target='_blank'>Subscribe to our newsletter</a> to claim this reward."
+msgstr "<a href='/account/settings#marketing-options' target='_blank'>สมัครรับจดหมายข่าวของเรา</a>เพื่อรับรางวัลนี้"
+
+#. i18n: keyword: RewardMessagMissingEmail
+msgid "<a href='/account/settings' target='_blank'>Set your email address</a> to claim this reward."
+msgstr "<a href='/account/settings' target='_blank'>ระบุที่อยู่อีเมลของคุณ</a>เพื่อรับรางวัลนี้"
+
+#. i18n: keyword: RewardMessageMerge
+msgid "<a href='/account/merge' target='_blank'>Merge an account</a> to claim this reward."
+msgstr "<a href='/account/merge' target='_blank'>รวมบัญชี</a>เพื่อรับรางวัลนี้"
+
+#. i18n: keyword: RewardItemReskins
+msgid "Reskins: ${reward.reskins}"
+msgstr "สกินทางเลือก: ${reward.reskins}"
+
+#. i18n: keyword: RewardSouvenirReskins
+msgid "Reskins: ${souvenir.reskins}"
+msgstr "สกินทางเลือก: ${souvenir.reskins}"
+
+#. i18n: keyword: RewardLinkResultName
+msgid "Reward name:"
+msgstr "ชื่อรางวัล:"
+
+#. i18n: keyword: RewardLinkClaimedOn
+msgid "Claimed on:"
+msgstr "รับเมื่อ:"
+
+#. i18n: keyword: RewardLinkResultTitle
+msgid "Reward Link"
+msgstr "ลิงก์รับรางวัล"
+
+#. i18n: keyword: RewardLinkClaimSuccess
+msgid "Reward Link Claimed!"
+msgstr "รับรางวัลจากลิงก์แล้ว!"
+
+#. i18n: keyword: RewardLinkAlreadyClaimed
+msgid "Reward Link Already Claimed!"
+msgstr "ลิงก์นี้ถูกรับรางวัลไปแล้ว!"
+
+#. i18n: keyword: RewardLinkResultDescriptionPoints
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้ มูลค่า <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b></p><p>ยอดคงเหลือของคุณจะอัปเดตทันที ดูการเปลี่ยนแปลงยอดในบัญชีได้ที่หน้าประวัติธุรกรรม</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionSpools
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้ มูลค่า <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b></p><p>คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป ดูการเปลี่ยนแปลงยอดในบัญชีได้ที่หน้าประวัติธุรกรรม</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionItem
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild for <b>{{.Data.ItemName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account inventory.</p>"
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลสำหรับ <b>{{.Data.ItemName}}</b></p><p>คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป ดูการเปลี่ยนแปลงในคลังไอเทมได้ที่หน้าประวัติธุรกรรม</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionDefault
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.</p><p>Please refer to the \"User Transactions\" page to understand how this operation affected your account.</p>"
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์รับรางวัลที่ใช้ได้</p><p>ดูว่ารายการนี้ส่งผลอย่างไรต่อบัญชีของคุณได้ที่หน้าประวัติธุรกรรม</p>"
+
+#. i18n: keyword: CreatorRewardLinkDescription
+msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>."
+msgstr "<p>ยินดีด้วย!</p><p>คุณพบลิงก์จากครีเอเตอร์ <b>{{.Data.RewardLink.AmbassadorName}}</b> สำหรับกิจกรรมแจกของรางวัล <b>{{.Data.RewardLink.GiveawayName}}</b>"
+
+#. i18n: keyword: CreatorRewardLinkExpiryDays
+msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
+msgstr "ลิงก์นี้จะหมดอายุในอีก <b>${expiryDays} วัน</b> (${expiryDate})"
+
+#. i18n: keyword: CreatorRewardLinkExpiryHours
+msgid "This link will expire in <b>${expiryHours} hours</b>."
+msgstr "ลิงก์นี้จะหมดอายุในอีก <b>${expiryHours} ชั่วโมง</b>"
+
+#. i18n: keyword: CreatorRewardLinkRedeemExplanation
+msgid "You are currently logged in as <b>${profile.name}</b>."
+msgstr "ขณะนี้คุณเข้าสู่ระบบด้วยบัญชี <b>${profile.name}</b>"
+
+#. i18n: keyword: CreatorRewardLinkRedeemExplanation2
+msgid "If you would like to redeem this reward to a different account, please log in to that account first."
+msgstr "หากต้องการแลกรางวัลนี้เข้าบัญชีอื่น ให้เข้าสู่ระบบด้วยบัญชีนั้นก่อน"
+
+#. i18n: keyword: CreatorRewardLinkClaim
+msgid "Claim as <b>${profile.name}</b>"
+msgstr "รับรางวัลด้วยบัญชี <b>${profile.name}</b>"
+
+#. i18n: keyword: Claiming
+msgid "Claiming..."
+msgstr "กำลังรับรางวัล…"
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccess
+msgid "You've successfully redeemed this creator link!"
+msgstr "แลกรางวัลจากลิงก์ครีเอเตอร์สำเร็จ!"
+
+#. i18n: keyword: CreatorRewardLinkRedeemBalanceWillUpdate
+msgid "Your balance will immediately update."
+msgstr "ยอดคงเหลือของคุณจะอัปเดตทันที"
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessFindItIngame
+msgid "You will find this reward in-game next time you play."
+msgstr "คุณจะพบรางวัลนี้ในเกมเมื่อเข้าเล่นครั้งถัดไป"
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessTransactionExplanation
+msgid "Please refer to the \"User Transactions\" page to understand how this operation affected your account."
+msgstr "ดูว่ารายการนี้ส่งผลอย่างไรต่อบัญชีของคุณได้ที่หน้าประวัติธุรกรรม"
+
+#. i18n: keyword: CreatorRewardLinkRedeemSuccessCodeEmailed
+msgid "An email has been sent to <b>${profile.email}</b> with your code."
+msgstr "เราส่งรหัสของคุณไปยังอีเมล <b>${profile.email}</b> แล้ว"
+
+#. i18n: keyword: E_INVALID_REFERRER
+msgid "Oops, it looks like this link has been accessed from the wrong location."
+msgstr "ดูเหมือนว่าลิงก์นี้ถูกเปิดจากตำแหน่งที่ไม่ถูกต้อง"
+
+#. i18n: keyword: E_TRANSACTION_REPLAY
+msgid "Whoa! It looks like you already clicked this link before. You can only redeem this reward once."
+msgstr "ดูเหมือนว่าคุณเคยกดลิงก์นี้แล้ว คุณแลกรางวัลนี้ได้เพียงครั้งเดียว"
+
+#. i18n: keyword: GiftRedemptionTitle
+msgid "Gift Redemption"
+msgstr "แลกของขวัญ"
+
+#. i18n: keyword: GiftRedemptionDescription
+msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
+msgstr "สวัสดี! ดูเหมือนว่าคุณมีคีย์ไอเทมหรือรหัสของขวัญ ต้องการแลกเลยไหม? กรอกรหัสในแบบฟอร์มด้านล่าง แล้วเราจะส่งไอเทมให้เร็วกว่าที่คุณกะพริบตาเสียอีก <em>&mdash;เว้นแต่คุณจะกะพริบตาเร็วมาก ถ้าอย่างนั้นก็หลับตาสักสองสามมิลลิวินาทีนะ&mdash;</em>"
+
+#. i18n: keyword: GiftRedemptionGoToValidation
+msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
+msgstr "หากต้องการตรวจสอบรหัสโดยยังไม่แลก ให้ไปที่<a href='/account/validate-gift'>หน้าตรวจสอบรหัสของขวัญ</a>"
+
+#. i18n: keyword: GiftCodeLabel
+msgid "Enter Your Code"
+msgstr "ป้อนรหัสของคุณ"
+
+#. i18n: keyword: GiftRedemptionSuccess
+msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
+msgstr "ยินดีด้วย! แลกรหัสของขวัญ <b>{{ .Data.Code }}</b> สำเร็จแล้ว</p><p>ระยะเวลาจัดส่งอาจคลาดเคลื่อนเพราะประตูมิติเวลาแปรปรวน Klei ไม่รับผิดชอบต่อความบอบช้ำทางใจจากการรอคอย ของขวัญอาจทำให้อยากเอาไปอวด ดีใจเกินคาด และ/หรือเล่นเกมได้สนุกยิ่งขึ้น"
+
+#. i18n: keyword: GiftRedemptionAgainButton
+msgid "Click here to redeem another gift"
+msgstr "กดที่นี่เพื่อแลกของขวัญอีกชิ้น"
+
+#. i18n: keyword: ValidateGiftTitle
+msgid "Gift Code Validation"
+msgstr "ตรวจสอบรหัสของขวัญ"
+
+#. i18n: keyword: ValidateGiftDescription
+msgid "Use this page to check if your gift code is valid and has not been redeemed yet. This will NOT redeem the gift code. "
+msgstr "ใช้หน้านี้เพื่อตรวจสอบว่ารหัสของขวัญใช้ได้และยังไม่ถูกแลก การตรวจสอบจะไม่แลกรหัสของขวัญ "
+
+#. i18n: keyword: ValidateGiftSubmitButton
+msgid "Validate Code"
+msgstr "ตรวจสอบรหัส"
+
+#. i18n: keyword: ValidateGiftAgainButton
+msgid "Click here to validate another code"
+msgstr "กดที่นี่เพื่อตรวจสอบรหัสอื่น"
+
+#. i18n: keyword: ValidateGiftInvalid
+msgid "<b>\"{{ .Data.Code }}\"</b> is not a valid code."
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ไม่ถูกต้อง"
+
+#. i18n: keyword: ValidateGiftRedeemed
+msgid "<b>\"{{ .Data.Code }}\"</b> has already been redeemed."
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ถูกแลกไปแล้ว"
+
+#. i18n: keyword: ValidateGiftValid
+msgid "<b>\"{{ .Data.Code }}\"</b> is a valid code and has not been redeemed yet."
+msgstr "รหัส <b>“{{ .Data.Code }}”</b> ใช้ได้และยังไม่ถูกแลก"
+
+#. i18n: keyword: ViewTransactionsPage
+msgid "You can view all of your recent transactions <a href=\"/account/transactions\">here</a>."
+msgstr "คุณดูธุรกรรมล่าสุดทั้งหมดของคุณได้<a href=\"/account/transactions\">ที่นี่</a>"
+
+#. i18n: keyword: LP_STEAM_Username
+msgid "Steam username"
+msgstr "ชื่อผู้ใช้ Steam"
+
+#. i18n: keyword: LP_EPIC_Username
+msgid "Epic Games username"
+msgstr "ชื่อผู้ใช้ Epic Games"
+
+#. i18n: keyword: LP_XBL_Username
+msgid "Xbox Network username"
+msgstr "ชื่อผู้ใช้ Xbox Network"
+
+#. i18n: keyword: LP_RAIL_Username
+msgid "WeGame username"
+msgstr "ชื่อผู้ใช้ WeGame"
+
+#. i18n: keyword: LP_NINTENDO_Username
+msgid "Nintendo username"
+msgstr "ชื่อผู้ใช้ Nintendo"
+
+#. i18n: keyword: LP_NETFLIX_Username
+msgid "Netflix username"
+msgstr "ชื่อผู้ใช้ Netflix"
+
+#. i18n: keyword: MergeFailedTitle
+msgid "Account Merging Failed"
+msgstr "รวมบัญชีไม่สำเร็จ"
+
+#. i18n: keyword: MergeFailedErrorDescription
+msgid "An error has occured while merging the following KUs:"
+msgstr "เกิดข้อผิดพลาดขณะรวมบัญชีที่มีรหัสผู้ใช้ Klei ต่อไปนี้:"
+
+#. i18n: keyword: MergeFailedSourceKU
+msgid "<b>Source KU:</b> {{ .Data.SourceKU }}"
+msgstr "<b>รหัสผู้ใช้ Klei ต้นทาง:</b> {{ .Data.SourceKU }}"
+
+#. i18n: keyword: MergeFailedDestinationKU
+msgid "<b>Destination KU:</b> {{ .Data.DestinationKU }}"
+msgstr "<b>รหัสผู้ใช้ Klei ปลายทาง:</b> {{ .Data.DestinationKU }}"
+
+#. i18n: keyword: MergeFailedDescription
+msgid "You have been logged out of your account. Please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
+msgstr "คุณออกจากระบบแล้ว กรุณา<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>ติดต่อฝ่ายช่วยเหลือ</a>เพื่อขอความช่วยเหลือเพิ่มเติม "
+
+#. i18n: keyword: E_INVALID_CODE
+msgid "Item key or gift code is invalid."
+msgstr "คีย์ไอเทมหรือรหัสของขวัญไม่ถูกต้อง"
+
+#. i18n: keyword: E_ALREADY_USED
+msgid "Item key or gift code has already been used."
+msgstr "คีย์ไอเทมหรือรหัสของขวัญถูกใช้ไปแล้ว"
+
+#. i18n: keyword: E_INVALID_PLATFORM
+msgid "The token used to redeem the gift code does not support the gaming platform you selected."
+msgstr "โทเคนที่ใช้แลกรหัสของขวัญไม่รองรับแพลตฟอร์มเกมที่คุณเลือก"
+
+#. i18n: keyword: E_INVALID_TOKENTYPE
+msgid "The token used to redeem the gift code has a different purpose."
+msgstr "โทเคนที่ใช้แลกรหัสของขวัญนี้มีไว้สำหรับการใช้งานประเภทอื่น"
+
+#. i18n: keyword: Facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. i18n: keyword: Instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. i18n: keyword: Twitch
+msgid "Twitch"
+msgstr "Twitch"
+
+#. i18n: keyword: Douyu
+msgid "Douyu"
+msgstr "Douyu"
+
+#. i18n: keyword: Bilibili
+msgid "Bilibili"
+msgstr "Bilibili"
+
+#. i18n: keyword: SupportTitle
+msgid "Submit a Support Request"
+msgstr "ส่งคำขอความช่วยเหลือ"
+
+#. i18n: keyword: SupportDescription
+msgid "Please enter the details of your request. A member of our support staff will respond as soon as possible."
+msgstr "กรุณากรอกรายละเอียดคำขอ เจ้าหน้าที่ฝ่ายช่วยเหลือจะตอบกลับโดยเร็วที่สุด"
+
+#. i18n: keyword: SupportSuccess
+msgid "Your support request was successfully recorded. A member of our support staff will respond as soon as possible. Thank you for your patience."
+msgstr "บันทึกคำขอความช่วยเหลือของคุณแล้ว เจ้าหน้าที่จะตอบกลับโดยเร็วที่สุด ขอบคุณที่รอ"
+
+#. i18n: keyword: SupportName
+msgid "Name"
+msgstr "ชื่อ"
+
+#. i18n: keyword: SupportGame
+msgid "Game"
+msgstr "เกม"
+
+#. i18n: keyword: SupportCategory
+msgid "Category"
+msgstr "หมวดหมู่"
+
+#. i18n: keyword: SupportAttachments
+msgid "Attachments"
+msgstr "ไฟล์แนบ"
+
+#. i18n: keyword: SupportDetails
+msgid "Details"
+msgstr "รายละเอียด"
+
+#. i18n: keyword: SupportSubmit
+#. i18n: keyword: RecommendCreatorSubmitBtn
+msgid "Submit"
+msgstr "ส่ง"
+
+#. i18n: keyword: E_ZENDESK_AUTH_PROBLEMS
+msgid "Could not authenticate you. Check your email address or register."
+msgstr "ยืนยันตัวตนไม่ได้ กรุณาตรวจสอบที่อยู่อีเมลหรือสมัครบัญชี"
+
+#. i18n: keyword: E_ZENDESK_EMAIL_IS_MISSING
+msgid "Please <a href='/account/settings'>associate a valid email address to your account</a>. Otherwise, we will not be able to reply to your support request."
+msgstr "กรุณา<a href='/account/settings'>เพิ่มที่อยู่อีเมลที่ใช้งานได้ในบัญชีของคุณ</a> มิฉะนั้นเราจะตอบคำขอความช่วยเหลือของคุณไม่ได้"
+
+#. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
+msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
+msgstr "ระบบช่วยเหลือเปิดให้เฉพาะผู้เล่นที่ยืนยันอีเมลแล้ว กรุณาไปที่ “ข้อมูลผู้ใช้” แล้วมองหาปุ่ม “ยืนยัน” ในส่วนการตั้งค่า"
+
+#. i18n: keyword: E_ZENDESK_COOLDOWN_TIME
+msgid "You already submitted a support request a few minutes ago. Please wait a few minutes to give us time to reply to you and other users."
+msgstr "คุณเพิ่งส่งคำขอความช่วยเหลือไปเมื่อไม่กี่นาทีก่อน กรุณารอสักครู่เพื่อให้เรามีเวลาตอบคุณและผู้ใช้งานรายอื่น"
+
+#. i18n: keyword: E_ZENDESK_USER_HAS_ALREADY_BEEN_TAKEN
+msgid "It looks like your email address has already been used to create a support identifier with a different Klei account. We can not create duplicate support accounts, so you will need to log in using your secondary Klei account to send a support ticket."
+msgstr "ดูเหมือนว่าอีเมลนี้ถูกใช้สร้างรหัสสำหรับติดต่อฝ่ายช่วยเหลือด้วยบัญชี Klei อื่นแล้ว เราสร้างบัญชีฝ่ายช่วยเหลือซ้ำไม่ได้ คุณจึงต้องเข้าสู่ระบบด้วยบัญชี Klei อีกบัญชีเพื่อส่งคำขอความช่วยเหลือ"
+
+#. i18n: keyword: E_ZENDESK_INVALID_IAT_PARAMETER
+msgid "There was a problem establish a secure connection between Klei Entertainment and Zendesk. These errors are usually temporary, please wait five minutes and try again. If the issue persists, please send us an email instead."
+msgstr "เกิดปัญหาในการเชื่อมต่ออย่างปลอดภัยระหว่าง Klei Entertainment กับ Zendesk โดยปกติเป็นข้อผิดพลาดชั่วคราว กรุณารอห้านาทีแล้วลองอีกครั้ง หากยังพบปัญหา กรุณาติดต่อเราทางอีเมลแทน"
+
+#. i18n: keyword: EmailAuthRequired
+msgid "Email Authentication Required. Please check your email and click the authentication link."
+msgstr "ต้องยืนยันอีเมล กรุณาเปิดอีเมลแล้วกดลิงก์ยืนยัน"
+
+#. i18n: keyword: EnterDOB
+msgid "Please Enter Your Date of Birth"
+msgstr "กรุณาระบุวันเกิดของคุณ"
+
+#. i18n: keyword: VerifyAge
+msgid "Please verify your age to complete registration."
+msgstr "กรุณายืนยันอายุเพื่อสมัครให้เสร็จสมบูรณ์"
+
+#. i18n: keyword: ErrorDOBFormat
+msgid "Error - Date of Birth: Date of Birth Fields need to be entered in the correct format (DD/MM/YYYY)"
+msgstr "วันเกิดไม่ถูกต้อง กรุณากรอกให้ตรงตามรูปแบบ (DD/MM/YYYY)"
+
+#. i18n: keyword: ErrorTooYoung
+msgid "Whoa There, Whipper-Snapper. You need to be 13 years of age or older to register for an account."
+msgstr "คุณต้องมีอายุอย่างน้อย 13 ปีจึงจะสมัครบัญชีได้"
+
+#. i18n: keyword: EmailInvalid
+msgid "Invalid Email. Please check that the email address you entered is in the correct format. (Example name@email.com)"
+msgstr "อีเมลไม่ถูกต้อง กรุณาตรวจสอบรูปแบบอีเมลที่กรอก (เช่น name@email.com)"
+
+#. i18n: keyword: Error
+msgid "Error"
+msgstr "ข้อผิดพลาด"
+
+#. i18n: keyword: NewAccount
+msgid "Create A New Account"
+msgstr "สร้างบัญชีใหม่"
+
+#. i18n: keyword: EmailInfoText
+msgid "Your email address will be used to manage your account. We will send a confirmation email here as well."
+msgstr "เราจะใช้อีเมลนี้สำหรับจัดการบัญชีและส่งอีเมลยืนยัน"
+
+#. i18n: keyword: DOBInfoText
+msgid "Date of birth is required for age verification, security, and account recovery support."
+msgstr "เราจำเป็นต้องใช้วันเกิดเพื่อยืนยันอายุ ดูแลความปลอดภัย และช่วยกู้คืนบัญชี"
+
+#. i18n: keyword: EmailNewsletterText
+msgid "Get emails for major announcements, events and promotions. You may change this setting later."
+msgstr "รับอีเมลข่าวประกาศสำคัญ กิจกรรม และโปรโมชัน คุณเปลี่ยนการตั้งค่านี้ได้ภายหลัง"
+
+#. i18n: keyword: EULACheck
+msgid "Please review the EULA terms and agree by selecting the checkbox. You must agree with the EULA to continue."
+msgstr "กรุณาอ่านเงื่อนไข EULA แล้วทำเครื่องหมายในช่องเพื่อยอมรับ คุณต้องยอมรับ EULA เพื่อดำเนินการต่อ"
+
+#. i18n: keyword: ResendAccountInfo
+msgid "Re-send Account Activation email"
+msgstr "ส่งอีเมลเปิดใช้งานบัญชีอีกครั้ง"
+
+#. i18n: keyword: AwaitingVerification
+msgid "Your account has been created previously, but is still awaiting email verification.  Check your email account for a message sent from noreply@kleientertainment.com and click the verification link contained therein to complete your account registration.  Be sure to check your Spam or Junk folders if you can’t find the email."
+msgstr "สร้างบัญชีของคุณไว้แล้วและกำลังรอการยืนยันอีเมล กรุณาหาอีเมลจาก noreply@kleientertainment.com แล้วกดลิงก์ยืนยันเพื่อสมัครให้เสร็จสมบูรณ์ หากหาไม่พบ ให้ตรวจในโฟลเดอร์สแปมหรืออีเมลขยะด้วย"
+
+#. i18n: keyword: ResendVerification
+msgid "If you still can’t find the email, you can complete the form below to have the verification email re-sent.  You may use a different email address. Please double-check it for accuracy!"
+msgstr "หากยังไม่พบอีเมล ให้กรอกแบบฟอร์มด้านล่างเพื่อขอส่งอีเมลยืนยันอีกครั้ง คุณจะใช้ที่อยู่อีเมลอื่นก็ได้ กรุณาตรวจว่ากรอกถูกต้องก่อนส่ง!"
+
+#. i18n: keyword: LoadingSteamProfile
+msgid "Loading Steam Profile…"
+msgstr "กำลังโหลดโปรไฟล์ Steam…"
+
+#. i18n: keyword: AOLNote
+msgid "NOTE: At this time AOL email addresses are experiencing issues receiving validation emails. If you are using an @aol email address, you may not receive your confirmation email until this issue is resolved. We recommend using an email address from another provider."
+msgstr "หมายเหตุ: ขณะนี้อีเมล AOL มีปัญหาในการรับอีเมลยืนยัน หากใช้ที่อยู่อีเมล @aol คุณอาจไม่ได้รับอีเมลยืนยันจนกว่าปัญหาจะได้รับการแก้ไข เราแนะนำให้ใช้ที่อยู่อีเมลจากผู้ให้บริการรายอื่น"
+
+#. i18n: keyword: DOBUsage
+msgid "Date of birth (to verify your age)"
+msgstr "วันเกิด (สำหรับยืนยันอายุของคุณ)"
+
+#. i18n: keyword: EULAAgreement
+msgid "I agree to the <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
+msgstr "ฉันยอมรับ<a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>ข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้ (EULA)</a>"
+
+#. i18n: keyword: PrivatePolicyAgreement
+msgid "By signing up, you are agreeing to our <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Privacy Policy</a>"
+msgstr "เมื่อสมัครบัญชี ถือว่าคุณยอมรับ<a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>นโยบายความเป็นส่วนตัว</a>ของเรา"
+
+#. i18n: keyword: SignUpFollow
+msgid "Thanks for signing up! Feel free to follow us on <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> and <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>."
+msgstr "ขอบคุณที่สมัครบัญชี! ติดตามเราได้ที่ <a href=\"https://www.facebook.com/kleientertainment/\" target=\"_blank\">Facebook</a>, <a href=\"https://twitter.com/klei\" target=\"_blank\">Twitter</a> และ <a href=\"https://www.instagram.com/kleientertainment/\" target=\"_blank\">Instagram</a>"
+
+#. i18n: keyword: KleiEntertainment
+msgid "Klei Entertainment"
+msgstr "Klei Entertainment"
+
+#. i18n: keyword: ErrorURLMalformed
+msgid "The URL you used to arrive here is malformed and missing required parameters."
+msgstr "URL ที่ใช้เข้าหน้านี้มีรูปแบบไม่ถูกต้องและขาดพารามิเตอร์ที่จำเป็น"
+
+#. i18n: keyword: UnableConnectSteam
+msgid "Failed to connect to Steam"
+msgstr "เชื่อมต่อกับ Steam ไม่สำเร็จ"
+
+#. i18n: keyword: RevertAccountLimboTitle
+msgid "Account marked for deletion"
+msgstr "บัญชีอยู่ระหว่างรอการลบ"
+
+#. i18n: keyword: RevertAccountLimboDescription
+msgid "Your account with User ID <b>{{ .Data.KU }}</b> has been marked for deletion and will be permanently unrecoverable within 30 days.<br>If you would like to recover your account, please press the \"Recover Account\" button."
+msgstr "บัญชีของคุณที่มีรหัสผู้ใช้ <b>{{ .Data.KU }}</b> อยู่ระหว่างรอการลบ บัญชีจะถูกลบถาวรภายใน 30 วันและจะกู้คืนไม่ได้หลังจากนั้น<br>หากต้องการกู้คืนบัญชี กรุณากดปุ่ม “กู้คืนบัญชี”"
+
+#. i18n: keyword: RevertAccountLimboConfirm
+msgid "Recover Account"
+msgstr "กู้คืนบัญชี"
+
+#. i18n: keyword: E_JSON_BAD_EOF
+msgid "The server was unable to read the data you submitted. Please try again later."
+msgstr "เซิร์ฟเวอร์อ่านข้อมูลที่คุณส่งมาไม่ได้ กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: E_AUTH_FAILURE
+msgid "The authentication information provided did not match an existing account."
+msgstr "ข้อมูลยืนยันตัวตนที่ระบุไม่ตรงกับบัญชีที่มีอยู่"
+
+#. i18n: keyword: E_EMAIL_IN_USE
+msgid "The email address is already being used."
+msgstr "ที่อยู่อีเมลนี้ถูกใช้งานแล้ว"
+
+#. i18n: keyword: E_FAILED_SENDING_EMAIL
+msgid "There was a problem on the mail server. Please try again later."
+msgstr "เกิดปัญหาที่เซิร์ฟเวอร์อีเมล กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: E_FIELD_IN_USE
+msgid "That value is already in use by another account. Please use another value."
+msgstr "บัญชีอื่นใช้ค่านี้อยู่แล้ว กรุณาระบุค่าอื่น"
+
+#. i18n: keyword: E_GAME_NOT_FOUND
+msgid "The game does not exist."
+msgstr "ไม่พบเกมนี้"
+
+#. i18n: keyword: E_REWARD_REPLAYED
+msgid "This reward has already been claimed, your balances have been updated!"
+msgstr "รางวัลนี้ถูกรับไปแล้ว ยอดคงเหลือของคุณได้รับการอัปเดตแล้ว!"
+
+#. i18n: keyword: E_REWARD_LINK_INVALID
+msgid "This link doesn't exist. Please check that you have copied it correctly."
+msgstr "ไม่พบลิงก์นี้ กรุณาตรวจสอบว่าคัดลอกลิงก์มาถูกต้อง"
+
+#. i18n: keyword: E_REWARD_LINK_EXPIRED
+msgid "Sorry, this link has expired."
+msgstr "ขออภัย ลิงก์นี้หมดอายุแล้ว"
+
+#. i18n: keyword: E_REWARD_LINK_CLAIMED
+msgid "Sorry, this link was already claimed."
+msgstr "ขออภัย มีผู้รับรางวัลจากลิงก์นี้ไปแล้ว"
+
+#. i18n: keyword: E_REWARD_LINK_CLAIMED_BY_YOU
+msgid "Whoa! It looks like you already clicked this link before. You can only redeem it once."
+msgstr "ดูเหมือนว่าคุณเคยกดลิงก์นี้แล้ว คุณใช้ลิงก์นี้แลกรางวัลได้เพียงครั้งเดียว"
+
+#. i18n: keyword: E_REWARD_LINK_REDEEM_FAIL
+msgid "You've claimed this link but we ran into an error while trying to give you the reward. Please try this link again in a few seconds."
+msgstr "คุณกดรับรางวัลจากลิงก์นี้แล้ว แต่เกิดข้อผิดพลาดระหว่างมอบรางวัล กรุณารอสักครู่แล้วเปิดลิงก์นี้อีกครั้ง"
+
+#. i18n: keyword: E_INTERNAL_SERVER_ERROR
+msgid "Internal server error, try again in a few seconds."
+msgstr "เกิดข้อผิดพลาดภายในเซิร์ฟเวอร์ กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_HTTP_REFERER
+msgid "We are unable to verify the origin of the request, please close this page and start again."
+msgstr "ระบบไม่สามารถตรวจสอบที่มาของคำขอได้ กรุณาปิดหน้านี้แล้วเริ่มใหม่"
+
+#. i18n: keyword: E_INVALID_DISPLAYNAME
+msgid "The user name chosen contained invalid characters."
+msgstr "ชื่อผู้ใช้ที่เลือกมีอักขระที่ไม่อนุญาต"
+
+#. i18n: keyword: E_INVALID_EMAIL
+msgid "The email address is not valid. Please check that you entered it correctly."
+msgstr "ที่อยู่อีเมลไม่ถูกต้อง กรุณาตรวจสอบว่ากรอกถูกต้อง"
+
+#. i18n: keyword: E_INVALID_EMAIL_BY_MAILGUN
+msgid "Your email address is valid. However, the third-party service that we use to send messages has blacklisted you, which means we will not be able to send verification codes, newsletters, promotions, announcements, and any other type of electronic message. Your Klei account will remain unverified, and you will lose access to some features, but you can still play our games. To fix this problem, you need to input a different email address."
+msgstr "ที่อยู่อีเมลของคุณถูกต้อง แต่ผู้ให้บริการภายนอกที่เราว่าจ้างให้ส่งอีเมลได้ระงับการส่งถึงคุณ เราจึงไม่สามารถส่งรหัสยืนยัน จดหมายข่าว โปรโมชัน ประกาศ หรือข้อความอิเล็กทรอนิกส์อื่น ๆ ให้คุณได้ บัญชี Klei ของคุณจะยังไม่ได้รับการยืนยันและจะใช้บางฟีเจอร์ไม่ได้ แต่ยังเล่นเกมของเราได้ตามปกติ หากต้องการแก้ไข ให้ระบุที่อยู่อีเมลอื่น"
+
+#. i18n: keyword: E_INVALID_PASSWORD
+msgid "The password provided is invalid."
+msgstr "รหัสผ่านไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_SESSION
+msgid "Session has expired, you have to log in once again."
+msgstr "เซสชันหมดอายุ กรุณาเข้าสู่ระบบอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_SESSION_SAFARI
+msgid "Session has expired, you have to log in once again. <b>Are you using Safari?</b> If yes, please use an alternative web browser for now. <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit’s new Tracking Prevention Policy</a>, which is built in the newest versions of Safari, have inadvertently disabled the communication between the website and the back-end servers."
+msgstr "เซสชันหมดอายุ กรุณาเข้าสู่ระบบอีกครั้ง <b>คุณกำลังใช้ Safari หรือไม่?</b> หากใช่ กรุณาใช้เบราว์เซอร์อื่นชั่วคราว <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>นโยบายการป้องกันการติดตามใหม่ของ WebKit</a> ใน Safari รุ่นล่าสุดทำให้เว็บไซต์สื่อสารกับเซิร์ฟเวอร์เบื้องหลังไม่ได้โดยไม่ตั้งใจ"
+
+#. i18n: keyword: E_STEAM_SERVICE_UNAVAILABLE
+msgid "The Steam service is unavailable."
+msgstr "บริการ Steam ไม่พร้อมใช้งาน"
+
+#. i18n: keyword: E_INVALID_STEAM_REQUEST
+msgid "Fail to authenticate your Steam account without an Internet connection."
+msgstr "ไม่สามารถยืนยันบัญชี Steam โดยไม่มีการเชื่อมต่ออินเทอร์เน็ต"
+
+#. i18n: keyword: E_INVALID_STEAM_TICKET
+msgid "Fail to authenticate your Steam account. Please try again later."
+msgstr "ยืนยันบัญชี Steam ไม่สำเร็จ กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: E_INVALID_STEAMID
+msgid "The SteamID is not valid."
+msgstr "Steam ID ไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_DATE
+msgid "The date is invalid."
+msgstr "วันที่ไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_OAUTH_CODE
+msgid "The authorization code is invalid, try again."
+msgstr "รหัสอนุญาตไม่ถูกต้อง กรุณาลองอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_OAUTH_STATE
+msgid "The authorization state is invalid, try again."
+msgstr "สถานะการอนุญาตไม่ถูกต้อง กรุณาลองอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_OAUTH_TOKEN
+msgid "The OAuth access token is missing, try again."
+msgstr "ไม่พบโทเคนการเข้าถึง OAuth กรุณาลองอีกครั้ง"
+
+#. i18n: keyword: E_KU_NOT_FOUND
+msgid "It was not possible to get a copy of the information associated to your user account."
+msgstr "ไม่สามารถดึงสำเนาข้อมูลที่เกี่ยวข้องกับบัญชีของคุณได้"
+
+#. i18n: keyword: E_INVALID_TOKEN
+msgid "The server token is not valid anymore."
+msgstr "โทเคนเซิร์ฟเวอร์ใช้ไม่ได้แล้ว"
+
+#. i18n: keyword: E_EXPIRED_TOKEN
+msgid "The server token is not valid anymore because it has expired."
+msgstr "โทเคนเซิร์ฟเวอร์ใช้ไม่ได้แล้วเนื่องจากหมดอายุ"
+
+#. i18n: keyword: E_BANNED
+msgid "Your account has been banned."
+msgstr "บัญชีของคุณถูกแบน"
+
+#. i18n: keyword: E_LOGIN_ERROR
+msgid "We cannot validate your credentials right now. Try again after a few minutes."
+msgstr "ขณะนี้ตรวจสอบข้อมูลเข้าสู่ระบบของคุณไม่ได้ กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_LOGIN_ERROR_BANNED
+msgid "You are not allowed to log in with this account because it has been banned."
+msgstr "คุณเข้าสู่ระบบด้วยบัญชีนี้ไม่ได้เนื่องจากบัญชีถูกแบน"
+
+#. i18n: keyword: E_LOGIN_ERROR_DELETED
+msgid "Your account has been marked for deletion and will be permanently unrecoverable within 30 days. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "บัญชีของคุณอยู่ระหว่างรอการลบ บัญชีจะถูกลบถาวรภายใน 30 วันและจะกู้คืนไม่ได้หลังจากนั้น หากต้องการความช่วยเหลือเพิ่มเติม กรุณา<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>ติดต่อฝ่ายช่วยเหลือ</a>"
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUTH
+msgid "The authentication failed. The details have been sent to the administrators to investigate. Try again after a few minutes."
+msgstr "ยืนยันตัวตนไม่สำเร็จ เราส่งรายละเอียดให้ผู้ดูแลระบบตรวจสอบแล้ว กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_MISSING
+msgid "The platform you are coming from didn’t provide us with the code to validate your account."
+msgstr "แพลตฟอร์มที่คุณเข้ามาไม่ได้ส่งรหัสสำหรับยืนยันบัญชีให้เรา"
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUDIENCE
+msgid "The authentication code was generated for a different platform."
+msgstr "รหัสยืนยันตัวตนนี้สร้างขึ้นสำหรับแพลตฟอร์มอื่น"
+
+#. i18n: keyword: E_LOGIN_ERROR_FROM_XBOX
+msgid "Unable to log in with that account at this time. Please sign-in at Xbox.com to resolve the issue with your Xbox Network account."
+msgstr "ขณะนี้เข้าสู่ระบบด้วยบัญชีนี้ไม่ได้ กรุณาเข้าสู่ระบบที่ Xbox.com เพื่อแก้ไขปัญหาบัญชี Xbox Network ของคุณ"
+
+#. i18n: keyword: E_SESSION_ALREADY_EXISTS
+msgid "It appears you already have a valid session. If you want to login using a different gaming platform, please log out first."
+msgstr "ดูเหมือนว่าคุณมีเซสชันที่ยังใช้งานได้อยู่ หากต้องการเข้าสู่ระบบด้วยแพลตฟอร์มเกมอื่น กรุณาออกจากระบบก่อน"
+
+#. i18n: keyword: E_MISSING_DATA
+msgid "There’s not enough data to execute this action."
+msgstr "ข้อมูลไม่เพียงพอที่จะดำเนินการนี้"
+
+#. i18n: keyword: E_MISSING_FIELD
+msgid "You must provide a Steam ID, user name, or email address."
+msgstr "กรุณาระบุ Steam ID ชื่อผู้ใช้ หรือที่อยู่อีเมล"
+
+#. i18n: keyword: E_MUST_VALIDATE_EMAIL
+msgid "The account has already been created, but is awaiting validation.  Check your email."
+msgstr "สร้างบัญชีแล้วแต่ยังรอการยืนยัน กรุณาตรวจดูอีเมลของคุณ"
+
+#. i18n: keyword: E_EMAIL_ALREADY_SET
+msgid "The account already has an email set."
+msgstr "บัญชีนี้ตั้งอีเมลไว้แล้ว"
+
+#. i18n: keyword: E_NO_AUTH
+msgid "No authentication mechanism provided"
+msgstr "ไม่ได้ระบุวิธียืนยันตัวตน"
+
+#. i18n: keyword: E_NO_EULA
+msgid "You must agree to the End User License Agreement in order to proceed."
+msgstr "คุณต้องยอมรับข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้ (EULA) เพื่อดำเนินการต่อ"
+
+#. i18n: keyword: E_NO_GAME_OWNERSHIP
+msgid "You do not appear to own the game."
+msgstr "ดูเหมือนว่าคุณไม่ได้เป็นเจ้าของเกมนี้"
+
+#. i18n: keyword: E_NO_PASSWORD_RESET_CODE
+msgid "No password change request was make for your account."
+msgstr "ไม่มีคำขอเปลี่ยนรหัสผ่านสำหรับบัญชีของคุณ"
+
+#. i18n: keyword: E_NOT_FOUND
+msgid "DisplayName / Email not found"
+msgstr "ไม่พบชื่อที่แสดงหรืออีเมล"
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_EXPIRED
+msgid "This password change request has expired. Please make a new request if you still require a new password."
+msgstr "คำขอเปลี่ยนรหัสผ่านหมดอายุแล้ว หากยังต้องการเปลี่ยนรหัสผ่าน กรุณาส่งคำขอใหม่"
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_MISMATCH
+msgid "Password code mismatch."
+msgstr "รหัสสำหรับเปลี่ยนรหัสผ่านไม่ตรงกัน"
+
+#. i18n: keyword: E_POST_DATA_STATUS
+msgid "Internal Server Error: The details has been sent to the Klei development team."
+msgstr "เกิดข้อผิดพลาดภายในเซิร์ฟเวอร์ เราส่งรายละเอียดให้ทีมพัฒนา Klei แล้ว"
+
+#. i18n: keyword: E_NO_SUPPORT_ENTRY
+msgid "There is no information about this event in our system logs."
+msgstr "ไม่มีข้อมูลเกี่ยวกับเหตุการณ์นี้ในบันทึกระบบของเรา"
+
+#. i18n: keyword: E_STEAM_USER_OFFLINE
+msgid "Steam user is offline."
+msgstr "ผู้ใช้ Steam ออฟไลน์"
+
+#. i18n: keyword: E_STEAMID_IN_USE
+msgid "This Steam account is already in use."
+msgstr "บัญชี Steam นี้ถูกใช้งานแล้ว"
+
+#. i18n: keyword: E_UNKNOWN_GAME
+msgid "The game is unknown."
+msgstr "ระบบไม่รู้จักเกมนี้"
+
+#. i18n: keyword: E_UNKNOWN_STEAMID
+msgid "The Steam ID was not recognized."
+msgstr "ระบบไม่รู้จัก Steam ID นี้"
+
+#. i18n: keyword: E_USERNAME_TAKEN
+msgid "That user name is already in use by another account. Please choose another name."
+msgstr "บัญชีอื่นใช้ชื่อนี้แล้ว กรุณาเลือกชื่ออื่น"
+
+#. i18n: keyword: E_WHIPPERSNAPPER
+msgid "You must be at least 13 years old to register an account."
+msgstr "คุณต้องมีอายุอย่างน้อย 13 ปีจึงจะสมัครบัญชีได้"
+
+#. i18n: keyword: E_INVALID_BIRTHDAY
+msgid "Invalid date of birth, date must be in this format: YYYY-MM-DD"
+msgstr "วันเกิดไม่ถูกต้อง กรุณาใช้รูปแบบ YYYY-MM-DD"
+
+#. i18n: keyword: E_TWITCH_NO_REFRESH_TOKEN
+msgid "Twitch refresh token is missing, please unlink and re-link your Twitch account and try again."
+msgstr "ไม่พบรีเฟรชโทเคนของ Twitch กรุณายกเลิกการเชื่อมโยงบัญชี Twitch แล้วเชื่อมโยงใหม่ก่อนลองอีกครั้ง"
+
+#. i18n: keyword: E_TWITCH_BAD_REQUEST
+msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
+msgstr "Twitch ปฏิเสธคำขอเชื่อมต่อบัญชี Klei ของคุณ โดยทั่วไปเกิดจากปัญหาชั่วคราวที่เซิร์ฟเวอร์ยืนยันตัวตนของ Twitch กรุณารอสักครู่แล้ว<a href='/account/twitch/link'>ลองอีกครั้ง</a>"
+
+#. i18n: keyword: E_TWITCH_DATA_CONFLICT
+msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
+msgstr "ดูเหมือนว่ารหัสในเกมของคุณเชื่อมต่อกับบัญชี Twitch อีกบัญชีอยู่แล้ว ให้เปิดเซสชันใหม่ในเบราว์เซอร์ (เช่น ใช้โหมดไม่ระบุตัวตนหรือโหมดส่วนตัว) แล้วเข้าสู่ระบบด้วยบัญชี Twitch อีกบัญชีนั้น ไปที่ “การตั้งค่า” แล้วเลือก “การเชื่อมต่อ” จากนั้นยกเลิกการเชื่อมต่อแอป “Klei Entertainment” สุดท้ายให้กลับมาที่หน้านี้แล้วลองเชื่อมต่อบัญชี Twitch อีกครั้ง"
+
+#. i18n: keyword: E_TWITCH_DELETED_SECRET
+msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
+msgstr "Twitch ตรวจสอบข้อมูลยืนยันตัวตนของแอปเราไม่ได้ โดยทั่วไปเกิดจากข้อผิดพลาดของบริการภายใน Twitch กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_TWITCH_BLACKLISTED
+msgid "The option to link a Twitch account with your Klei account has been removed. If you think this is a mistake, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>please contact us</a>."
+msgstr "ตัวเลือกเชื่อมโยงบัญชี Twitch กับบัญชี Klei ของคุณถูกนำออกแล้ว หากคิดว่าเกิดข้อผิดพลาด กรุณา<a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>ติดต่อเรา</a>"
+
+#. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Twitch account."
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Twitch อยู่แล้ว"
+
+#. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Twitch แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Twitch ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
+
+#. i18n: keyword: E_TWITCH_INTERNAL_SERVER_ERROR
+msgid "Twitch servers are having problems processing this operation. Please wait a few minutes and try again."
+msgstr "เซิร์ฟเวอร์ Twitch มีปัญหาในการดำเนินการนี้ กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
+msgid "Your Twitch account is already linked with a Klei User ID."
+msgstr "บัญชี Twitch ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
+msgid "This game doesn’t support additional servers yet."
+msgstr "เกมนี้ยังไม่รองรับการเพิ่มเซิร์ฟเวอร์"
+
+#. i18n: keyword: E_ALREADY_JOINED_BETA
+msgid "Your account is already registered for this beta."
+msgstr "บัญชีของคุณสมัครทดสอบเบต้ารอบนี้แล้ว"
+
+#. i18n: keyword: E_NOT_ACTIVE_BETA
+msgid "The beta is not active anymore."
+msgstr "การทดสอบเบต้ารอบนี้สิ้นสุดแล้ว"
+
+#. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
+msgid "You must own the base game to participate in this test."
+msgstr "คุณต้องเป็นเจ้าของเกมหลักก่อนจึงจะเข้าร่วมการทดสอบได้"
+
+#. i18n: keyword: E_CANNOT_PARSE_FORM
+msgid "Your computer sent incorrect data to the server."
+msgstr "ข้อมูลที่คอมพิวเตอร์ของคุณส่งไปยังเซิร์ฟเวอร์ไม่ถูกต้อง"
+
+#. i18n: keyword: E_CONTEXT_CANCELED
+msgid "The operation was interrupted. Please try again."
+msgstr "การดำเนินการถูกขัดจังหวะ กรุณาลองอีกครั้ง"
+
+#. i18n: keyword: E_STEAM_FORBIDDEN
+msgid "Your account has been temporarily blocked by Steam."
+msgstr "Steam ระงับบัญชีของคุณชั่วคราว"
+
+#. i18n: keyword: E_STEAM_INTERNAL_SERVER_ERROR
+msgid "Steam servers are currently offline."
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ออฟไลน์"
+
+#. i18n: keyword: E_STEAM_INVALID_RETURN_TO
+msgid "Steam redirected you to the incorrect URL, we cannot validate your credentials here. Please clear your web browser cache and cookies, and try to login one more time. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "Steam พาคุณไปยัง URL ที่ไม่ถูกต้อง เราจึงตรวจสอบข้อมูลเข้าสู่ระบบในหน้านี้ไม่ได้ กรุณาล้างแคชและคุกกี้ของเบราว์เซอร์ แล้วลองเข้าสู่ระบบอีกครั้ง หากต้องการความช่วยเหลือเพิ่มเติม กรุณา<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>ติดต่อฝ่ายช่วยเหลือ</a>"
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_FORBIDDEN
+msgid "Steam prevented us from showing your profile information."
+msgstr "Steam ไม่อนุญาตให้เราแสดงข้อมูลโปรไฟล์ของคุณ"
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_TOO_MANY_REQUESTS
+msgid "We are unable to show your profile information because your computer is sending too many requests to Steam."
+msgstr "เราแสดงข้อมูลโปรไฟล์ไม่ได้ เนื่องจากคอมพิวเตอร์ของคุณส่งคำขอไปยัง Steam มากเกินไป"
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_INTERNAL_SERVER_ERROR
+msgid "Steam servers are unavailable at the moment."
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ไม่พร้อมใช้งาน"
+
+#. i18n: keyword: E_STEAM_E502_L3
+msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
+msgstr "ขณะนี้เซิร์ฟเวอร์ Steam ไม่พร้อมใช้งาน ปัญหานี้มักเกิดในหนึ่งถึงสองชั่วโมงแรกหลังเริ่มโปรโมชันลดราคาครั้งใหญ่ หากต้องการความช่วยเหลือเพิ่มเติม กรุณาติดต่อฝ่ายช่วยเหลือของ Steam"
+
+#. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
+msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
+msgstr "ดูเหมือนว่าคุณกำลังเปิดหน้านี้ผ่านเบราว์เซอร์ในเกมของ Steam ฟีเจอร์บางอย่างของเว็บไซต์อาจทำงานได้ไม่ดีนักในเบราว์เซอร์นี้ หากพบปัญหา กรุณาลองใช้เว็บเบราว์เซอร์ทั่วไปนอก Steam"
+
+#. i18n: keyword: E_OPENID_INVALID_MODE
+msgid "The previous website sent us invalid data. The OpenID “mode” parameter is invalid. Please start the login flow again."
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “mode” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
+
+#. i18n: keyword: E_OPENID_INVALID_RETURN_TO
+msgid "The previous website sent us invalid data. The OpenID “return_to” parameter is invalid. Please start the login flow again."
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “return_to” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
+
+#. i18n: keyword: E_OPENID_INVALID_NAMESPACE
+msgid "The previous website sent us invalid data. The OpenID “namespace” parameter is invalid. Please start the login flow again."
+msgstr "เว็บไซต์ก่อนหน้าส่งข้อมูลที่ไม่ถูกต้องมาให้เรา พารามิเตอร์ “namespace” ของ OpenID ไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
+
+#. i18n: keyword: E_OPENID_INVALID_SIGNATURE
+msgid "The previous website sent us invalid data. The signature of the verification request is invalid. Please start the login flow again."
+msgstr "ลายเซ็นของคำขอยืนยันตัวตนไม่ถูกต้อง กรุณาเริ่มเข้าสู่ระบบใหม่ตั้งแต่ต้น"
+
+#. i18n: keyword: E_OPENID_ACCESS_DENIED
+msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
+msgstr "Steam ปฏิเสธการเข้าสู่ระบบของคุณ เซิร์ฟเวอร์ Steam อาจออฟไลน์ ซึ่งมักส่งผลต่อการสื่อสารระหว่าง Klei Entertainment กับ Steam กรุณารอสักครู่แล้วลองอีกครั้ง หากยังพบปัญหา คุณสามารถ<a href='https://support.klei.com/'>ติดต่อฝ่ายช่วยเหลือของเรา</a>ได้"
+
+#. i18n: keyword: E_STEAM_ID_IS_MISSING
+msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "ไม่พบรหัส Steam ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
+
+#. i18n: keyword: E_STEAM_BROKEN_TICKET
+msgid "Steam ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "ตั๋วยืนยันตัวตนของ Steam ไม่ถูกต้อง ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
+
+#. i18n: keyword: E_RAIL_ID_IS_MISSING
+msgid "Tencent Games identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "ไม่พบรหัส Tencent Games ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
+
+#. i18n: keyword: E_RAIL_BROKEN_TICKET
+msgid "Tencent Games ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "ตั๋วยืนยันตัวตนของ Tencent Games ไม่ถูกต้อง ตัวเกมส่งข้อมูลสำหรับยืนยันบัญชีมาไม่ครบ กรุณาปิดเกมแล้วเริ่มใหม่"
+
+#. i18n: keyword: E_RAIL_EXPIRED_TOKEN
+msgid "The access token has expired. Tencent is asking you to start the process again."
+msgstr "โทเคนการเข้าถึงหมดอายุแล้ว Tencent ขอให้คุณเริ่มขั้นตอนใหม่"
+
+#. i18n: keyword: E_RAIL_GATEWAY_TIMEOUT
+msgid "Tencent’s user authentication service is not available right now. Please <a href='/login'>try again</a> in a few minutes."
+msgstr "ขณะนี้บริการยืนยันตัวตนของ Tencent ไม่พร้อมใช้งาน กรุณารอสักครู่แล้ว<a href='/login'>ลองอีกครั้ง</a>"
+
+#. i18n: keyword: E_DOUYU_ALREADY_BINDED_TO_KU
+msgid "Your Douyu account is already linked with a Klei User ID."
+msgstr "บัญชี Douyu ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
+
+#. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Douyu account."
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Douyu อยู่แล้ว"
+
+#. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Douyu แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Douyu ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
+
+#. i18n: keyword: E_DOUYU_GATEWAY_TIMEOUT
+msgid "Douyu servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "ขณะนี้เซิร์ฟเวอร์ Douyu (ที่ใช้ Tengine) ไม่พร้อมใช้งาน กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Discord account."
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Discord อยู่แล้ว"
+
+#. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
+msgid "Your Bilibili account is already linked with a Klei User ID."
+msgstr "บัญชี Bilibili ของคุณเชื่อมโยงกับรหัสผู้ใช้ Klei อยู่แล้ว"
+
+#. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
+msgid "Your Klei account is already connected to a Bilibili account."
+msgstr "บัญชี Klei ของคุณเชื่อมต่อกับบัญชี Bilibili อยู่แล้ว"
+
+#. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Bilibili แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Bilibili ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Entertainment” ด้วยตัวเอง"
+
+#. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
+msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "ขณะนี้เซิร์ฟเวอร์ Bilibili (ที่ใช้ Tengine) ไม่พร้อมใช้งาน กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_CSRF_TOKEN
+msgid "The form has expired, please go back, reload the page, and try again."
+msgstr "แบบฟอร์มหมดอายุ กรุณากลับไปโหลดหน้าใหม่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_INVALID_USER_CONSENT
+msgid "Invalid user consent, you need to read the account deletion instructions very carefully."
+msgstr "การยืนยันความยินยอมไม่ถูกต้อง กรุณาอ่านคำแนะนำการลบบัญชีอย่างละเอียด"
+
+#. i18n: keyword: E_INVALID_VERIFICATION_CODE
+msgid "Invalid verification code."
+msgstr "รหัสยืนยันไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_AUTH_PROVIDER
+msgid "The authorization provider was not detected. Please check if your web browser accepts cookies from this website, then go to the “Login” page and try one more time."
+msgstr "ไม่พบผู้ให้บริการยืนยันตัวตน กรุณาตรวจสอบว่าเบราว์เซอร์ยอมรับคุกกี้ของเว็บไซต์นี้ แล้วไปที่หน้า “เข้าสู่ระบบ” เพื่อลองอีกครั้ง"
+
+#. i18n: keyword: E_CLIENT_TOKEN_HAS_EXPIRED
+msgid "Client login token has expired."
+msgstr "โทเคนเข้าสู่ระบบของไคลเอนต์หมดอายุแล้ว"
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_GAME
+msgid "Client login token was generated for a different game."
+msgstr "โทเคนเข้าสู่ระบบของไคลเอนต์นี้สร้างขึ้นสำหรับเกมอื่น"
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_PURPOSE
+msgid "Web page only supports client login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
+msgstr "หน้านี้รองรับเฉพาะโทเคนเข้าสู่ระบบของไคลเอนต์ ดูเหมือนว่าโทเคนที่คุณส่งมาจะใช้ได้ แต่สร้างขึ้นเพื่อวัตถุประสงค์อื่น"
+
+#. i18n: keyword: E_WEB_TOKEN_INCORRECT_PURPOSE
+msgid "Web page only supports web login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
+msgstr "หน้านี้รองรับเฉพาะโทเคนเข้าสู่ระบบผ่านเว็บ ดูเหมือนว่าโทเคนที่คุณส่งมาจะใช้ได้ แต่สร้างขึ้นเพื่อวัตถุประสงค์อื่น"
+
+#. i18n: keyword: E_OAUTH_ACCESS_DENIED
+msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
+msgstr "Klei ยังไม่ได้รับอนุญาตให้เชื่อมโยงบัญชีของคุณ หากต้องการดำเนินการต่อ คุณต้องอนุญาตให้ Klei เข้าถึงบัญชีเมื่อระบบแสดงคำขอ"
+
+#. i18n: keyword: E_TWITTER_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitter. If you believe the connection still exists, please <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>visit your Twitter profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Twitter แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Twitter ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
+
+#. i18n: keyword: E_GOOGLE_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Google. If you believe the connection still exists, please <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>visit your Google profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Google แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Google ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
+
+#. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
+msgid "This Google account has no YouTube channel associated with it."
+msgstr "บัญชี Google นี้ไม่มีช่อง YouTube ที่เชื่อมโยงอยู่"
+
+#. i18n: keyword: E_NO_GOOGLE_PLAY_PROFILE
+msgid "This Google account does not have a Play Games profile associated with it."
+msgstr "บัญชี Google นี้ไม่มีโปรไฟล์ Play Games ที่เชื่อมโยงอยู่"
+
+#. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "ยกเลิกการเชื่อมต่อบัญชี Klei ของคุณกับ Facebook แล้ว หากคิดว่ายังเชื่อมต่ออยู่ ให้<a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>ไปที่โปรไฟล์ Facebook ของคุณ</a> แล้วยกเลิกการเชื่อมต่อแอป “Klei Accounts” ด้วยตัวเอง"
+
+#. i18n: keyword: E_FACEBOOK_IS_UNAVAILABLE
+msgid "Facebook is unavailable right now. To process your request we need to pass some information to Facebook, but it seems their service is offline right now. Please wait a few minutes before trying again."
+msgstr "ขณะนี้ Facebook ไม่พร้อมใช้งาน เราต้องส่งข้อมูลบางอย่างให้ Facebook เพื่อดำเนินการตามคำขอของคุณ แต่ดูเหมือนว่าบริการจะออฟไลน์อยู่ กรุณารอสักครู่แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_FACEBOOK_OAUTH_EXCEPTION
+msgid "An unexpected error has occurred on Facebook. Please retry your request later."
+msgstr "เกิดข้อผิดพลาดที่ไม่คาดคิดบน Facebook กรุณาลองส่งคำขออีกครั้งภายหลัง"
+
+#. i18n: keyword: E_FACEBOOK_CHECKPOINT_BLOCK
+msgid "Facebook stopped the process because there is an error validating access token: The user is enrolled in a blocking, logged-in checkpoint."
+msgstr "Facebook หยุดขั้นตอนนี้เนื่องจากตรวจสอบโทเคนการเข้าถึงไม่สำเร็จ บัญชีที่เข้าสู่ระบบอยู่ถูกระงับการดำเนินการนี้จนกว่าจะผ่านการตรวจสอบความปลอดภัยเพิ่มเติมของ Facebook"
+
+#. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
+msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
+msgstr "โทเคนที่เราใช้สื่อสารกับ Epic Games หมดอายุแล้ว กรุณาเข้าสู่ระบบอีกครั้งเพื่อให้ระบบรับโทเคนใหม่"
+
+#. i18n: keyword: E_NOT_ENOUGH_CURRENCY
+msgid "You do not have enough points to claim this item."
+msgstr "คุณมีคะแนนไม่พอสำหรับรับไอเทมนี้"
+
+#. i18n: keyword: E_ALREADY_CLAIMED
+msgid "You already have claimed this reward."
+msgstr "คุณรับรางวัลนี้ไปแล้ว"
+
+#. i18n: keyword: E_LINK_ALREADY_EXISTS
+msgid "This link already exists, please try a different giveaway name."
+msgstr "ลิงก์นี้มีอยู่แล้ว กรุณาใช้ชื่อกิจกรรมแจกของรางวัลอื่น"
+
+#. i18n: keyword: E_UNKNOWN_LINK
+msgid "The link you have used is not valid. Please check the source of this link and try again."
+msgstr "ลิงก์ที่ใช้ไม่ถูกต้อง กรุณาตรวจสอบที่มาของลิงก์แล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_EXPIRED_LINK
+msgid "We're sorry but this reward is no longer active. Please follow us on social media and subscribe to our mailing list to get new rewards as we publish them."
+msgstr "ขออภัย รางวัลนี้หมดเขตแล้ว ติดตามเราทางโซเชียลมีเดียและสมัครรับจดหมายข่าวเพื่อไม่พลาดรางวัลใหม่เมื่อเปิดให้รับ"
+
+#. i18n: keyword: E_DOUBLE_ROLLBACK
+msgid "This transaction has already been rolled back."
+msgstr "รายการนี้ถูกย้อนแล้ว"
+
+#. i18n: keyword: E_UNSUPPORTED_FOR_ROLLBACK
+msgid "This transaction cannot be rolled back."
+msgstr "ย้อนรายการนี้ไม่ได้"
+
+#. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
+msgid "You currently do not meet the requirements for application to the Creator Program."
+msgstr "ขณะนี้คุณยังไม่ผ่านเกณฑ์การสมัครเข้าร่วมโครงการครีเอเตอร์"
+
+#. i18n: keyword: E_CREATOR_INVALID_SELF_DESCRIPTION
+msgid "The self description field was either empty or exceeded the max character count."
+msgstr "ยังไม่ได้กรอกข้อความแนะนำตัว หรือข้อความยาวเกินจำนวนอักขระที่กำหนด"
+
+#. i18n: keyword: E_INVALID_YOUTUBE_CHANNELID
+msgid "Invalid YouTube channel ID"
+msgstr "รหัสช่อง YouTube ไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_QUANTITY
+msgid "The quantity entered is invalid"
+msgstr "จำนวนที่ระบุไม่ถูกต้อง"
+
+#. i18n: keyword: E_INVALID_PARAMETER
+msgid "Invalid parameter"
+msgstr "พารามิเตอร์ไม่ถูกต้อง"
+
+#. i18n: keyword: E_REACHED_MAX_SERVER_TOKENS
+msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
+msgstr "คุณมีโทเคนเซิร์ฟเวอร์ครบจำนวนสูงสุดแล้ว หากต้องการเพิ่ม ให้ลบโทเคนเดิมบางรายการก่อน"
+
+#. i18n: keyword: GameDropsEarned
+msgid "${dropInfo.GameName} drops earned"
+msgstr "ดรอปที่ได้รับจาก ${dropInfo.GameName}"
+
+#. i18n: keyword: KleiWeekDropsTitle
+msgid "Klei Week ${currentWeek} Drops"
+msgstr "ดรอป Klei Week สัปดาห์ที่ ${currentWeek}"
+
+#. i18n: keyword: KleiWeekEndsIn
+msgid "Ends in ${weekCountdown}"
+msgstr "สิ้นสุดในอีก ${weekCountdown}"
+
+#. i18n: keyword: KleiWeekEnded
+msgid "Week ended"
+msgstr "สัปดาห์นี้สิ้นสุดแล้ว"
+
+#. i18n: keyword: DropsDescription
+msgid "Earn the currently available drops by playing the respective games throughout the drop period."
+msgstr "เล่นเกมที่ร่วมรายการในช่วงกิจกรรมเพื่อรับดรอปที่เปิดให้รับในขณะนี้"
+
+#. i18n: keyword: UserTransactions
+msgid "User Transactions"
+msgstr "ประวัติธุรกรรม"
+
+#. i18n: keyword: UserTransactionsDescription
+msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
+msgstr "ด้านล่างแสดงธุรกรรมของบัญชีคุณในช่วงหนึ่งปีที่ผ่านมา โดยเริ่มจากรายการล่าสุด<br>เวลาที่แสดงเป็น UTC ไม่ใช่เวลาท้องถิ่นของคุณ"
+
+#. i18n: keyword: PlatformName
+msgid "Platform Name"
+msgstr "ชื่อแพลตฟอร์ม"
+
+#. i18n: keyword: FilterBy
+msgid "Filter by"
+msgstr "กรองตาม"
+
+#. i18n: keyword: AllTransactions
+msgid "All Transactions"
+msgstr "ธุรกรรมทั้งหมด"
+
+#. i18n: keyword: ThereAreNoTransactions
+msgid "There are no transactions."
+msgstr "ไม่มีธุรกรรม"
+
+#. i18n: keyword: TransactionRollback
+msgid "Rollback"
+msgstr "ย้อนรายการ"
+
+#. i18n: keyword: TransactionTraded
+msgid "Traded:"
+msgstr "แลกไป:"
+
+#. i18n: keyword: GiftingEventWeek
+msgid "Week"
+msgstr "สัปดาห์"
+
+#. i18n: keyword: GiftingEventGift
+msgid "Gift"
+msgstr "ของขวัญ"
+
+#. i18n: keyword: CurrentBalanceForSpools
+msgid "Current Spools Balance"
+msgstr "ยอด Spools คงเหลือ"
+
+#. i18n: keyword: CurrentBalanceForPoints
+msgid "Current Points Balance"
+msgstr "ยอดคะแนนคงเหลือ"
+
+#. i18n: keyword: NewBalance
+msgid "New Balance:"
+msgstr "ยอดคงเหลือใหม่:"
+
+#. i18n: keyword: TXN_NOT_SUPPORTED
+msgid "Transaction Not Supported"
+msgstr "ไม่รองรับธุรกรรมนี้"
+
+#. i18n: keyword: TXN_CREATE_AN_ITEM
+msgid "Create An Item"
+msgstr "สร้างไอเทม"
+
+#. i18n: keyword: TXN_INVENTORY_MERGE
+msgid "Account Merge"
+msgstr "รวมบัญชี"
+
+#. i18n: keyword: TXN_LINK_FOR_SPOOLS
+msgid "Link For Spools"
+msgstr "รับ Spools ผ่านลิงก์"
+
+#. i18n: keyword: TXN_LINK_FOR_POINTS
+msgid "Link For Points"
+msgstr "รับคะแนนผ่านลิงก์"
+
+#. i18n: keyword: TXN_LINK_FOR_ITEM
+msgid "Link For Item"
+msgstr "รับไอเทมผ่านลิงก์"
+
+#. i18n: keyword: TXN_CREATOR_LINK
+msgid "Creator Link"
+msgstr "ลิงก์ครีเอเตอร์"
+
+#. i18n: keyword: TXN_QUEST_FOR_SPOOLS
+msgid "Quest For Spools"
+msgstr "รับ Spools จากภารกิจ"
+
+#. i18n: keyword: TXN_QUEST_FOR_POINTS
+msgid "Quest For Points"
+msgstr "รับคะแนนจากภารกิจ"
+
+#. i18n: keyword: TXN_QUEST_FOR_BOLTS
+msgid "Quest For Bolts"
+msgstr "รับ Bolts of Cloth จากภารกิจ"
+
+#. i18n: keyword: TXN_SPOOLS_FOR_ITEM
+msgid "Spools For Item"
+msgstr "ใช้ Spools แลกไอเทม"
+
+#. i18n: keyword: TXN_FILAMENT_FOR_ITEM
+msgid "Filament For Item"
+msgstr "ใช้ Filament แลกไอเทม"
+
+#. i18n: keyword: TXN_POINTS_FOR_ITEM
+msgid "Points For Item"
+msgstr "ใช้คะแนนแลกไอเทม"
+
+#. i18n: keyword: TXN_BOLTS_FOR_ITEM
+msgid "Bolts For Item"
+msgstr "ใช้ Bolts of Cloth แลกไอเทม"
+
+#. i18n: keyword: TXN_REFUND_PURCHASE
+msgid "Refund Purchase"
+msgstr "คืนเงินค่าซื้อ"
+
+#. i18n: keyword: TXN_MARKET_LIST_ITEM
+msgid "Market List Item"
+msgstr "ลงขายไอเทมในตลาด"
+
+#. i18n: keyword: TXN_MARKET_PURCHASE
+msgid "Market Purchase"
+msgstr "ซื้อจากตลาด"
+
+#. i18n: keyword: TXN_MARKET_ROLLBACK
+msgid "Market Rollback"
+msgstr "ย้อนรายการในตลาด"
+
+#. i18n: keyword: TXN_ITEM_TRADE_LOSE
+msgid "Item Trade Lose"
+msgstr "เสียไอเทมจากการแลกเปลี่ยน"
+
+#. i18n: keyword: TXN_ITEM_TRADE_GAIN
+msgid "Item Trade Gain"
+msgstr "ได้รับไอเทมจากการแลกเปลี่ยน"
+
+#. i18n: keyword: TXN_ITEM_FOR_SPOOLS
+msgid "Item For Spools"
+msgstr "ใช้ไอเทมแลก Spools"
+
+#. i18n: keyword: TXN_ITEM_FOR_FILAMENT
+msgid "Item For Filament"
+msgstr "ใช้ไอเทมแลก Filament"
+
+#. i18n: keyword: TXN_ITEM_FOR_POINTS
+msgid "Item For Points"
+msgstr "ใช้ไอเทมแลกคะแนน"
+
+#. i18n: keyword: TXN_TWITCH_ITEM_DROP
+msgid "Twitch Item Drop"
+msgstr "ไอเทมดรอปจาก Twitch"
+
+#. i18n: keyword: TXN_DOUYU_ITEM_DROP
+msgid "Douyu Item Drop"
+msgstr "ไอเทมดรอปจาก Douyu"
+
+#. i18n: keyword: TXN_BILIBILI_ITEM_DROP
+msgid "Bilibili Item Drop"
+msgstr "ไอเทมดรอปจาก Bilibili"
+
+#. i18n: keyword: TXN_DAILY_GIFT_ITEM
+msgid "Daily Gift Item"
+msgstr "ไอเทมของขวัญรายวัน"
+
+#. i18n: keyword: TXN_WEEKLY_GIFT_ITEM
+msgid "Weekly Gift Item"
+msgstr "ไอเทมของขวัญรายสัปดาห์"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM
+msgid "Shop Chest (Steam)"
+msgstr "หีบจากร้านค้า (Steam)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_TENCENT
+msgid "Shop Chest (Tencent Games)"
+msgstr "หีบจากร้านค้า (Tencent Games)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_CURRENCY
+msgid "Shop Chest (Currency)"
+msgstr "หีบจากร้านค้า (สกุลเงินในเกม)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM_SKINDLC
+msgid "Shop Chest (Steam DLC)"
+msgstr "หีบจากร้านค้า (Steam DLC)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
+msgid "Shop Chest (WeGame DLC)"
+msgstr "หีบจากร้านค้า (WeGame DLC)"
+
+#. i18n: keyword: TXN_CURRENCY_EXCHANGE
+msgid "Currency Exchange"
+msgstr "แลกเปลี่ยนสกุลเงิน"
+
+#. i18n: keyword: TXN_CONSUME_REDEEMABLE_CODE
+msgid "Consume Redeemable Code"
+msgstr "ใช้รหัสแลกรางวัล"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_CURRENCY
+msgid "Klei Support Issued Currency"
+msgstr "สกุลเงินที่ฝ่ายช่วยเหลือ Klei มอบให้"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_ITEM
+msgid "Klei Support Issued Item"
+msgstr "ไอเทมที่ฝ่ายช่วยเหลือ Klei มอบให้"
+
+#. i18n: keyword: TXN_LORE_INTERACTION
+msgid "Lore Interaction"
+msgstr "โต้ตอบกับเนื้อเรื่อง"
+
+#. i18n: keyword: TXN_TRADE_INN
+msgid "Trade Inn"
+msgstr "แลกไอเทมที่ Trade Inn"
+
+#. i18n: keyword: TXN_UNLOCK_ITEM
+msgid "Unlock Item"
+msgstr "ปลดล็อกไอเทม"
+
+#. i18n: keyword: Marketable
+msgid "Marketable"
+msgstr "ขายในตลาดได้"
+
+#. i18n: keyword: Tradeable
+msgid "Tradeable"
+msgstr "แลกเปลี่ยนได้"
+
+#. i18n: keyword: MismatchedKuTitle
+msgid "Mismatched User IDs"
+msgstr "รหัสผู้ใช้ไม่ตรงกัน"
+
+#. i18n: keyword: LoginToAnotherAccount
+msgid "Login to another account"
+msgstr "เข้าสู่ระบบด้วยบัญชีอื่น"
+
+#. i18n: keyword: MismatchedKuDescription
+msgid "You are currently logged in as <b>{{ .Data.CurrentKU }}</b> but you are trying to access a link for user ID <b>{{ .Data.ExpectedKU }}</b>. Would you like to continue on your current account or login to another account?"
+msgstr "ขณะนี้คุณเข้าสู่ระบบด้วยบัญชี <b>{{ .Data.CurrentKU }}</b> แต่ลิงก์ที่กำลังเปิดเป็นของผู้ใช้รหัส <b>{{ .Data.ExpectedKU }}</b> ต้องการใช้บัญชีปัจจุบันต่อหรือเข้าสู่ระบบด้วยบัญชีอื่น?"
+
+#. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
+msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
+msgstr "Bolts of Cloth ไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
+
+#. i18n: keyword: E_INSUFFICIENT_SPOOLS_BALANCE
+msgid "Insufficient Spools Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Spools to proceed with this operation."
+msgstr "Spools ไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
+
+#. i18n: keyword: E_INSUFFICIENT_POINTS_BALANCE
+msgid "Insufficient Points Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Points to proceed with this operation."
+msgstr "คะแนนไม่พอ กรุณาตรวจสอบยอดที่<a href='/account/transactions'>หน้าประวัติธุรกรรม</a>ก่อนดำเนินการต่อ"
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
+msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
+msgstr "ไม่รองรับไฟล์ที่เลือก กรุณาเลือกไฟล์ JPEG, GIF หรือ PNG"
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_SIZE
+msgid "The file you selected is too big. Please reduce the size to proceed with the upload."
+msgstr "ไฟล์ที่เลือกมีขนาดใหญ่เกินไป กรุณาลดขนาดไฟล์ก่อนอัปโหลดต่อ"
+
+#. i18n: keyword: E_FILE_SIZE_ZERO
+msgid "The file you selected has a size of zero bytes. Please try again with a different file."
+msgstr "ไฟล์ที่เลือกมีขนาด 0 ไบต์ กรุณาลองอีกครั้งด้วยไฟล์อื่น"
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_RULES
+msgid "Unfortunately, you can not participate in the event if you do not agree with the event rules."
+msgstr "คุณเข้าร่วมกิจกรรมไม่ได้หากไม่ยอมรับกติกา"
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_SHARE
+msgid "Unfortunately, you can not participate in the event if you do not agree to share your image."
+msgstr "คุณเข้าร่วมกิจกรรมไม่ได้หากไม่ยินยอมให้เผยแพร่ภาพของคุณ"
+
+#. i18n: keyword: E_FANART_EVENT_USER_ALREADY_PARTICIPATED
+msgid "An administrator has already approved one of your submissions."
+msgstr "ผู้ดูแลอนุมัติผลงานของคุณไปแล้วหนึ่งรายการ"
+
+#. i18n: keyword: E_FANART_EVENT_REACHED_USER_SUBMISSIONS_LIMIT
+msgid "Thanks for the submission. Unfortunately, you seem to have reached the limit for this event. Please wait until the other requests are approved or rejected before attempting to send another one."
+msgstr "ขอบคุณที่ส่งผลงาน ดูเหมือนว่าคุณส่งครบจำนวนที่กิจกรรมกำหนดแล้ว กรุณารอให้ผลงานที่ส่งไว้ได้รับการอนุมัติหรือถูกปฏิเสธก่อนลองส่งเพิ่ม"
+
+#. i18n: keyword: E_FANART_EVENT_OPTIONAL_MESSAGE_IS_TOO_LONG
+msgid "Thanks for the submission and the message. Unfortunately, we need to enforce a limit of eighty (80) characters. Please try one more time with a shorter message."
+msgstr "ขอบคุณที่ส่งผลงานและข้อความ เราจำกัดความยาวไว้ที่แปดสิบ (80) อักขระ กรุณาย่อข้อความแล้วลองอีกครั้ง"
+
+#. i18n: keyword: E_FANART_EVENT_USER_BANNED
+msgid "Your previous submission has been banned and you are not allowed to make another submission."
+msgstr "ผลงานก่อนหน้าของคุณถูกแบน และคุณไม่สามารถส่งผลงานใหม่ได้"
+
+#. i18n: keyword: FanartEventHalloweenRules
+msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
+msgstr "<li>ปีนี้ไม่มีรางวัลสำหรับผลงานที่ส่งเข้าร่วม</li><li><strong>คุณต้องมีอายุอย่างน้อย 18 ปี</strong> หรือได้รับอนุญาตจากผู้ปกครองก่อนส่งผลงาน</li><li>ภาพ<strong>ต้องเป็นผลงานของคุณเอง</strong> และถ่ายขึ้นเพื่อส่งกิจกรรมนี้</li><li><strong>รูปถ่ายต้องมีป้ายที่<em>เขียนด้วยมือ</em>ว่า “Klei {{ .Data.EventTitle }}” อยู่ในภาพ</strong></li><li>จะมาขอขนมเฉย ๆ ไม่ได้นะ! คุณต้องตั้งใจทำชุดหรือภาพให้น่าสนใจหรือน่าขำ</li><li>ถ้าไม่อยากลงรูปชุดแต่งกายก็ไม่เป็นไร ส่งอย่างอื่นที่เกี่ยวกับ {{ .Data.EventTitle }} และ<strong>เป็นไปตามกติกาข้ออื่น ๆ</strong>ได้ เช่น ชุดในเกม แฟนอาร์ต <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">ฟักทองแกะสลัก</a> หรือฉากชวนขนลุก</li><li><strong>ภาพทั้งหมดต้องอยู่ในระดับ PG (แนะนำให้มีผู้ปกครองให้คำแนะนำ)</strong> ภาพที่ไม่เหมาะสมจะถูกลบและตัดสิทธิ์จากกิจกรรม</li><li>ชุดแต่งกายไม่จำเป็นต้องเกี่ยวกับ Klei หรือเกมของ Klei แต่เรายินดีถ้าเป็นธีมดังกล่าว!</li><li>เช่นเดียวกับกิจกรรมชุมชนอื่น ๆ กติกาอาจเปลี่ยนแปลงได้</li><li>ผลงานที่เข้าร่วมจะเผยแพร่<a href=\"https://trickortreat.klei.com/View\">ที่นี่</a>ในวันถัดไป</li>"
+
+#. i18n: keyword: FanartEventConfirmResubmission
+msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
+msgstr "คุณส่งภาพไปแล้ว แน่ใจหรือไม่ว่าต้องการส่งภาพนี้แทนผลงานเดิม?"
+
+#. i18n: keyword: FanartEventStatusSubmissionID
+msgid "Submission ID:"
+msgstr "รหัสผลงาน:"
+
+#. i18n: keyword: FanartEventSubmissionSuccess
+msgid "Your picture has been recorded!"
+msgstr "บันทึกภาพของคุณแล้ว!"
+
+#. i18n: keyword: FanartEventStatusSubmissionStatus
+msgid "Submission status:"
+msgstr "สถานะผลงาน:"
+
+#. i18n: keyword: FanartEventStatusNoSubmission
+msgid "You have not submitted an image yet"
+msgstr "คุณยังไม่ได้ส่งภาพ"
+
+#. i18n: keyword: FanartEventStatusKleiMessage
+msgid "Message from Klei:"
+msgstr "ข้อความจาก Klei:"
+
+#. i18n: keyword: FanartEventCheckStatus
+msgid "Already made a submission? Check the status of your submission <a href=\"https://accounts.klei.com/account/fanartevent/status\">here</a>"
+msgstr "ส่งผลงานแล้วใช่ไหม? ตรวจสอบสถานะได้<a href=\"https://accounts.klei.com/account/fanartevent/status\">ที่นี่</a>"
+
+#. i18n: keyword: FanartEventRulesLabel
+msgid "Event Rules:"
+msgstr "กติกากิจกรรม:"
+
+#. i18n: keyword: FanartEventAgreeToRules
+msgid "I agree to abide by the event rules."
+msgstr "ฉันตกลงที่จะปฏิบัติตามกติกากิจกรรม"
+
+#. i18n: keyword: FanartEventShareLabel
+msgid "Share Image?"
+msgstr "เผยแพร่ภาพหรือไม่?"
+
+#. i18n: keyword: FanartEventShareImage
+msgid "I agree to share my image and message publicly on the event page."
+msgstr "ฉันยินยอมให้เผยแพร่ภาพและข้อความของฉันต่อสาธารณะบนหน้ากิจกรรม"
+
+#. i18n: keyword: FanartEventMessageLabel
+msgid "Message"
+msgstr "ข้อความ"
+
+#. i18n: keyword: FanartEventStatusApproved
+msgid "Approved"
+msgstr "อนุมัติแล้ว"
+
+#. i18n: keyword: FanartEventStatusRejected
+msgid "Rejected"
+msgstr "ไม่อนุมัติ"
+
+#. i18n: keyword: FanartEventStatusUnderReview
+msgid "Under review"
+msgstr "กำลังตรวจสอบ"
+
+#. i18n: keyword: FanartEventStatusBanned
+msgid "Banned"
+msgstr "ถูกแบน"
+
+#. i18n: keyword: ReviewEULATitle
+msgid "Review End-User License Agreement and Terms of Service"
+msgstr "ทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการ"
+
+#. i18n: keyword: ReviewEULADescription
+msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
+msgstr "สวัสดี <code>{{.Data.KU}}</code><br><br>บัญชีของคุณถูกแบนเนื่องจากละเมิดข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้หรือข้อกำหนดการให้บริการ<br><br>โปรดอ่านอย่างละเอียดและพิจารณาให้รอบคอบว่าต้องการมีส่วนร่วมในชุมชนและเล่นเกมของเราต่อหรือไม่"
+
+#. i18n: keyword: ReviewEULAWarning
+msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
+msgstr "หากละเมิดข้อกำหนดการให้บริการอีก บัญชีของคุณอาจถูกจำกัดเพิ่มเติม เช่น ถูกจำกัดการเข้าถึงบริการออนไลน์ชั่วคราวหรือถาวร"
+
+#. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
+msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "ดูเหมือนว่าคุณยังไม่ได้ทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการเลย กรุณาเปิดแต่ละลิงก์ อ่านข้อมูล และทำเครื่องหมายในช่องหากพิจารณาแล้วว่ายอมรับข้อกำหนดการให้บริการ"
+
+#. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
+msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "ดูเหมือนว่าคุณยังทบทวนข้อตกลงสิทธิ์การใช้งานสำหรับผู้ใช้และข้อกำหนดการให้บริการไม่ครบ กรุณากลับไปหน้าก่อนหน้า อ่านข้อมูล และทำเครื่องหมายในช่องหากพิจารณาแล้วว่ายอมรับข้อกำหนดการให้บริการ"
+
+#. i18n: keyword: E_USER_IS_NOT_BANNED
+msgid "Your account is not banned."
+msgstr "บัญชีของคุณไม่ได้ถูกแบน"
+
+#. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
+msgid "The ban in your account is not reversible."
+msgstr "ไม่สามารถยกเลิกการแบนบัญชีของคุณได้"
+
+#. i18n: keyword: E_INVALID_GOTO_URL
+msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
+msgstr "ดูเหมือนว่าลิงก์ที่คุณกดจะใช้ไม่ได้ คุณอาจต้องยืนยันตัวตนอีกครั้ง"
+
+#. i18n: keyword: E_CREATOR_ALREADY_REFERRED
+msgid "You have already submitted a recommendation for this creator."
+msgstr "คุณส่งคำแนะนำสำหรับครีเอเตอร์คนนี้แล้ว"
+
+#. i18n: keyword: E_CREATOR_REFERRAL_LIMIT_REACHED
+msgid "You have reached your recommendation limit. Please try again later."
+msgstr "คุณส่งคำแนะนำครบจำนวนที่กำหนดแล้ว กรุณาลองใหม่ภายหลัง"
+
+#. i18n: keyword: RecommendCreatorLimitTitle
+msgid "Creator Recommendation Limit Reached"
+msgstr "คุณส่งคำแนะนำครีเอเตอร์ครบจำนวนแล้ว"
+
+#. i18n: keyword: RecommendCreatorLimitDescription
+msgid "You have reached your recommendation limit. You can submit a new recommendation in <b>{{ .Data.CooldownDays }} day(s)</b>."
+msgstr "คุณส่งคำแนะนำครบจำนวนที่กำหนดแล้ว คุณจะส่งคำแนะนำใหม่ได้ในอีก <b>{{ .Data.CooldownDays }} วัน</b>"
+
+#. i18n: keyword: BackToCreatorPage
+msgid "Back To Creator Page"
+msgstr "กลับไปหน้าครีเอเตอร์"
+
+#. i18n: keyword: RecommendCreatorBtn
+msgid "Recommend"
+msgstr "แนะนำ"
+
+#. i18n: keyword: RecommendCreatorTitle
+msgid "Recommend A Creator"
+msgstr "แนะนำครีเอเตอร์"
+
+#. i18n: keyword: RecommendCreatorSuccessTitle
+msgid "Creator Recommendation Submitted"
+msgstr "ส่งคำแนะนำครีเอเตอร์แล้ว"
+
+#. i18n: keyword: RecommendCreatorSuccessDescription
+msgid "You have successfully submitted your recommendation for <b>{{ .Data.ReferredCreator }}</b>!"
+msgstr "ส่งคำแนะนำสำหรับ <b>{{ .Data.ReferredCreator }}</b> เรียบร้อยแล้ว!"
+
+#. i18n: keyword: RecommendCreatorDescription
+msgid "Recommend a creator that you think would be a good fit for the program. <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(Click for Details)</a>"
+msgstr "แนะนำครีเอเตอร์ที่คุณคิดว่าเหมาะกับโครงการ <a href=\"https://support.klei.com/hc/en-us/articles/44019795944084-Creator-Recommendations\" target=\"_blank\" rel=\"noopener noreferrer\">(ดูรายละเอียด)</a>"
+
+#. i18n: keyword: RecommendCreatorShortDesc
+msgid "Recommend a creator"
+msgstr "แนะนำครีเอเตอร์"
