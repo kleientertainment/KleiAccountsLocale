@@ -75,7 +75,7 @@ msgstr "Juegos"
 
 #. i18n: keyword: About
 msgid "About"
-msgstr ""
+msgstr "Acerca de"
 
 #. i18n: keyword: Careers
 msgid "Careers"
@@ -91,11 +91,11 @@ msgstr ""
 
 #. i18n: keyword: Store
 msgid "Store"
-msgstr ""
+msgstr "Tienda"
 
 #. i18n: keyword: Privacy
 msgid "Privacy"
-msgstr ""
+msgstr "Privacidad"
 
 #. i18n: keyword: YouTubePolicy
 msgid "YouTube &amp; Mod Policy"
@@ -191,7 +191,7 @@ msgstr ""
 
 #. i18n: keyword: SignupButton
 msgid "Sign up for new account"
-msgstr ""
+msgstr "Registrar una cuenta nueva"
 
 #. i18n: keyword: ActivateAccountTitle
 msgid "Activate Account"
@@ -507,11 +507,11 @@ msgstr "Desvincular Cuenta de Discord"
 
 #. i18n: keyword: ConnectAccountsTitle
 msgid "Connect Accounts"
-msgstr ""
+msgstr "Conectar cuentas"
 
 #. i18n: keyword: ConnectAccountsDescription
 msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
-msgstr ""
+msgstr "Conecta tu cuenta de Klei a otros servicios, como Twitch, Bilibili, Douyu y Discord."
 
 #. i18n: keyword: MergeAccountTitle
 msgid "Merge An Account"
@@ -527,7 +527,7 @@ msgstr "Continuar"
 
 #. i18n: keyword: CurrentAccount
 msgid "Current Account"
-msgstr ""
+msgstr "Cuenta vinculada"
 
 #. i18n: keyword: ProviderConnectedTitle
 msgid "Connected"
@@ -543,11 +543,11 @@ msgstr ""
 
 #. i18n: keyword: ProviderNotLinked
 msgid "Not linked"
-msgstr ""
+msgstr "Sin vincular"
 
 #. i18n: keyword: LinkUnlinkAccountDescription
 msgid "Link your Klei Accounts from different platforms together or unlink an account."
-msgstr ""
+msgstr "Vincula tus cuentas de Klei de distintas plataformas o desvincula una cuenta."
 
 #. i18n: keyword: LinkAccountDescription
 msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
@@ -735,7 +735,7 @@ msgstr "La cuenta de WeGame ya ha sido funsionada."
 
 #. i18n: keyword: LinkUnlinkAccountTitle
 msgid "Link or Unlink An Account"
-msgstr ""
+msgstr "Vincular o desvincular una cuenta"
 
 #. i18n: keyword: LinkAccountTitle
 msgid "Link An Account"
@@ -907,7 +907,7 @@ msgstr ""
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_KU_NOT_LINKED
 msgid "The account you are trying to unlink is not linked to your current account."
-msgstr ""
+msgstr "La cuenta que intentas desvincular no está vinculada a tu cuenta actual."
 
 #. i18n: keyword: E_ACCOUNT_UNLINK_CURRENT_USER_UNLINK_IN_PROGRESS
 msgid "Your account is currently in the process of an unlinking operation. Please log out and log back in to complete the process."
@@ -1635,15 +1635,15 @@ msgstr "Recompensa"
 
 #. i18n: keyword: GiftCodeRedeemTitle
 msgid "Redeem a Gift Code"
-msgstr ""
+msgstr "Canjear código de regalo"
 
 #. i18n: keyword: GiftCodeRedeemDesc
 msgid "If you have an item key or gift code, you can redeem it below."
-msgstr ""
+msgstr "Si tienes una clave de artículo o un código de regalo, puedes canjearlo a continuación."
 
 #. i18n: keyword: GiftCodeRedeemButton
 msgid "Redeem Code"
-msgstr ""
+msgstr "Canjear código"
 
 #. i18n: keyword: RewardClaimButton
 msgid "Claim Reward"
@@ -1683,7 +1683,7 @@ msgstr "Tornillos de Tela"
 
 #. i18n: keyword: RewardFilament
 msgid "Filament"
-msgstr ""
+msgstr "Filamento"
 
 #. i18n: keyword: RewardPointsGlossary
 msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
@@ -1719,7 +1719,7 @@ msgstr "spools"
 
 #. i18n: keyword: RewardFilamentAbbreviation
 msgid "filament"
-msgstr ""
+msgstr "filamento"
 
 #. i18n: keyword: RewardPointsMinutes
 msgid "min"
@@ -2755,7 +2755,7 @@ msgstr ""
 
 #. i18n: keyword: KleiWeekEndsIn
 msgid "Ends in ${weekCountdown}"
-msgstr ""
+msgstr "Finaliza en ${weekCountdown}"
 
 #. i18n: keyword: KleiWeekEnded
 msgid "Week ended"
@@ -2763,7 +2763,7 @@ msgstr ""
 
 #. i18n: keyword: DropsDescription
 msgid "Earn the currently available drops by playing the respective games throughout the drop period."
-msgstr ""
+msgstr "Consigue los drops disponibles actualmente jugando a los juegos correspondientes durante el periodo de drops."
 
 #. i18n: keyword: UserTransactions
 msgid "User Transactions"
@@ -2771,7 +2771,7 @@ msgstr "Transacciones de Usuario"
 
 #. i18n: keyword: UserTransactionsDescription
 msgid "Transactions associated with your account over the past year are listed below, newest first.<br>Transaction time is in UTC, not your local time."
-msgstr ""
+msgstr "A continuación se enumeran las transacciones asociadas a su cuenta durante el último año, comenzando por la más reciente.<br>La hora de las transacciones se indica en UTC, no en su hora local."
 
 #. i18n: keyword: PlatformName
 msgid "Platform Name"
@@ -2967,7 +2967,7 @@ msgstr "Artículo emitido por Klei Support"
 
 #. i18n: keyword: TXN_LORE_INTERACTION
 msgid "Lore Interaction"
-msgstr ""
+msgstr "Interacción con la historia"
 
 #. i18n: keyword: TXN_TRADE_INN
 msgid "Trade Inn"
@@ -2975,7 +2975,7 @@ msgstr ""
 
 #. i18n: keyword: TXN_UNLOCK_ITEM
 msgid "Unlock Item"
-msgstr ""
+msgstr "Objeto Desbloqueado"
 
 #. i18n: keyword: Marketable
 msgid "Marketable"
