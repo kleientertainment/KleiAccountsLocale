@@ -527,7 +527,7 @@ msgstr "Continuar"
 
 #. i18n: keyword: CurrentAccount
 msgid "Current Account"
-msgstr "Cuenta vinculada"
+msgstr "Cuenta actual"
 
 #. i18n: keyword: ProviderConnectedTitle
 msgid "Connected"
