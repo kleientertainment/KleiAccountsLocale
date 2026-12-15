@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: klei-accounts\n"
 "Report-Msgid-Bugs-To: support@kleientertainment.com\n"
 "POT-Creation-Date: 2018-05-24 11:14-0700\n"
-"PO-Revision-Date: 2026-08-13 14:00+0800\n"
+"PO-Revision-Date: 2026-12-06 10:15+0800\n"
 "Last-Translator: 涛之雨|taozhiyu\n"
 "Language-Team: Chinese Simplified (https://accounts.klei.com/community-translations)\n"
 "Language: zh\n"
@@ -99,11 +99,11 @@ msgstr "隐私"
 
 #. i18n: keyword: YouTubePolicy
 msgid "YouTube &amp; Mod Policy"
-msgstr "YouTube 和 模组政策"
+msgstr "YouTube 与模组政策"
 
 #. i18n: keyword: Betas
 msgid "Betas"
-msgstr "测试"
+msgstr "Beta 测试"
 
 #. i18n: keyword: Language
 msgid "Language"
@@ -111,7 +111,7 @@ msgstr "语言"
 
 #. i18n: keyword: Support
 msgid "Support"
-msgstr "支持"
+msgstr "客服支持"
 
 #. i18n: keyword: VisitYourProfile
 msgid "Visit your Profile"
@@ -194,12 +194,12 @@ msgid "Sign up for new account"
 msgstr "注册新账户"
 
 #. i18n: keyword: ActivateAccountTitle
-msgid "Activate Account"
-msgstr "激活账户"
+msgid "Klei Account Sign Up"
+msgstr "Klei 账户注册"
 
 #. i18n: keyword: ActivateAccountDescription
-msgid "Your Klei account was successfully created! Please complete the form to activate it and have access to additional features. You can also subscribe to our newsletter to receive information about your favorite game."
-msgstr "你的 Klei 账户已成功创建！请填写此表格以激活账户并解锁更多功能。你还可以订阅我们的新闻通讯以接收有关你喜欢的游戏的信息。"
+msgid "Your Klei account was successfully created!<br>Please complete the form to activate it and see account info."
+msgstr "你的 Klei 账户已成功创建！<br>请填写此表单以激活账户并查看账户信息。"
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
@@ -230,7 +230,7 @@ msgid "Steam Account"
 msgstr "Steam 账户"
 
 #. i18n: keyword: VerifyEmail
-msgid "Verify email"
+msgid "Verify Email"
 msgstr "验证邮箱"
 
 #. i18n: keyword: VerificationEmailSuccessTitle
@@ -290,8 +290,8 @@ msgid "Klei Account Log In"
 msgstr "Klei 账户登录"
 
 #. i18n: keyword: LoginDescription
-msgid "Log into your Klei account to see all your Klei games, trade game items with friends, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
-msgstr "登录你的 Klei 账户以查看你拥有的 Klei 游戏、与好友交换物品、注册参与 Beta 测试以及访问独家内容。</p><p>请选择一个平台登录："
+msgid "Log into your Klei account to see all your Klei games, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
+msgstr "登录你的 Klei 账户，即可查看你拥有的所有 Klei 游戏、报名参与 Beta 测试并获取独家内容。</p><p>请选择登录平台："
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
@@ -375,7 +375,7 @@ msgstr "取消邮件订阅"
 
 #. i18n: keyword: SignupForABeta
 msgid "Sign up for a Beta"
-msgstr "注册参与测试"
+msgstr "报名参与 Beta 测试"
 
 #. i18n: keyword: DownloadPersonalData
 msgid "Download Personal Data"
@@ -407,7 +407,7 @@ msgstr "修改邮箱地址"
 
 #. i18n: keyword: ChangeEmailDescription
 msgid "This is the email associated with this account. It is what we use for important system alerts and account support."
-msgstr "此邮箱已与此账户绑定，我们将通过该邮箱发送重要系统通知并提供账户支持服务。"
+msgstr "此邮箱已关联此账户，我们将通过该邮箱发送重要系统通知并提供账户支持服务。"
 
 #. i18n: keyword: ChangeEmailInProgress
 msgid "We have sent a verification code to your new email address to authorize the change."
@@ -447,7 +447,7 @@ msgstr "库存"
 
 #. i18n: keyword: HideSteamInventory
 msgid "Hide Steam Inventory"
-msgstr "隐藏Steam库存"
+msgstr "隐藏 Steam 库存"
 
 #. i18n: keyword: HideSteamInventoryDescription
 msgid "Checking the boxes below will hide the items associated to your Klei games from Steam. You still own your items and will be able to see them in the games. If you want to make the inventory visible again, simply uncheck the boxes and save your changes."
@@ -459,11 +459,11 @@ msgstr "库存已被隐藏"
 
 #. i18n: keyword: MarketingOptions
 msgid "Marketing Options"
-msgstr "订阅选项"
+msgstr "营销邮件选项"
 
 #. i18n: keyword: MarketingRequiresBirthday
 msgid "To edit marketing options, please set your birthday (in Profile)"
-msgstr "要编辑订阅选项，请在个人资料中设置你的生日"
+msgstr "要编辑营销邮件选项，请在个人资料中设置你的生日"
 
 #. i18n: keyword: MarketingOptionsDescription
 msgid "Use these options to configure your newsletter subscription. Remember, you can unsubscribe at any time."
@@ -474,8 +474,8 @@ msgid "I do not want to receive marketing emails"
 msgstr "我不想收到任何营销邮件"
 
 #. i18n: keyword: MarketingOptionsSubscribe
-msgid "I want to receive marketing emails (news, new games, promos, etc)"
-msgstr "我想要收到营销邮件（新资讯、新游戏、促销消息等）"
+msgid "I want to receive marketing emails (game news, special events, beta invites, sales, etc.)"
+msgstr "我想接收营销邮件（游戏资讯、特别活动、测试邀请、促销等）"
 
 #. i18n: keyword: MarketingOptionsDetails
 msgid "For more detailed information about each game, please select the boxes below:"
@@ -487,7 +487,7 @@ msgstr "我们已向你发送邮件以确认你订阅我们的邮件列表。"
 
 #. i18n: keyword: MarketingOptionsArchived
 msgid "Your newsletter subscription has been archived due to recent changes in your account. We archive newsletter subscriptions when you request deletion of your Klei account or when you make repetitive changes in your marketing options. You can try to subscribe one more time. If this does not work, please contact support."
-msgstr "由于你账户最近发生的变更，你的新闻通讯订阅已被存档。当你请求删除你的 Klei 账户，或是对订阅选项做出重复变更时，我们会将新闻通讯订阅存档。你可以尝试再订阅一次，如果仍未起效，请联系客服支持。"
+msgstr "由于你账户最近发生的变更，你的新闻通讯订阅已被存档。当你请求删除你的 Klei 账户，或是对营销邮件选项做出重复变更时，我们会将新闻通讯订阅存档。你可以尝试再订阅一次，如果仍未起效，请联系客服支持。"
 
 #. i18n: keyword: E_MARKETING_API_SERVICE_IS_OFFLINE
 msgid "The third-party service we use to manage your newsletter subscription is having problems processing our requests. Please try again later."
@@ -511,7 +511,7 @@ msgstr "关联账户"
 
 #. i18n: keyword: ConnectAccountsDescription
 msgid "Connect your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
-msgstr "将你的科雷账户与 Twitch、哔哩哔哩、斗鱼和 Discord 等其他服务关联。"
+msgstr "将你的 Klei 账户与 Twitch、哔哩哔哩、斗鱼和 Discord 等其他服务关联。"
 
 #. i18n: keyword: MergeAccountTitle
 msgid "Merge An Account"
@@ -547,11 +547,11 @@ msgstr "未关联"
 
 #. i18n: keyword: LinkUnlinkAccountDescription
 msgid "Link your Klei Accounts from different platforms together or unlink an account."
-msgstr "将你在不同平台上的科雷账户关联在一起，或解除账户关联。"
+msgstr "将你在不同平台上的 Klei 账户关联在一起，或解除账户关联。"
 
 #. i18n: keyword: LinkAccountDescription
 msgid "This process will <b>link</b> your Klei Accounts from different platforms together, allowing you to use your items from other platforms <b>while those accounts are linked</b>."
-msgstr "此流程会将你在不同平台上的科雷账户<b>关联</b>在一起，<b>在这些账户保持关联期间</b>，你将能使用其他平台账户中的物品。"
+msgstr "此流程会将你在不同平台上的 Klei 账户<b>关联</b>在一起，<b>在这些账户保持关联期间</b>，你将能使用其他平台账户中的物品。"
 
 #. i18n: keyword: LinkAccountDescription2
 msgid "You can only link a single account per platform  (one Steam account, one Epic account, etc) and <b>you should only do this with accounts that you own</b>. These entitlements will not be transferred to linked accounts but rather you will be given a <b>read-only</b> copy which cannot be turned into spool or otherwise modified. You will be able to reverse this procedure if you make a mistake but to avoid abuse you must wait 30 days before trying again."
@@ -559,7 +559,7 @@ msgstr "每个平台只能关联一个账户（例如一个 Steam 账户、一�
 
 #. i18n: keyword: LinkAccountCurrencyWarning
 msgid "All currencies (Bolts of Cloth, Klei Points, and Spools) <b>will not be shared or transferred to linked accounts</b>, and will stay in their original account."
-msgstr "所有货币（布卷、科雷点数和线轴）<b>都不会共享或转移到已关联账户中</b>，而是会保留在原账户内。"
+msgstr "所有货币（布卷、Klei 点数和线轴）<b>都不会共享或转移到已关联账户中</b>，而是会保留在原账户内。"
 
 #. i18n: keyword: LinkAccountButton
 msgid "Link Account"
@@ -586,8 +586,8 @@ msgid "Email not linked"
 msgstr "未关联的电子邮件"
 
 #. i18n: keyword: MergeAccountConsent
-msgid "Please click the checkmark to confirm that you have read and understand the following."
-msgstr "请勾选以确认你已阅读并理解以下内容。"
+msgid "Please click each checkbox to confirm that you have read and understand the following."
+msgstr "请逐项勾选，以确认你已阅读并理解以下内容。"
 
 #. i18n: keyword: MergeAccountOptions
 msgid "Consent questions"
@@ -615,7 +615,7 @@ msgstr "合并账户成功"
 
 #. i18n: keyword: MergeAccountSuccessDescription
 msgid "The account merge operation was a success.</p><p>We have cleared your session to allow you to login with the new account.</p><p>If you have merged Epic and Steam and you have Griftlands on either platform, it will be granted on the other platform as well.</p><p>Remember you need to <strong>start the game at least once</strong> for us to be able to detect it."
-msgstr "账户合并成功。</p><p>我们已经清空了你的会话，你可以使用新账户登录了。</p><p>如果你已经合并了 Epic 和 Steam 平台，只要你在其中一个平台拥有《欺诈之地》，另外一个平台也会为你解锁该游戏。</p><p>请注意 <strong>必须至少启动一次游戏</strong> 我们的后台才能获取到信息。"
+msgstr "账户合并成功。</p><p>我们已经清空了你的会话，你可以使用新账户登录了。</p><p>如果你已经合并了 Epic 和 Steam 平台，只要你在其中一个平台拥有《欺诈之地》，另外一个平台也会为你解锁该游戏。</p><p>请记住，你需要<strong>至少启动一次游戏</strong>，我们才能检测到。"
 
 #. i18n: keyword: MergeAccountSuccessShortDescription
 msgid "The account merge operation was a success!"
@@ -770,7 +770,7 @@ msgid "An error has occured while linking the following accounts:"
 msgstr "关联以下账户时发生错误："
 
 #. i18n: keyword: LinkAccountFailedDescription
-msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
 msgstr "你已退出账户。请重新登录后再试，或 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>联系客服</a> 获取进一步帮助。"
 
 #. i18n: keyword: UnlinkAccountsTitle
@@ -806,7 +806,7 @@ msgid "An error has occured while unlinking your accounts."
 msgstr "解除账户关联时发生错误。"
 
 #. i18n: keyword: UnlinkAccountFailedDescription
-msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
 msgstr "你已退出账户。请重新登录后再试，或 <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>联系客服</a> 获取进一步帮助。"
 
 #. i18n: keyword: LinkAccountWarningsTitle
@@ -831,7 +831,7 @@ msgstr "账户创建日期"
 
 #. i18n: keyword: LinkAccountEmail
 msgid "Klei Account email"
-msgstr "科雷账户电子邮箱地址"
+msgstr "Klei 账户邮箱地址"
 
 #. i18n: keyword: LinkAccountReadyButton
 msgid "Link accounts"
@@ -850,8 +850,8 @@ msgid "You have been logged out because an interruption occurred while account l
 msgstr "由于账户关联或解除关联过程中发生中断，你已被退出账户。请重新登录，尝试继续该流程。"
 
 #. i18n: keyword: LinkAccountCooldownDesc
-msgid "Your have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
-msgstr "你最近解除关联了一个 {{ .Data.PlatformName }} 账户。你可以在 <b>{{ .Data.CooldownDays }} 天</b>后再次尝试关联。"
+msgid "You have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "你最近解除了与 {{ .Data.PlatformName }} 账户的关联。你可以在 <b>{{ .Data.CooldownDays }} 天</b>后再次尝试关联。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
 msgid "Unfortunately, the gaming platform you are trying to link does not have the capabilities to execute this operation yet."
@@ -863,7 +863,7 @@ msgstr "由于缺少部分数据，目前无法关联你的账户。请退出登
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_EMAIL_NOT_VALIDATED
 msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
-msgstr "请验证两个科雷账户中的电子邮件地址，然后重新开始流程。"
+msgstr "请验证两个 Klei 账户中的电子邮件地址，然后重新开始流程。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_PLATFORM_CONFLICT_klei.EpicID
 msgid "You already linked your Epic Games account."
@@ -895,7 +895,7 @@ msgstr "你已经关联了 PlayStation® 账户。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_DIFFERENT_EMAIL
 msgid "Please update your *Klei* accounts to use the same email address and start the process again."
-msgstr "请将你的 *科雷* 账户更新为使用同一个电子邮件地址，然后重新开始流程。"
+msgstr "请将你的 *Klei* 账户更新为使用同一个电子邮件地址，然后重新开始流程。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_WARNING_IN_PROGRESS
 msgid "Your account is currently in the process of a linking or unlinking operation. Please log out and log back in to complete the process."
@@ -985,6 +985,7 @@ msgstr "解除关联"
 msgid "Disconnect {{ .Data.ConnectedAccount.PlatformName }}"
 msgstr "解除 {{ .Data.ConnectedAccount.PlatformName }} 关联"
 
+
 #. i18n: keyword: UnlinkThisQuestion
 msgid "Are you sure you want to unlink your"
 msgstr "你确定要解除关联吗"
@@ -1010,8 +1011,8 @@ msgid "Unexpected bad things will happen if you don’t read this!"
 msgstr "如果不仔细阅读，将会发生意想不到的坏事！"
 
 #. i18n: keyword: DeleteAccountExplanation
-msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account will be banned permanently, and all records will be destroyed forever including progress, items and entitlements.</strong>"
-msgstr "根据你的请求，你的 Klei 账户和所有与你的账户相关的个人身份信息（不包括交易以及与你违规行为有关的信息）将被永久从我们的系统中删除。</p><p><b>请注意：你将无法逆转此操作，所有的数据将被彻底且不可逆转地删除。</b></p><p><strong>这意味着你将无法继续游玩任何需要使用 Klei 账户的游戏（《饥荒：联机版》和《炽热熔岩》），你的 {{.PlatformName}} 账户将被永久封禁，包括进度、物品和权限在内的所有记录信息都会被彻底永久地删除。</strong>"
+msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account (${platformID}) will be banned for 30 days, and all records will be destroyed forever including progress, items and entitlements.</strong>"
+msgstr "根据你的请求，你的 Klei 账户和所有与你的账户相关的个人身份信息（不包括交易以及与你违规行为有关的信息）将被永久从我们的系统中删除。</p><p><b>请注意：你将无法逆转此操作，所有的数据将被彻底且不可逆转地删除。</b></p><p><strong>这意味着你将无法继续游玩任何需要使用 Klei 账户的游戏（《饥荒：联机版》和《炽热熔岩》），你的 {{.PlatformName}} 账户( ${platformID} )将被封禁 30 天，包括进度、物品和权限在内的所有记录信息都会被彻底永久地删除。</strong>"
 
 #. i18n: keyword: DeleteAccountOptions
 msgid "Check the boxes to confirm you understand what is going to happen:"
@@ -1063,11 +1064,11 @@ msgstr "我理解后果，删除该账户"
 
 #. i18n: keyword: VerifyAccountDeletionTitle
 msgid "Verify Account Deletion"
-msgstr "账户注销验证"
+msgstr "账户删除验证"
 
 #. i18n: keyword: VerifyAccountDeletionDescription
 msgid "We emailed you a verification code to confirm the deletion of your account, please copy the code, and paste it into the form below.</p><p>If you didn’t receive the verification code, click “Cancel”, make sure your email is correct, and start the process again.</p><p>If you didn’t request the deletion of your account, then someone else with access to your {{.PlatformName}} account did it on your behalf. Click “Cancel” to stop the process entirely, and then change the password of your {{.PlatformName}} account to prevent this from happening again."
-msgstr "我们通过邮件向你发送了验证码以确认你的账户会被注销，请复制验证码并将其粘贴到以下方框。</p><p>如果你没有收到验证码，请单击“取消”，并确认你的邮箱填写正确无误，然后重新操作。</p><p>如果你并未请求删除你的账户，则有可能是其他拥有你 {{.PlatformName}} 账户访问权限的人在进行操作。单击“取消”彻底停止删除账户过程，并请更改你的 {{.PlatformName}} 账户密码以防止这种情况再次发生。"
+msgstr "我们通过邮件向你发送了验证码以确认你的账户会被删除，请复制验证码并将其粘贴到以下方框。</p><p>如果你没有收到验证码，请单击“取消”，并确认你的邮箱填写正确无误，然后重新操作。</p><p>如果你并未请求删除你的账户，则有可能是其他拥有你 {{.PlatformName}} 账户访问权限的人在进行操作。单击“取消”彻底停止删除账户过程，并请更改你的 {{.PlatformName}} 账户密码以防止这种情况再次发生。"
 
 #. i18n: keyword: VerifyAccountDeletionCode
 msgid "Verification Code"
@@ -1087,11 +1088,11 @@ msgstr "导出数据"
 
 #. i18n: keyword: ExportDataShortDescription
 msgid "We can arrange for a report of your account details as controlled by Klei."
-msgstr "我们可以为您生成一份由科雷持有的账户详细数据报告。"
+msgstr "我们可以为您生成一份由 Klei 持有的账户详细数据报告。"
 
 #. i18n: keyword: CreatorProgram
-msgid "Creator Program"
-msgstr "创作者计划"
+msgid "Klei Creator Program"
+msgstr "Klei 创作者计划"
 
 #. i18n: keyword: CreatorProgramInfoHeader
 msgid "Creator Program Info and Consent"
@@ -1099,7 +1100,7 @@ msgstr "创作者计划信息和同意书"
 
 #. i18n: keyword: CreatorProgramInfoDescription
 msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
-msgstr "感谢你对 Klei 创作者计划的关注。<p>Klei 创作者计划旨在为我们提供一种回馈方式，通过帮助内容创作者在创作以我们的游戏为中心的内容时与粉丝互动，感谢他们的支持。</p><p>本计划面向各种规模的创作者；但是，为了保持计划的初衷，我们要求创作者在参与之前在社区中已经有了一定的知名度。</p><p>有关“创作者计划”及其内容的更多信息，请点击<a href='https://klei.gg/KleiAmbassadorInfo ' target='_blank' rel='noopener noreferrer'>此处</a>查看我们的文章。</p>"
+msgstr "感谢你对 Klei 创作者计划的关注。<p>Klei 创作者计划旨在为我们提供一种回馈方式，通过帮助内容创作者在创作以我们的游戏为中心的内容时与粉丝互动，感谢他们的支持。</p><p>本计划面向各种规模的创作者；但是，为了保持计划的初衷，我们要求创作者在参与之前在社区中已经有了一定的知名度。</p><p>有关“创作者计划”及其内容的更多信息，请点击<a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>此处</a>查看我们的文章。</p>"
 
 #. i18n: keyword: CreatorProgramInfoConsent
 msgid "If you would like to apply, please confirm the following."
@@ -1147,7 +1148,7 @@ msgstr "请按照以下步骤验证你的 Bilibili 账户："
 
 #. i18n: keyword: CreatorBilibiliVerificationStep1
 msgid "Provide a link to your Bilibili profile"
-msgstr "提供你的 Bilibili 简介链接"
+msgstr "提供你的 Bilibili 个人主页链接"
 
 #. i18n: keyword: CreatorBilibiliVerificationStep2
 msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
@@ -1255,7 +1256,7 @@ msgstr "注意：如果未被领取，链接将在 ${ambassadorInfo.rewardLinkMa
 
 #. i18n: keyword: CreatorPointsGlossary
 msgid "Creator Points are used to redeem skins and codes"
-msgstr "创作者积分用于兑换皮肤和代码"
+msgstr "创作者积分用于兑换皮肤和兑换码"
 
 #. i18n: keyword: CreatorPoints
 msgid "Creator Points"
@@ -1272,6 +1273,7 @@ msgstr "升级创作者等级可获更多积分"
 #. i18n: keyword: CreatorTier
 msgid "Creator Tier"
 msgstr "创作者等级"
+
 
 #. i18n: keyword: CreatorRewardCost
 msgid "Cost"
@@ -1317,9 +1319,17 @@ msgstr "你的上次申请已被拒绝。你可以在 <b>{{ .Data.CooldownDays }
 msgid "You have already submitted an application, it is currently being reviewed."
 msgstr "你已经提交了申请，目前正在审核中。"
 
-#. i18n: keyword: CreatorRewardClaimed
-msgid "Successfully Claimed! An email has been sent to <b>{{ .Data.Email }}<b> with your codes."
-msgstr "成功申请！我们已向 <b>{{ .Data.Email }}<b> 发送了一封电子邮件，其中包含你的代码。"
+#. i18n: keyword: CreatorRewardLinksCreated
+msgid "Your newly created links are available below!<br>They have also been sent by email to <b>{{ .Data.Email }}</b>."
+msgstr "你新创建的链接如下所示！<br>它们也已通过电子邮件发送至<b>{{ .Data.Email }}</b>。"
+
+#. i18n: keyword: CopyToClipboard
+msgid "Copy to clipboard"
+msgstr "复制到剪贴板"
+
+#. i18n: keyword: CopiedToClipboard
+msgid "Copied!"
+msgstr "已复制"
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
@@ -1381,9 +1391,10 @@ msgstr "物品"
 msgid "items"
 msgstr "物品"
 
+
 #. i18n: keyword: ItemsInventorySearchTips
 msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
-msgstr "<b>搜索提示：</b> 输入一到两个词来在你的游戏库存中查找物品。例如找一个叫做 <b>Wilson Red Hat</b> 的物品，你可以输入 <b>Wilson</b> 或 <b>Hat</b> 或 <b>Wilson Hat</b>。搜索词的顺序会对结果产生影响，这意味着你使用 \"Hat Wilson\" 是无法找到任何结果的，因为它和物品名中单词的顺序是不同的。<b>按下回车</b>来提交搜索请求。删除搜索内容并再次按下回车以重置筛选器。"
+msgstr "<b>搜索提示：</b> 输入一个或多个词来在你的游戏库存中查找物品。例如找一个叫做 <b>Wilson Red Hat</b> 的物品，你可以输入 <b>Wilson</b> 或 <b>Hat</b> 或 <b>Wilson Hat</b>。搜索词的顺序会对结果产生影响，这意味着你使用 \"Hat Wilson\" 是无法找到任何结果的，因为它和物品名中单词的顺序是不同的。<b>按下回车</b>来提交搜索请求。删除搜索内容并再次按下回车以重置筛选器。"
 
 #. i18n: keyword: LinkedPlatformAccount
 msgid "Linked ${quantityData.platformStr} account"
@@ -1531,15 +1542,15 @@ msgstr "暗无天日"
 
 #. i18n: keyword: ConfigureServerClusterName
 msgid "Cluster Name"
-msgstr "服务器名称"
+msgstr "集群名称"
 
 #. i18n: keyword: ConfigureServerClusterDescription
 msgid "Cluster Description"
-msgstr "服务器简介"
+msgstr "集群描述"
 
 #. i18n: keyword: ConfigureServerClusterPassword
 msgid "Cluster Password"
-msgstr "服务器密码"
+msgstr "集群密码"
 
 #. i18n: keyword: ItemsInventoryTitle
 msgid "Your Items Inventory"
@@ -1643,7 +1654,7 @@ msgstr "如果你有物品密钥或礼品码，可以在下面兑换。"
 
 #. i18n: keyword: GiftCodeRedeemButton
 msgid "Redeem Code"
-msgstr "兑换码"
+msgstr "兑换"
 
 #. i18n: keyword: RewardClaimButton
 msgid "Claim Reward"
@@ -1671,7 +1682,7 @@ msgstr "替代"
 
 #. i18n: keyword: RewardPoints
 msgid "Klei Points"
-msgstr "科雷点数"
+msgstr "Klei 点数"
 
 #. i18n: keyword: RewardSpools
 msgid "Spools"
@@ -1687,7 +1698,7 @@ msgstr "线卷"
 
 #. i18n: keyword: RewardPointsGlossary
 msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
-msgstr "<b>科雷点数</b><br>科雷点数可以在科雷奖励页面换取游戏奖励。"
+msgstr "<b>Klei 点数</b><br>Klei 点数可以在 Klei 奖励页面换取游戏奖励。"
 
 #. i18n: keyword: RewardSpoolsGlossary
 msgid "<b>Spools</b><br>Spools are used to weave items in the Curio Cabinet in-game."
@@ -1810,7 +1821,7 @@ msgid "Reskins: ${souvenir.reskins}"
 msgstr "焕新：${souvenir.reskins}"
 
 #. i18n: keyword: RewardLinkResultName
-msgid "Reward Name:"
+msgid "Reward name:"
 msgstr "奖励名称："
 
 #. i18n: keyword: RewardLinkClaimedOn
@@ -1846,7 +1857,7 @@ msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.
 msgstr "<p>恭喜！</p><p>你已成功获取随机掉落的有效奖励链接。</p><p>具体账户变动情况请前往“用户交易”页面查看详情。</p>"
 
 #. i18n: keyword: CreatorRewardLinkDescription
-msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>.</p>"
+msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>."
 msgstr "<p>恭喜！</p><p>你找到了由 <b>{{.Data.RewardLink.AmbassadorName}}</b> 为赠品活动 <b>{{.Data.RewardLink.GiveawayName}}</b> 创建的创作者链接。</p>"
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
@@ -1858,8 +1869,8 @@ msgid "This link will expire in <b>${expiryHours} hours</b>."
 msgstr "此链接将在 <b>${expiryHours} 小时</b> 后失效。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
-msgid "You are currently logged in as <b>${profile.name}</b>"
-msgstr "你当前登录的账户为 <b>${profile.name}</b>"
+msgid "You are currently logged in as <b>${profile.name}</b>."
+msgstr "你当前登录的账户为 <b>${profile.name}</b>。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation2
 msgid "If you would like to redeem this reward to a different account, please log in to that account first."
@@ -1919,11 +1930,11 @@ msgstr "输入你的礼品码"
 
 #. i18n: keyword: GiftRedemptionSubmitButton
 msgid "Redeem Code"
-msgstr "兑换码"
+msgstr "兑换"
 
 #. i18n: keyword: GiftRedemptionSuccess
 msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
-msgstr "恭喜！礼品兑换码 <b>{{ .Data.Code }}</b> 是正确的。</p><p>由于时空门的异常，交货时间不固定。Klei 对因等待而造成的精神伤害不负责任。礼物可能导致吹嘘、意想不到的喜悦亦或增强游戏体验。"
+msgstr "恭喜！礼品码 <b>{{ .Data.Code }}</b> 兑换成功。</p><p>由于时空门的异常，交货时间不固定。Klei 对因等待而造成的精神伤害不负责任。礼物可能导致吹嘘、意想不到的喜悦抑或增强游戏体验。"
 
 #. i18n: keyword: GiftRedemptionAgainButton
 msgid "Click here to redeem another gift"
@@ -1991,7 +2002,7 @@ msgstr "账户合并失败"
 
 #. i18n: keyword: MergeFailedErrorDescription
 msgid "An error has occured while merging the following KUs:"
-msgstr "在合并下列 KU（科雷账户）时发生错误："
+msgstr "在合并下列 KU（Klei 账户）时发生错误："
 
 #. i18n: keyword: MergeFailedSourceKU
 msgid "<b>Source KU:</b> {{ .Data.SourceKU }}"
@@ -2020,6 +2031,7 @@ msgstr "你使用的礼品码不支持你选择的游戏平台。"
 #. i18n: keyword: E_INVALID_TOKENTYPE
 msgid "The token used to redeem the gift code has a different purpose."
 msgstr "用于兑换礼品码的令牌是用作其他目的的。"
+
 
 #. i18n: keyword: Facebook
 msgid "Facebook"
@@ -2083,7 +2095,7 @@ msgstr "无法验证你的身份。请检查你的邮箱地址或进行注册。
 
 #. i18n: keyword: E_ZENDESK_EMAIL_IS_MISSING
 msgid "Please <a href='/account/settings'>associate a valid email address to your account</a>. Otherwise, we will not be able to reply to your support request."
-msgstr "请<a href='/account/settings'>为你的账户绑定一个有效的电子邮箱</a>。否则我们将无法回复你的客服请求。"
+msgstr "请<a href='/account/settings'>为你的账户绑定一个有效的邮箱</a>。否则我们将无法回复你的客服请求。"
 
 #. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
 msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
@@ -2095,7 +2107,7 @@ msgstr "你在几分钟前已经提交了一个客服请求。请稍等一会儿
 
 #. i18n: keyword: E_ZENDESK_USER_HAS_ALREADY_BEEN_TAKEN
 msgid "It looks like your email address has already been used to create a support identifier with a different Klei account. We can not create duplicate support accounts, so you will need to log in using your secondary Klei account to send a support ticket."
-msgstr "你的电子邮箱地址似乎已被另一个 Klei 账户用以创建客服认证。我们无法创建重复的客服账户，因此你需要以你的另一个 Klei 账户登录才能发送客服工单。"
+msgstr "你的邮箱地址似乎已被另一个 Klei 账户用以创建客服认证。我们无法创建重复的客服账户，因此你需要以你的另一个 Klei 账户登录才能发送客服工单。"
 
 #. i18n: keyword: E_ZENDESK_INVALID_IAT_PARAMETER
 msgid "There was a problem establish a secure connection between Klei Entertainment and Zendesk. These errors are usually temporary, please wait five minutes and try again. If the issue persists, please send us an email instead."
@@ -2187,7 +2199,7 @@ msgstr "感谢注册！欢迎在 <a href=\"https://www.facebook.com/kleientertai
 
 #. i18n: keyword: KleiEntertainment
 msgid "Klei Entertainment"
-msgstr "科雷娱乐"
+msgstr "Klei Entertainment"
 
 #. i18n: keyword: ErrorURLMalformed
 msgid "The URL you used to arrive here is malformed and missing required parameters."
@@ -2230,7 +2242,7 @@ msgid "That value is already in use by another account. Please use another value
 msgstr "该值已被另一个账户使用，请使用另一个值。"
 
 #. i18n: keyword: E_GAME_NOT_FOUND
-msgid "The game does not exists."
+msgid "The game does not exist."
 msgstr "该游戏不存在。"
 
 #. i18n: keyword: E_REWARD_REPLAYED
@@ -2275,7 +2287,7 @@ msgstr "邮箱地址无效，请检查你的输入是否正确。"
 
 #. i18n: keyword: E_INVALID_EMAIL_BY_MAILGUN
 msgid "Your email address is valid. However, the third-party service that we use to send messages has blacklisted you, which means we will not be able to send verification codes, newsletters, promotions, announcements, and any other type of electronic message. Your Klei account will remain unverified, and you will lose access to some features, but you can still play our games. To fix this problem, you need to input a different email address."
-msgstr "你的电子邮箱地址有效。但是我们用于发送消息的第三方服务已将你列入黑名单，这意味着我们将无法发送包括验证码、新闻通讯、促销、公告在内的任何类型的电子消息。你的 Klei 账户将保持未验证状态，并将无法使用部分功能，但你仍然可以玩我们的游戏。要解决此问题，你需要输入另一个电子邮箱地址。"
+msgstr "你的邮箱地址有效。但是我们用于发送消息的第三方服务已将你列入黑名单，这意味着我们将无法发送包括验证码、新闻通讯、促销、公告在内的任何类型的电子消息。你的 Klei 账户将保持未验证状态，并将无法使用部分功能，但你仍然可以玩我们的游戏。要解决此问题，你需要输入另一个邮箱地址。"
 
 #. i18n: keyword: E_INVALID_PASSWORD
 msgid "The password provided is invalid."
@@ -2311,11 +2323,11 @@ msgstr "日期无效。"
 
 #. i18n: keyword: E_INVALID_OAUTH_CODE
 msgid "The authorization code is invalid, try again."
-msgstr "授权 code 无效，请重试。"
+msgstr "授权码无效，请重试。"
 
 #. i18n: keyword: E_INVALID_OAUTH_STATE
 msgid "The authorization state is invalid, try again."
-msgstr "授权 state 无效，请重试。"
+msgstr "授权状态无效，请重试。"
 
 #. i18n: keyword: E_INVALID_OAUTH_TOKEN
 msgid "The OAuth access token is missing, try again."
@@ -2471,7 +2483,7 @@ msgstr "已删除将 Twitch 账户与你的 Klei 账户相关联的选项。如�
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "你的 Klei 账户已与 Twitch 账户关联。"
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2591,7 +2603,7 @@ msgstr "你的斗鱼账户已与 Klei 用户 ID 相关联。"
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "你的 Klei 账户已与斗鱼账户关联。"
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2603,7 +2615,7 @@ msgstr "斗鱼服务器（由 Tengine 提供支持）目前不可用。请在几
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "你的 Klei 账户已与 Discord 账户关联。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
@@ -2611,7 +2623,7 @@ msgstr "你的哔哩哔哩账户已与 Klei 用户 ID 相关联。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "你的 Klei 账户已与哔哩哔哩账户关联。"
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2643,7 +2655,7 @@ msgstr "客户端登录令牌已过期。"
 
 #. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_GAME
 msgid "Client login token was generated for a different game."
-msgstr "客户端登录令牌由一个另外的游戏生成。"
+msgstr "客户端登录令牌是为另一款游戏生成的。"
 
 #. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_PURPOSE
 msgid "Web page only supports client login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
@@ -2691,7 +2703,7 @@ msgstr "Facebook 停止了此操作，因为验证访问令牌时出错：用户
 
 #. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
 msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
-msgstr "非常不幸，Epic Games 的授权码已经过期，你需要重新登录授权。"
+msgstr "很遗憾，我们用于与 Epic Games 通信的令牌已过期，你需要重新登录授权。"
 
 #. i18n: keyword: E_NOT_ENOUGH_CURRENCY
 msgid "You do not have enough points to claim this item."
@@ -2745,13 +2757,14 @@ msgstr "无效参数"
 msgid "You have reached the maximum number of server tokens allowed. Please delete some if you want to add more."
 msgstr "你已达到允许的服务器令牌数量上限。如需添加更多，请先删除一些。"
 
+
 #. i18n: keyword: GameDropsEarned
 msgid "${dropInfo.GameName} drops earned"
 msgstr "从 ${dropInfo.GameName} 获得的掉落"
 
 #. i18n: keyword: KleiWeekDropsTitle
 msgid "Klei Week ${currentWeek} Drops"
-msgstr "第 ${currentWeek} 周的科雷礼物掉落"
+msgstr "第 ${currentWeek} 周的 Klei 礼物掉落"
 
 #. i18n: keyword: KleiWeekEndsIn
 msgid "Ends in ${weekCountdown}"
@@ -2797,6 +2810,7 @@ msgstr "回滚"
 msgid "Traded:"
 msgstr "交易："
 
+
 #. i18n: keyword: GiftingEventWeek
 msgid "Week"
 msgstr "周"
@@ -2839,7 +2853,7 @@ msgstr "通过链接获取点数"
 
 #. i18n: keyword: TXN_LINK_FOR_ITEM
 msgid "Link For Item"
-msgstr "项目链接"
+msgstr "通过链接获取物品"
 
 #. i18n: keyword: TXN_CREATOR_LINK
 msgid "Creator Link"
@@ -2859,19 +2873,19 @@ msgstr "通过探索获取布卷"
 
 #. i18n: keyword: TXN_SPOOLS_FOR_ITEM
 msgid "Spools For Item"
-msgstr "通过编织获取物品"
+msgstr "消耗线轴编织物品"
 
 #. i18n: keyword: TXN_FILAMENT_FOR_ITEM
 msgid "Filament For Item"
-msgstr "通过打印获得物品"
+msgstr "消耗线卷打印物品"
 
 #. i18n: keyword: TXN_POINTS_FOR_ITEM
 msgid "Points For Item"
-msgstr "通过点数获取物品"
+msgstr "消耗点数兑换物品"
 
 #. i18n: keyword: TXN_BOLTS_FOR_ITEM
 msgid "Bolts For Item"
-msgstr "通过布卷获取物品"
+msgstr "消耗布卷兑换物品"
 
 #. i18n: keyword: TXN_REFUND_PURCHASE
 msgid "Refund Purchase"
@@ -2899,15 +2913,15 @@ msgstr "在交易中获得物品"
 
 #. i18n: keyword: TXN_ITEM_FOR_SPOOLS
 msgid "Item For Spools"
-msgstr "通过分解获取线轴"
+msgstr "消耗物品分解为线轴"
 
 #. i18n: keyword: TXN_ITEM_FOR_FILAMENT
 msgid "Item For Filament"
-msgstr "通过回收获取线卷"
+msgstr "消耗物品回收为线卷"
 
 #. i18n: keyword: TXN_ITEM_FOR_POINTS
 msgid "Item For Points"
-msgstr "通过分解获取点数"
+msgstr "消耗物品兑换为点数"
 
 #. i18n: keyword: TXN_TWITCH_ITEM_DROP
 msgid "Twitch Item Drop"
@@ -3047,7 +3061,7 @@ msgstr "你先前的提交已被封禁。你已被禁止再次进行提交。"
 
 #. i18n: keyword: FanartEventHalloweenRules
 msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
-msgstr "<li>今年将不会为提交的作品颁奖。</li><li><strong>你必须年满 18 岁</strong>或者有监护人的许可才能提交作品。</li><li>你提交的作品<strong>必须是由你自己</strong>并且是为本次提交而创作。</li><li><strong>照片*必须*包含一个<em>手写的</em>标记有\"Klei {{ .Data.EventTitle }}\"的标签在其中。</strong></li><li>不恶作剧就有奖励！你必须\"尝试\"创作一个有趣或者滑稽的服装或照片。</li><li>如果你不想发表装扮照片，你也可以发表一些和 {{ .Data.EventTitle }} 相关的<strong>遵循其他条目规则的</strong>作品。一个游戏内的装扮照片、爱好者艺术作品、<a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">杰克灯笼</a>和恐怖诡异的场景。</li><li><strong>所有图像必须是 PG 级的（影片分级制度：普通级）</strong> —— 任何不当的作品都将被删除，并被禁止参与。</li><li>服装并不要求与 Klei 或 Klei 游戏有关，但我们鼓励你这样做！</li><li>和许多社区投稿活动一样，本活动规则可能会发生变化。</li><li>参赛作品将于次日在<a href=\"https://trickortreat.klei.com/View\">此处</a>分享。</li>"
+msgstr "<li>今年的投稿作品不设奖项。</li><li><strong>你必须年满 18 岁</strong>，或获得监护人许可方可投稿。</li><li>图片<strong>必须为你本人原创</strong>，且专为本次投稿创作/拍摄。</li><li><strong>照片中必须包含一块<em>手写</em>牌子，上面写有 \"Klei {{ .Data.EventTitle }}\"。</strong></li><li>不捣蛋，只发糖！你得\"试试\"把装扮或图片弄得有趣或搞笑。</li><li>不想发装扮照片？也没问题。也可以发布其他与 {{ .Data.EventTitle }} 相关、<strong>且符合其余投稿规则</strong>的作品：游戏内装扮、同人创作、<a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">南瓜灯</a>或惊悚场景。</li><li><strong>所有图片必须保持 PG 级（家长指导级）</strong> —— 任何不当图片将被删除，投稿者也会被取消参与资格。</li><li>装扮不要求与 Klei 或 Klei 游戏相关，但我们鼓励这样做！</li><li>与所有社区投稿活动一样，活动规则可能会调整。</li><li>参与活动的投稿作品将于次日在<a href=\"https://trickortreat.klei.com/View\">此处</a>分享。</li>"
 
 #. i18n: keyword: FanartEventConfirmResubmission
 msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
