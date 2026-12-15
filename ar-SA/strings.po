@@ -2471,7 +2471,7 @@ msgstr "تمت إزالة خيار ربط حساب Twitch بحساب Klei الخ
 
 #. i18n: keyword: E_TWITCH_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Twitch account."
-msgstr ""
+msgstr "حساب Klei الخاص بك مرتبط بالفعل بحساب Twitch."
 
 #. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2483,7 +2483,7 @@ msgstr "تواجه خوادم Twitch مشكلات في معالجة هذه ال�
 
 #. i18n: keyword: E_TWITCH_ALREADY_BINDED_TO_KU
 msgid "Your Twitch account is already linked with a Klei User ID."
-msgstr ""
+msgstr "حساب Twitch الخاص بك مرتبط بالفعل بمعرّف مستخدم Klei."
 
 #. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
 msgid "This game doesn’t support additional servers yet."
@@ -2591,7 +2591,7 @@ msgstr "حساب Douyu الخاص بك مرتبط بالفعل بمعرف مست
 
 #. i18n: keyword: E_DOUYU_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Douyu account."
-msgstr ""
+msgstr "حساب Klei الخاص بك مرتبط بالفعل بحساب Douyu."
 
 #. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
@@ -2603,7 +2603,7 @@ msgstr "خوادم Douyu التي تعمل بواسطة Tengine غير متاح�
 
 #. i18n: keyword: E_DISCORD_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Discord account."
-msgstr ""
+msgstr "حساب Klei الخاص بك مرتبط بالفعل بحساب Discord."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
 msgid "Your Bilibili account is already linked with a Klei User ID."
@@ -2611,7 +2611,7 @@ msgstr "حساب Bilibili الخاص بك مرتبط بالفعل بمعرف م�
 
 #. i18n: keyword: E_BILIBILI_ALREADY_CONNECTED
 msgid "Your Klei account is already connected to a Bilibili account."
-msgstr ""
+msgstr "حساب Klei الخاص بك مرتبط بالفعل بحساب Bilibili."
 
 #. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
 msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
