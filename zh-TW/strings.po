@@ -194,12 +194,12 @@ msgid "Sign up for new account"
 msgstr "註冊新帳號"
 
 #. i18n: keyword: ActivateAccountTitle
-msgid "Activate Account"
-msgstr "啟用帳號"
+msgid "Klei Account Sign Up"
+msgstr "Klei 帳號註冊"
 
 #. i18n: keyword: ActivateAccountDescription
-msgid "Your Klei account was successfully created! Please complete the form to activate it and have access to additional features. You can also subscribe to our newsletter to receive information about your favorite game."
-msgstr "您的 Klei 帳號已經成功建立！請完成以下表單以啟用帳號並使用更多功能。您也可以訂閱我們的電子報，以取得您最喜愛遊戲的資訊。"
+msgid "Your Klei account was successfully created!<br>Please complete the form to activate it and see account info."
+msgstr "您的 Klei 帳號已成功建立！<br>請完成以下表單以啟用帳號並查看帳號資訊。"
 
 #. i18n: keyword: ActivateAccountLinkInfo
 msgid "If you want to link another Klei account later, you can do so in your account Settings."
@@ -230,7 +230,7 @@ msgid "Steam Account"
 msgstr "Steam 帳號"
 
 #. i18n: keyword: VerifyEmail
-msgid "Verify email"
+msgid "Verify Email"
 msgstr "驗證電子郵件"
 
 #. i18n: keyword: VerificationEmailSuccessTitle
@@ -290,8 +290,8 @@ msgid "Klei Account Log In"
 msgstr "Klei 帳號登入"
 
 #. i18n: keyword: LoginDescription
-msgid "Log into your Klei account to see all your Klei games, trade game items with friends, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
-msgstr "登入您的 Klei 帳號以查看您擁有的 Klei 遊戲、與好友交換物品、註冊參與 Beta 測試以及取得獨家內容。</p><p>請選擇一個平台登入："
+msgid "Log into your Klei account to see all your Klei games, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
+msgstr "登入您的 Klei 帳號以查看您擁有的 Klei 遊戲、註冊參與 Beta 測試以及取得獨家內容。</p><p>請選擇一個平台登入："
 
 #. i18n: keyword: LinkLoginDescription
 msgid "Link to an existing Klei Account to share Curios between the two. You'll be able to unlink them later if you make a mistake.</p><p>Choose a platform to log in:"
@@ -474,8 +474,8 @@ msgid "I do not want to receive marketing emails"
 msgstr "我不想收到任何推送郵件"
 
 #. i18n: keyword: MarketingOptionsSubscribe
-msgid "I want to receive marketing emails (news, new games, promos, etc)"
-msgstr "我想要收到推送郵件（新聞、新遊戲、促銷消息等）"
+msgid "I want to receive marketing emails (game news, special events, beta invites, sales, etc.)"
+msgstr "我想要收到行銷電子郵件（遊戲新聞、特別活動、Beta 測試邀請、特價優惠等）"
 
 #. i18n: keyword: MarketingOptionsDetails
 msgid "For more detailed information about each game, please select the boxes below:"
@@ -586,8 +586,8 @@ msgid "Email not linked"
 msgstr "電子郵件未綁定"
 
 #. i18n: keyword: MergeAccountConsent
-msgid "Please click the checkmark to confirm that you have read and understand the following."
-msgstr "請點擊勾選框來確認您已閱讀並瞭解以下內容。"
+msgid "Please click each checkbox to confirm that you have read and understand the following."
+msgstr "請逐一勾選以下各項，確認您已閱讀並瞭解相關內容。"
 
 #. i18n: keyword: MergeAccountOptions
 msgid "Consent questions"
@@ -770,8 +770,8 @@ msgid "An error has occured while linking the following accounts:"
 msgstr "綁定以下帳號時發生錯誤："
 
 #. i18n: keyword: LinkAccountFailedDescription
-msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。 "
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
+msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。"
 
 #. i18n: keyword: UnlinkAccountsTitle
 msgid "Unlink Accounts"
@@ -806,8 +806,8 @@ msgid "An error has occured while unlinking your accounts."
 msgstr "解除帳號綁定時發生錯誤。"
 
 #. i18n: keyword: UnlinkAccountFailedDescription
-msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
-msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。 "
+msgid "You have been logged out of your account. Please log in to try again or <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance."
+msgstr "您已被登出。請重新登入後再試一次，或<a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>聯絡客服</a>以取得進一步協助。"
 
 #. i18n: keyword: LinkAccountWarningsTitle
 msgid "Warning"
@@ -850,7 +850,7 @@ msgid "You have been logged out because an interruption occurred while account l
 msgstr "由於帳號綁定或解除綁定過程中發生中斷，您已被登出。請重新登入以嘗試繼續此流程。"
 
 #. i18n: keyword: LinkAccountCooldownDesc
-msgid "Your have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
+msgid "You have recently unlinked a {{ .Data.PlatformName }} account. You can try to link again in <b>{{ .Data.CooldownDays }} days</b>."
 msgstr "您最近已解除 {{ .Data.PlatformName }} 帳號的綁定。您可以在 <b>{{ .Data.CooldownDays }} 天</b>後再次嘗試綁定。"
 
 #. i18n: keyword: E_ACCOUNT_LINK_NOT_SUPPORTED
@@ -1010,8 +1010,8 @@ msgid "Unexpected bad things will happen if you don’t read this!"
 msgstr "如果您不閱讀這段內容，就會發生意想不到的壞事！"
 
 #. i18n: keyword: DeleteAccountExplanation
-msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account will be banned permanently, and all records will be destroyed forever including progress, items and entitlements.</strong>"
-msgstr "根據您的請求，您的 <b>Klei 帳號</b>和所有與您的帳號相關的個人身分資料（不包括交易以及與您負面行為有關的資料），將被從我們的系統中永久刪除。</p><p><b>請注意：您將無法回復此操作，所有的資料將被徹底和不可逆轉地刪除。</b></p><p><strong>這意味著您將無法繼續遊玩任何需要使用 Klei 帳號的遊戲（饑荒聯機版和 Hot Lava），您的 {{.PlatformName}} 帳號將被永久停權，包括進度、物品和使用權在內的所有記錄資料都會被徹底永久地刪除。</strong>"
+msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account (${platformID}) will be banned for 30 days, and all records will be destroyed forever including progress, items and entitlements.</strong>"
+msgstr "根據您的請求，您的 <b>Klei 帳號</b>和所有與您的帳號相關的個人身分資料（不包括交易以及與您負面行為有關的資料），將被從我們的系統中永久刪除。</p><p><b>請注意：您將無法回復此操作，所有的資料將被徹底和不可逆轉地刪除。</b></p><p><strong>這意味著您將無法繼續遊玩任何需要使用 Klei 帳號的遊戲（饑荒聯機版和 Hot Lava），您的 {{.PlatformName}} 帳號（${platformID}）將被停權 30 天，包括進度、物品和使用權在內的所有記錄資料都會被徹底永久地刪除。</strong>"
 
 #. i18n: keyword: DeleteAccountOptions
 msgid "Check the boxes to confirm you understand what is going to happen:"
@@ -1090,8 +1090,8 @@ msgid "We can arrange for a report of your account details as controlled by Klei
 msgstr "我們可以為您提供一份由 Klei 管理的帳號資料報告。"
 
 #. i18n: keyword: CreatorProgram
-msgid "Creator Program"
-msgstr "創作者計畫"
+msgid "Klei Creator Program"
+msgstr "Klei 創作者計畫"
 
 #. i18n: keyword: CreatorProgramInfoHeader
 msgid "Creator Program Info and Consent"
@@ -1317,9 +1317,17 @@ msgstr "您的上一次申請已被拒絕。您可以在 <b>{{ .Data.CooldownDay
 msgid "You have already submitted an application, it is currently being reviewed."
 msgstr "您已經提交申請，目前正在審核中。"
 
-#. i18n: keyword: CreatorRewardClaimed
-msgid "Successfully Claimed! An email has been sent to <b>{{ .Data.Email }}<b> with your codes."
-msgstr "已成功領取！包含您的代碼的電子郵件已寄送至 <b>{{ .Data.Email }}</b>。"
+#. i18n: keyword: CreatorRewardLinksCreated
+msgid "Your newly created links are available below!<br>They have also been sent by email to <b>{{ .Data.Email }}</b>."
+msgstr "您新建立的連結如下！<br>這些連結也已透過電子郵件寄送至 <b>{{ .Data.Email }}</b>。"
+
+#. i18n: keyword: CopyToClipboard
+msgid "Copy to clipboard"
+msgstr "複製到剪貼簿"
+
+#. i18n: keyword: CopiedToClipboard
+msgid "Copied!"
+msgstr "已複製！"
 
 #. i18n: keyword: AccountConnectedTitle
 msgid "Account Connected"
@@ -1810,7 +1818,7 @@ msgid "Reskins: ${souvenir.reskins}"
 msgstr "外觀重置：${souvenir.reskins}"
 
 #. i18n: keyword: RewardLinkResultName
-msgid "Reward Name:"
+msgid "Reward name:"
 msgstr "獎勵名稱："
 
 #. i18n: keyword: RewardLinkClaimedOn
@@ -1846,8 +1854,8 @@ msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.
 msgstr "<p>恭喜！</p><p>您找到了一個有效的獎勵連結。</p><p>請參閱「使用者交易紀錄」頁面，了解此操作對您帳號的影響。</p>"
 
 #. i18n: keyword: CreatorRewardLinkDescription
-msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>.</p>"
-msgstr "<p>恭喜！</p><p>您找到了由 <b>{{.Data.RewardLink.AmbassadorName}}</b> 為贈獎活動 <b>{{.Data.RewardLink.GiveawayName}}</b> 建立的創作者連結。</p>"
+msgid "<p>Congratulations!</p><p>You have found a creator link created by <b>{{.Data.RewardLink.AmbassadorName}}</b> for the giveaway <b>{{.Data.RewardLink.GiveawayName}}</b>."
+msgstr "<p>恭喜！</p><p>您找到了由 <b>{{.Data.RewardLink.AmbassadorName}}</b> 為贈獎活動 <b>{{.Data.RewardLink.GiveawayName}}</b> 建立的創作者連結。"
 
 #. i18n: keyword: CreatorRewardLinkExpiryDays
 msgid "This link will expire in <b>${expiryDays} days</b> (${expiryDate})."
@@ -1858,8 +1866,8 @@ msgid "This link will expire in <b>${expiryHours} hours</b>."
 msgstr "此連結將於 <b>${expiryHours} 小時</b>後到期。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation
-msgid "You are currently logged in as <b>${profile.name}</b>"
-msgstr "您目前登入的身分為 <b>${profile.name}</b>"
+msgid "You are currently logged in as <b>${profile.name}</b>."
+msgstr "您目前登入的身分為 <b>${profile.name}</b>。"
 
 #. i18n: keyword: CreatorRewardLinkRedeemExplanation2
 msgid "If you would like to redeem this reward to a different account, please log in to that account first."
@@ -2230,7 +2238,7 @@ msgid "That value is already in use by another account. Please use another value
 msgstr "該數值已被另一個帳號使用。請用另一個數值。"
 
 #. i18n: keyword: E_GAME_NOT_FOUND
-msgid "The game does not exists."
+msgid "The game does not exist."
 msgstr "該遊戲不存在。"
 
 #. i18n: keyword: E_REWARD_REPLAYED
