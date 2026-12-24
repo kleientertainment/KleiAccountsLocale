@@ -1487,7 +1487,7 @@ msgstr "Token del servidor"
 
 #. i18n: keyword: ConfigureServerGameMode
 msgid "Game Mode"
-msgstr "Modo de muego"
+msgstr "Modo de juego"
 
 #. i18n: keyword: ConfigureServerSurvival
 msgid "Survival"
